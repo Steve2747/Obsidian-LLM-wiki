@@ -1,134 +1,142 @@
 # Wiki Schema
 
 ## Domain
-[Trusted LLM wiki]
+**Investment research & hedging** — corporate quarterly-reporting analysis for long-term equity investing, and CBOE VIX options hedging.
+This wiki stores:
+1. the analytical framework (how to read a 10-Q/10-K, how to structure a hedge),
+2. templates for quarterly-report digests and hedge journal entries,
+3. source material (SEC filings, transcripts, VIX quotes, option chain pages) — never modified,
+4. dated, dated investment decisions with thesis states.
+
+**Additional domains** (added over time):
+- **AI agent setup & computer references** — local LLM configuration (Ollama, quantization, context), agent configuration, and hardware references.
+- **Sailboat maintenance** — electronics, navigation software and manuals, power management systems and manuals, and boat DIY references, including periodic maintenance checklists and the boat maintenance log.
 
 ## Conventions
-- File names: lowercase, hyphens, no spaces (e.g., `transformer-architecture.md`)
+- File names: lowercase, hyphens, no spaces (e.g., `apple-inc.md`, `fcf-conversion.md`)
 - Every wiki page starts with YAML frontmatter (see below)
-- Use `[[wikilinks]]` to link between pages (minimum 2 outbound links per page)
-- When updating a page, always bump the `updated` date
-- Every new page must be added to `index.md` under the correct section
-- Every action must be appended to `log.md`
-- **Provenance markers:** On pages that synthesize 3+ sources, append `^[raw/articles/source-file.md]`
-  at the end of paragraphs whose claims come from a specific source. This lets a reader trace each
-  claim back without re-reading the whole raw file. Optional on single-source pages where the
-  `sources:` frontmatter is enough.
+- Use `[[wikilinks]]` to link pages (minimum 2 outbound links per page)
+- Bump the `updated` date on every change
+- Add every new page to `index.md` under the correct section (alphabetical within section)
+- Append every action to `log.md`
+- Provenance markers: on pages synthesizing 3+ sources, append `^[raw/articles/source-file.md]`
+  at the end of paragraphs whose claims trace to a specific source
+- `raw/` is immutable. Corrections and refinement go in wiki pages, not in raw/
+- Financial/contradictory content: never silently overwrite — note both positions with dates + sources (see Update Policy)
 
 ## Frontmatter
-  ```yaml
-  ---
-  title: Page Title
-  created: YYYY-MM-DD
-  updated: YYYY-MM-DD
-  type: entity | concept | comparison | query | summary
-  tags: [from taxonomy below]
-  sources: [raw/articles/source-name.md]
-  # Optional quality signals:
-  confidence: high | medium | low        # how well-supported the claims are
-  contested: true                        # set when the page has unresolved contradictions
-  contradictions: [other-page-slug]      # pages this one conflicts with
-  ---
-  ```
-
-`confidence` and `contested` are optional but recommended for opinion-heavy or fast-moving
-topics. Lint surfaces `contested: true` and `confidence: low` pages for review so weak claims
-don't silently harden into accepted wiki fact.
+```yaml
+---
+title: Page Title
+created: YYYY-MM-DD
+updated: YYYY-MM-DD
+type: entity | concept | comparison | query | template | framework
+tags: [from taxonomy below]
+sources: [raw/articles/source-name.md]   # present if this page cites source material
+securities: [AAPL, MSFT]                 # ticker(s) this page is about (entity page) — optional
+report: 2026-Q3                             # latest report covered (company/page) — optional
+status: thesis | in-progress | closed | watchlist  # for entity/query/investment pages
+strategy: call-spread | put-spread | collar | risk-reversal | protective-put | covered-call | synthetic  # options page
+summary: One-line description of the page's purpose.              # required by schema
+---
+```
+Optional quality signals (finance):
+- `confidence: high | medium | low` — how well-supported claims are
+- `contested: true` — unresolved contradictions
+- `contradictions: [other-page-slug]` — pages this conflicts with
 
 ## Tag Taxonomy
-[Define 10-20 top-level tags for the domain. Add new tags here BEFORE using them.]
+Define 20 top-level tags below. Every tag on a page must appear here.
 
-Example for AI/ML:
-- Models: model, architecture, benchmark, training
-- People/Orgs: person, company, lab, open-source
-- Techniques: optimization, fine-tuning, inference, alignment, data
-- Meta: comparison, timeline, controversy, prediction
-
-Rule: every tag on a page must appear in this taxonomy. If a new tag is needed,
-add it here first, then use it. This prevents tag sprawl.
+| Tag | Use |
+|---|---|
+| `framework` | Analytical methods / how-to patterns (e.g., how to read a cash flow statement) |
+| `template` | Reusable note structures (quarterly digest, hedge journal) |
+| `comparison` | Side-by-side analyses (e.g., covered-call vs protective-put) |
+| `company` | A business entity with its own page |
+| `ticker` | Market ticker (e.g., AAPL) — used to link reports to securities |
+| `sector` | Industry grouping (e.g., Technology, Financials) |
+| `report` | A specific filing / earnings period (e.g., 2026-Q3, 10-K-2025) |
+| `earnings` | Quarterly earnings results and calls |
+| `investment-thesis` | The user's thesis on a position (deals with facts, not advice) |
+| `risk` | Risk factors, watch items, red flags |
+| `forecast` | User's model-driven projections for a company |
+| `catalyst` | Event that could move a stock (guidance change, product launch, EV/regulatory) |
+| `watchlist` | Tickers being monitored, not necessarily held |
+| `vix` | Anything about the CBOE Volatility Index |
+| `options` | Options-related content (chains, strategies, pricing) |
+| `greeks` | Delta, gamma, theta, vega analysis |
+| `term-structure` | Term structure of volatility / implied vol across expiries |
+| `spread` | Vertical/horizontal calendar spreads and similar |
+| `strategy` | Named hedge/options strategy (collar, put-spread, call-spread, risk-reversal, covered-call) |
+| hedge | Hedging content + trade journal entries |
+| agent | AI agent setup, configuration, and tooling |
+| gpu | Local LLM hardware / GPU references |
+| model | AI model reference (SLM/LM for offline use) |
+| electronics | Boat electronics and navigation hardware |
+| power | Boat power management systems and distribution |
+| nav | Navigation systems and software |
+| maintenance | Periodic maintenance procedures |
+| diy | Boat DIY and repair references |
 
 ## Page Thresholds
-- **Create a page** when an entity/concept appears in 2+ sources OR is central to one source
-- **Add to existing page** when a source mentions something already covered
-- **DON'T create a page** for passing mentions, minor details, or things outside the domain
-- **Split a page** when it exceeds ~200 lines — break into sub-topics with cross-links
-- **Archive a page** when its content is fully superseded — move to `_archive/`, remove from index
+- Create a page when a company/report appears in 2+ sources OR is central to one source
+- Add to an existing page when a source mentions something already covered
+- **Create a query/page** for every quarterly digest, tax-grade analyst note, or hedge journal entry you actually file
+- Split pages over ~200 lines (deep-dive sub-topics)
+- Archive pages fully superseded — move to `_archive/`, remove from index
+- **Never** encode buy/sell advice in the wiki — record facts, the user's thesis, and decisions only
 
-## Entity Pages
-One page per notable entity. Include:
+## Entity Pages (company, ticker, sector)
+One page per notable security/company. Include:
 - Overview / what it is
-- Key facts and dates
-- Relationships to other entities ([[wikilinks]])
-- Source references
+- Key facts and dates (last-4 quarters on a one-line basis is enough)
+- Latest-quarter snapshot table (data pulled from filings + the user's notes)
+- Financial-summary highlights you extracted reliably
+- Investment thesis (the user's view, dated, status, confidence)
+- Risk list
+- Sources (raw filings, transcripts)
+- `report:` field pointing at the most recent report, and `securities: [ticker]`
 
 ## Concept Pages
-One page per concept or topic. Include:
-- Definition / explanation
+One page per concept/topic. Include:
+- Definition / explanation, non-trivial only
 - Current state of knowledge
 - Open questions or debates
-- Related concepts ([[wikilinks]])
+- Related concepts
+- For concepts like `fcf-conversion` or `vix-term-structure`, cite the underlying sources
 
 ## Comparison Pages
-Side-by-side analyses. Include:
-- What is being compared and why
-- Dimensions of comparison (table format preferred)
-- Verdict or synthesis
-- Sources
+Side-by-side analyses. Dimensions in a table. Verdict or synthesis at the end. Sources.
+
+## Query Pages (the work products)
+Each quarterly digest, hedge journal entry, or model run is a **query page** in `queries/`.
+Pulled from the compiled knowledge with a question; filed when it's a real analysis (not a trivial lookup).
+Format: question → method → findings → caveats → next action.
 
 ## Update Policy
 When new information conflicts with existing content:
-1. Check the dates — newer sources generally supersede older ones
-2. If genuinely contradictory, note both positions with dates and sources
-3. Mark the contradiction in frontmatter: `contradictions: [page-name]`
-4. Flag for user review in the lint report
+1. Check dates — newer sources generally supersede older ones
+2. Fundamentals: a 10-Q/10-K supersedes claims about prior-quarter figures
+3. If genuinely contradictory, note both positions with dates and sources
+4. Mark the contradiction in frontmatter: `contradictions: [page-name]`
+5. Flag for user review in the lint report
 
-### raw/ Frontmatter
-
-Raw sources ALSO get a small frontmatter block so re-ingests can detect drift:
-
+## raw/ frontmatter (sources)
 ```yaml
 ---
 source_url: https://example.com/article   # original URL, if applicable
 ingested: YYYY-MM-DD
-sha256: <hex digest of the raw content below the frontmatter>
+sha256: <hex digest of the raw body below, after the closing --->
 ---
 ```
+The `sha256:` lets a future re-ingest skip processing when content is unchanged and flag drift.
+Compute over the body only (after the closing `---`), not the frontmatter itself.
 
-The `sha256:` lets a future re-ingest of the same URL skip processing when content is unchanged,
-and flag drift when it has changed. Compute over the body only (everything after the closing
-`---`), not the frontmatter itself.
+## index.md
+Sectioned by type. Each entry is one line: wikilink + one-line summary. Keep alphabetical per section.
 
-## Tag Taxonomy
-[Define 10-20 top-level tags for the domain. Add new tags here BEFORE using them.]
-
-Example for AI/ML:
-- Models: model, architecture, benchmark, training
-- People/Orgs: person, company, lab, open-source
-- Techniques: optimization, fine-tuning, inference, alignment, data
-- Meta: comparison, timeline, controversy, prediction
-
-Rule: every tag on a page must appear in this taxonomy. If a new tag is needed,
-add it here first, then use it. This prevents tag sprawl.
-
-### index.md Template
-
-The index is sectioned by type. Each entry is one line: wikilink + summary.
-
-```markdown
-# Wiki Index
-
-> Content catalog. Every wiki page listed under its type with a one-line summary.
-> Read this first to find relevant pages for any query.
-> Last updated: YYYY-MM-DD | Total pages: N
-
-## Entities
-<!-- Alphabetical within section -->
-
-## Concepts
-
-## Comparisons
-
-## Queries
-```
-
-MEDIA:/workspace/Obsidian-LLM-wiki/SCHEMA.md
+## log.md
+Chronological, append-only. Format: `## [YYYY-MM-DD] action | subject`.
+Actions: ingest, update, query, lint, create, archive, delete.
+Rotate to `log-YYYY.md` when it exceeds 500 entries.
