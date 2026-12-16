@@ -1,0 +1,1058 @@
+
+
+===== PAGE 0 =====
+
+TOP SETTINGS
+
+
+===== PAGE 1 =====
+
+Copyright 2016 © OptionAlpha™ All Rights Reserved. Reproduction and/or Distribution Strictly Prohibited Without Prior Written Consent From Company.
+Copyright & Legal Disclosures
+!2
+Reproduction and distribution of this report, or any form of its content herein via email, social media, download, hard-copy, etc. is strictly prohibited without 
+advanced and express written consent by the Company. Any individual, company, and/or entity found in breach of this agreement will be subject to prosecution.
+Option Alpha™ is the copyright and trademark holder of all branded properties for Option Alpha, LLC and Kirk N. Du Plessis. Neither the Company or any of its affiliates, owners, managers, employees, 
+shareholders, officers, directors, other personnel, representatives, agents or independent contractors (herein referred to as the “Company”) is, in such capacities, a licensed financial advisor, registered 
+investment advisor, registered broker-dealer or FINRA | SIPC | NFA-member firm. Examples presented on Company’s website including video tutorials, indicators, strategies, columns, articles, emails, 
+reports, downloads, and all other content of Company’s products (collectively, the “Information”) are provided for informational and educational purposes only. Such set-ups are not solicitations of any kind 
+or order to buy or sell a financial security and should not be construed as investment advice under any circumstances.
+The Company will not be held liable for losses resulting from information or advice presented in this information (or third party); the use of such information is entirely at the risk of the user. Company 
+assume no responsibility or liability for your trading and investment results whatsoever and under any circumstances. The sole and exclusive maximum liability to the Company for any damages or losses 
+shall solely be dissatisfaction to the user. The risk of loss in trading securities, options, stocks, futures and forex can be substantial. Securities involve risk and are not suitable for all investors. Consider all 
+relevant risk factors, including their personal financial situation, before trading. Past results of any individual or trading system published by Company are not indicative of future returns. It should not be 
+assumed that the methods, techniques, or indicators presented in these products and services will be profitable or that they will not result in losses.
+Backtesting provides a hypothetical calculation of how a security or portfolio of securities, subject to a trading strategy, would have performed over a historical time period. You should not assume that 
+backtesting of a trading strategy will provide any indication of how your portfolio of securities, or a new portfolio of securities, might perform over time. You should choose your own trading strategies based 
+on your particular objectives and risk tolerances. Be sure to review your decisions periodically to make sure they are still consistent with your goals. Past performance is no guarantee of future results that 
+may be assumed from this report and it’s findings.
+YOU EXPRESSLY UNDERSTAND AND AGREE THAT THE COMPANY SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY 
+DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA OR OTHER INTANGIBLE LOSSES (EVEN IF THE COMPANY HAS BEEN ADVISED OF 
+THE POSSIBILITY OF SUCH DAMAGES), RESULTING FROM: (I) THE USE OR THE INABILITY TO USE THE SERVICE; (II) THE COST OF PROCUREMENT OF SUBSTITUTE GOODS AND 
+SERVICES RESULTING FROM ANY GOODS, DATA, INFORMATION OR SERVICES PURCHASED OR OBTAINED OR MESSAGES RECEIVED OR TRANSACTIONS ENTERED INTO THROUGH OR 
+FROM THE SERVICE; (III) UNAUTHORIZED ACCESS TO OR ALTERATION OF YOUR TRANSMISSIONS OR DATA; (IV) STATEMENTS OR CONDUCT OF ANY THIRD PARTY ON THE SERVICE; OR 
+(V) ANY OTHER MATTER RELATING TO THE SERVICE. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF CERTAIN WARRANTIES OR THE LIMITATION OR EXCLUSION OF 
+LIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES. ACCORDINGLY, SOME OF THE ABOVE LIMITATIONS MAY NOT APPLY TO YOU.
+
+
+===== PAGE 2 =====
+
+Copyright 2016 © OptionAlpha™ All Rights Reserved. Reproduction and/or Distribution Strictly Prohibited Without Prior Written Consent From Company.
+!3
+Part III was specifically designed to be your 
+“quick reference” directory of matrices with 
+the optimal indicator settings for each of the 
+eight dominant performance metrics. 
+After collecting and analyzing millions upon millions of trades, we 
+took all of the backtesting data and categorized it into three parts to 
+make it incredibly easy for you to find the indicator that works best 
+based on the performance stats that matter to you:
+Top Indicator Settings by 
+Performance Metric 
+Takes each of the 17 indicators we tested and displays the 
+top settings for each performance category just for that 
+indicator. Answers questions such as, “What is the best 
+setting for MACD specifically that generates the highest win 
+rate long-term?” (Answer: MACD 12,26,30). It’s important 
+to note that each indicator may display a different setting 
+depending on the performance metric you’re targeting.
+Introduction
+Top 10 Overall by Performance 
+Metric (Plus the Worst Indicators) 
+Ranks every variation tested among the 17 indicators and 
+displays the top ten results and underlying settings. 
+Answers questions such as, “What is the best indicator and 
+settings from all the backtesting that generates the highest 
+win rate overall?” (Answer: CMO 14,-50,100). You’ll notice 
+that the highest win rate did not necessarily correspond with 
+the highest Net Profit which was ADX 14,20,70.
+Top 10 Settings for Short-Term & 
+Medium-Term Trades 
+Helps determine the optimal indicators to use when placing 
+short-term trades (averaging 30 days or less holding time) 
+and medium-term trades (average between 30 and 200 
+days holding time). Answers questions such as, “What is 
+the best setting for day trading that generates the highest 
+net overall profit?” (Answer: RSI 7,40,70).
+1
+2
+3
+
+
+===== PAGE 3 =====
+
+Copyright 2016 © OptionAlpha™ All Rights Reserved. Reproduction and/or Distribution Strictly Prohibited Without Prior Written Consent From Company.
+!4
+Top Indicator Settings by Performance Metric
+Highest 
+Net Profit %
+Highest 
+CAGR %
+Highest 
+Win Rate %
+Lowest 
+Drawdown %
+Highest 
+Sharpe Ratio
+Highest 
+Calmar Ratio
+Highest 
+Profit Factor
+SMA
+75.63%
+2.86%
+48.47%
+-8.50%
+0.80
+0.28
+5.09
+SMACross 100,200
+SMACross 100,200
+SMACross 100,200
+SMACross 50,100
+SMACross 50,100
+SMACross 50,100
+SMACross 100,200
+EMA
+40.35%
+1.71%
+22.38%
+-17.40%
+0.41
+0.09
+1.68
+EMA 250
+EMA 250
+EMA 15
+EMA 200
+EMA 250
+EMA 200
+EMA 250
+MACD
+9.91%
+0.47%
+33.56%
+-11.56%
+0.21
+0.04
+1.12
+MACD 12,26,150
+MACD 12,26,150
+MACD 12,26,30
+MACD 12,26,150
+MACD 12,26,150
+MACD 12,26,150
+MACD 12,26,150
+STO
+25.23%
+1.13%
+65.34%
+-9.23%
+0.36
+0.11
+1.20
+STO 21,10,3 (20,80) STO 21,10,3 (20,80) STO 21,10,3 (20,80) STO 21,10,3 (20,70) STO 21,10,3 (20,80) STO 21,10,3 (20,80) STO 21,10,3 (30,80)
+RSI
+1575.44%
+15.14%
+85.30%
+-1.12%
+0.84
+0.27
+33.90
+RSI 21,40,80
+RSI 21,40,80
+RSI 21,30,80
+RSI 7,20,60
+RSI 21,30,80
+RSI 21,30,80
+RSI 21,40,80
+BB
+49.89%
+2.05%
+78.98%
+-1.48%
+0.88
+0.27
+7.50
+BB 26,2
+BB 26,2
+BB 50,2
+BBMiddle 16,3
+BB 16,3
+BB 50,2
+BB 16,3
+ADV
+45.55%
+1.90%
+25.25%
+-9.71%
+0.61
+0.19
+1.98
+ADV 250
+ADV 250
+ADV 20
+ADV 200
+ADV 250
+ADV 250
+ADV 250
+MFI
+810.85%
+11.68%
+82.72%
+-1.01%
+0.73
+0.29
+41.92
+MFI 40,40,80
+MFI 40,40,80
+MFI 40,40,80
+MFI 14,20,65
+MFI 40,40,75
+MFI 40,35,65
+MFI 40,40,80
+CCI
+1215.73%
+13.76%
+77.30%
+-1.43%
+0.92
+0.35
+7.63
+CCI 14,-100,300
+CCI 14,-100,300
+CCI 40,-200,100
+CCI 40,-200,0
+CCI 40,0,300
+CCI 40,0,300
+CCI 14,-200,300
+*MINIMUM 1,000 TRADES
+
+
+===== PAGE 4 =====
+
+Copyright 2016 © OptionAlpha™ All Rights Reserved. Reproduction and/or Distribution Strictly Prohibited Without Prior Written Consent From Company.
+!5
+Top Indicator Settings by Performance Metric
+Highest 
+Net Profit %
+Highest 
+CAGR %
+Highest 
+Win Rate %
+Lowest 
+Drawdown %
+Highest 
+Sharpe Ratio
+Highest 
+Calmar Ratio
+Highest 
+Profit Factor
+ULT
+2243.70%
+17.09%
+80.86%
+-4.52%
+0.86
+0.39
+32.79
+ULT 40,80
+ULT 40,80
+ULT 40,80
+ULT 30,70
+ULT 40,80
+ULT 30,70
+ULT 30,80
+OBV
+88.83%
+3.23%
+60.82%
+-7.08%
+0.79
+0.23
+10.87
+OBV 100,100
+OBV 100,100
+OBV 100,100
+OBV 10,10
+OBV 20,30
+OBV 30,30
+OBV 100,100
+TRIX
+83.08%
+3.07%
+48.45%
+-8.68%
+0.82
+0.26
+7.11
+TRIX 100
+TRIX 100
+TRIX 100
+TRIX 25
+TRIX 30
+TRIX 30
+TRIX 100
+CMO
+2006.17%
+16.47%
+94.63%
+-1.74%
+0.79
+0.26
+703.48
+CMO 14,-50,100
+CMO 14,-50,100
+CMO 14,-50,100
+CMO 7,-75,0
+CMO 14,-50,75
+CMO 14,-50,75
+CMO 14,-50,100
+ADX
+2788.17%
+18.32%
+91.68%
+-15.29%
+0.89
+0.29
+744.04
+ADX 14,20,70
+ADX 14,20,70
+ADX 14,20,70
+ADX 35
+ADX 14,20,70
+ADX 14,20,70
+ADX 14,20,70
+WILL
+107.18%
+3.71%
+36.98%
+-17.15%
+0.53
+0.14
+1.49
+WILL 40,30,80
+WILL 40,30,80
+WILL 40,20,80
+WILL 14,20,60
+WILL 40,40,80
+WILL 40,40,80
+WILL 40,30,80
+ARO
+63.93%
+2.50%
+46.04%
+-8.48%
+0.80
+0.26
+3.10
+ARO 100
+ARO 100
+ARO 100
+ARO 35
+ARO 100
+ARO 100
+ARO 100
+APO
+34.42%
+1.49%
+71.26%
+-8.17%
+0.56
+0.14
+1.61
+APO 12,50
+APO 12,50
+APO 20,50
+APO 20,50
+APO 12,50
+APO 15,26
+APO 12,50
+*MINIMUM 1,000 TRADES
+
+
+===== PAGE 5 =====
+
+Copyright 2016 © OptionAlpha™ All Rights Reserved. Reproduction and/or Distribution Strictly Prohibited Without Prior Written Consent From Company.
+!6
+Top 10 Overall by Performance Metric
+Highest 
+Net Profit %
+Highest 
+CAGR %
+Highest 
+Win Rate %
+Lowest 
+Drawdown %
+Highest 
+Sharpe Ratio
+Highest 
+Calmar Ratio
+Highest 
+Avg Profit % 
+#1
+2,788.17%
+18.32%
+94.63%
+-1.01%
+0.92
+0.39
+2,179.35%
+ADX 14,20,70
+ADX 14,20,70
+CMO 14,-50,100
+MFI 14,20,65
+CCI 40,0,300
+ULT 30,70
+ADX 14,20,70
+#2
+2,281.72%
+17.19%
+91.68%
+-1.12%
+0.89
+0.35
+2,011.86%
+ADX 14,40,70
+ADX 14,40,70
+ADX 14,20,70
+RSI 7,20,60
+ADX 14,20,70
+CCI 40,0,300
+CMO 14,-50,100
+#3
+2,243.7%
+17.09%
+91.55%
+-1.43%
+0.88
+0.31
+1,900.31%
+ULT 40,80
+ULT 40,80
+ADX 14,30,70
+CCI 40,-200,0
+BB 16,3
+ULT 40,80
+ADX 14,40,70
+#4
+2,210.54%
+17.01%
+91.24%
+-1.47%
+0.87
+0.31
+1,583.83%
+CMO 7,0,100
+CMO 7,0,100
+ADX 26,20,60
+CCI 14,-200,0
+CCI 40,-200,300
+CCI 40,-100,300
+ADX 26,20,60
+#5
+2,006.17%
+16.47%
+85.96%
+-1.48%
+0.86
+0.29
+1,569.32%
+CMO 14,-50,100
+CMO 14,-50,100
+ADX 26,20,50
+BBMiddle 16,3
+ULT 40,80
+ADX 14,20,70
+ADX 14,30,70
+#6
+1,967.16%
+16.36%
+85.51%
+-1.58%
+0.84
+0.29
+6,04.92%
+ADX 14,30,70
+ADX 14,30,70
+ADX 14,40,70
+RSI 7,20,65
+RSI 21,30,80
+ADX 14,40,50
+ADX 26,20,50
+#7
+1,664.83%
+15.44%
+85.30%
+-1.68%
+0.83
+0.29
+538.04%
+CMO 7,-50,100
+CMO 7,-50,100
+RSI 21,30,80
+MFI 14,25,60
+ULT 30,70
+ADX 14,30,50
+ADX 26,30,50
+#8
+1,631.24%
+15.33%
+83.96%
+-1.73%
+0.83
+0.29
+224.02%
+ADX 26,20,60
+ADX 26,20,60
+ADX 14,20,60
+MFI 14,20,70
+RSI 21,30,75
+CCI 21,-100,300
+ADX 14,40,60
+#9
+1,575.44%
+15.14%
+83.80%
+-1.74%
+0.83
+0.29
+222.18%
+RSI 21,40,80
+RSI 21,40,80
+ADX 26,30,50
+CMO 7,-75,0
+RSI 21,40,75
+MFI 40,35,65
+RSI 21,30,80
+#10
+1,496.45%
+14.86%
+83.66%
+-1.83%
+0.83
+0.28
+219.94%
+ULT 30,80
+ULT 30,80
+RSI 21,35,80
+CCI 14,-200,100
+CCI 21,0,300
+CCI 21,0,300
+ULT 30,80
+*MINIMUM 1,000 TRADES
+
+
+===== PAGE 6 =====
+
+Copyright 2016 © OptionAlpha™ All Rights Reserved. Reproduction and/or Distribution Strictly Prohibited Without Prior Written Consent From Company.
+!7
+Lowest 
+Net Profit %
+CAGR %
+Lowest 
+Win Rate %
+Biggest 
+Drawdown %
+Lowest 
+Sharpe Ratio
+Lowest 
+Calmar Ratio
+Lowest 
+Avg Profit % 
+#1
+-2,141.42%
+-
+4.30%
+-2,204.14%
+-3.03
+-0.22
+-2,126.26%
+ULT 10,50
+-
+CMO 14,-100,50
+ULT 10,50
+CMO 7,0,50
+WILL 14,30,80
+ULT 10,50
+#2
+-2,085.63%
+-
+5.40%
+-2,142.52%
+-2.86
+-0.22
+-1,661.73%
+MFI 40,20,70
+-
+ULT 10,60
+MFI 40,20,70
+CMO 7,0,75
+BBMiddle 35,1
+ULT 10,60
+#3
+-1,747.46%
+-
+5.77%
+-1,790.16%
+-2.67
+-0.20
+-1,650.95%
+MFI 40,20,75
+-
+ULT 10,50
+MFI 40,20,75
+ADV 30
+WILL 14,20,80
+MFI 40,20,70
+#4
+-1,675.05%
+-
+7.01%
+-1726.85%
+-2.62
+-0.19
+-1,566.36%
+ULT 10,60
+-
+ULT 10,70
+ULT 10,60
+ADV 25
+CMO 7,-75,0
+CMO 14,-100,50
+#5
+-1,642.78%
+-
+8.69%
+-1,709%
+-2.60
+-0.19
+-1,462.11%
+MFI 40,20,60
+-
+SMA 250
+MFI 40,20,60
+OBV 3.5
+MFI 14,30,80
+MFI 40,20,60
+#6
+-1,565.15%
+-
+8.70%
+-1,610.23%
+-2.47
+-0.17
+-1,342.12%
+CMO 14,-100,50
+-
+EMA 250
+CMO 14,-100,50
+EMA 30
+WILL 14,40,80
+MFI 40,20,75
+#7
+-1,548.27%
+-
+9.24%
+-1,583.74%
+-2.41
+-0.16
+-1,299.12%
+MFI 40,20,65
+-
+SMA 200
+MFI 40,20,65
+SMA 25
+BBMiddle 26,1
+MFI 40,20,65
+#8
+-1,292.43%
+-
+9.46%
+-1,333.55%
+-2.39
+-0.16
+-1,266.85%
+CMO 14,-100,75
+-
+EMA 200
+CMO 14,-100,75
+ADV 50
+CCI 14,-100,0
+CMO 14,-100,75
+#9
+-1,233.05%
+-
+9.97%
+-1,256.13%
+-2.37
+-0.15
+-1,204.2%
+ULT 10,70
+-
+MFI 40,20,60
+ULT 10,70
+MACD 12,26,7
+WILL 21,20,60
+ULT 10,70
+#10
+-827.57%
+-
+10.61%
+-867.90%
+-2.36
+-0.15
+-668.58%
+CMO 7,-100,50
+-
+SMA 100
+CMO 7,-100,50
+STO 40,5,3
+CCI 21,0,100
+CMO 7,-100,50
+Worst 10 Overall by Performance Metric
+*MINIMUM 1,000 TRADES
+
+
+===== PAGE 7 =====
+
+Copyright 2016 © OptionAlpha™ All Rights Reserved. Reproduction and/or Distribution Strictly Prohibited Without Prior Written Consent From Company.
+!8
+Top 10 Settings for Short-Term Trades
+Highest 
+Net Profit %
+Highest 
+CAGR %
+Highest 
+Win Rate %
+Lowest 
+Drawdown %
+Highest 
+Sharpe Ratio
+Highest 
+Calmar Ratio
+Highest 
+Avg Profit % 
+#1
+58.83%
+2.34%
+74.42%
+-29.47%
+0.57
+0.24
+5.91%
+RSI 7,40,70
+RSI 7,40,70
+RSI 7,20,70
+EMA 15
+MFI 14,30,65
+MFI 14,30,65
+RSI 7,20,70
+#2
+33.40%
+1.45%
+73.90%
+-29.56%
+0.55
+0.20
+4.95%
+ULT 40,60
+ULT 40,60
+RSI 7,25,70
+STO 26,5,5
+MFI 14,25,65
+RSI 7,20,60
+RSI 7,25,70
+#3
+33.19%
+1.44%
+73.04%
+-30.70%
+0.54
+0.19
+4.47%
+WILL 40,40,60
+WILL 40,40,60
+CCI 40,-200,0
+STO 26,10,3
+MFI 14,20,65
+MFI 14,25,65
+RSI 7,20,65
+#4
+31.30%
+1.37%
+71.85%
+-33.49%
+0.50
+0.19
+4.27%
+MFI 14,40,65
+MFI 14,40,65
+CCI 21,-200,100
+STO 12,5,3
+RSI 7,25,70
+CCI 40,-200,0
+CCI 40,-200,0
+#5
+30.57%
+1.34%
+71.84%
+-33.54%
+0.49
+0.19
+4.18%
+CCI 21,-100,200
+CCI 21,-100,200
+RSI 7,20,65
+STO 12,5,5
+RSI 7,20,70
+RSI 7,20,70
+CCI 21,-200,100
+#6
+27.27%
+1.21%
+71.83%
+-35.10%
+0.49
+0.18
+3.94%
+RSI 7,35,65
+RSI 7,35,65
+RSI 7,20,60
+CMO 7,0,50
+CCI 40,-200,0
+RSI 7,30,65
+RSI 7,20,60
+#7
+26.94%
+1.20%
+71.42%
+-36.25%
+0.48
+0.18
+3.64%
+RSI 7,40,65
+RSI 7,40,65
+RSI 7,25,65
+STO 8,5,5
+MFI 14,25,60
+MFI 14,20,65
+MFI 14,20,65
+#8
+25.74%
+1.15%
+70.89%
+-36.58%
+0.48
+0.18
+3.51%
+MFI 14,35,65
+MFI 14,35,65
+BB 35,1
+STO 8,10,3
+RSI 7,20,60
+RSI 7,20,65
+RSI 7,25,65
+#9
+25.23%
+1.13%
+70.51%
+-37.35%
+0.47
+0.17
+3.42%
+STO 21,10,3 (20,80) STO 21,10,3 (20,80)
+RSI 7,25,60
+STO 12,10,3
+RSI 7,30,65
+RSI 7,25,70
+MFI 14,25,65
+#10
+24.99%
+1.12%
+68.38%
+-38.53%
+0.47
+0.17
+2.74%
+CCI 21,-100,100
+CCI 21,-100,100
+CCI 14,-200,100
+STO 8,5,3
+RSI 7,25,65
+CCI 21,-200,100
+RSI 7,25,60
+*MINIMUM 1,000 TRADES *AVERAGE DAYS IN TRADE 30 DAYS OR LESS
+
+
+===== PAGE 8 =====
+
+Copyright 2016 © OptionAlpha™ All Rights Reserved. Reproduction and/or Distribution Strictly Prohibited Without Prior Written Consent From Company.
+!9
+Top 10 Settings for Medium-Term Trades
+Highest 
+Net Profit %
+Highest 
+CAGR %
+Highest 
+Win Rate %
+Lowest 
+Drawdown %
+Highest 
+Sharpe Ratio
+Highest 
+Calmar Ratio
+Highest 
+Avg Profit % 
+#1
+305.18%
+7.25%
+82.65%
+-2.53%
+0.83
+0.39
+24.72%
+ULT 40,70
+ULT 40,70
+RSI 21,35,65
+MFI 21,30,65
+ULT 30,70
+ULT 30,70
+MFI 40,35,70
+#2
+234.69%
+6.23%
+80.49%
+-2.55%
+0.82
+0.29
+21.37%
+RSI 7,40,80
+RSI 7,40,80
+MFI 40,35,70
+MFI 40,35,65
+TRIX 30
+MFI 40,35,65
+ULT 30,70
+#3
+198.08%
+5.62%
+80.46%
+-2.57%
+0.80
+0.28
+17.83%
+RSI 7,35,80
+RSI 7,35,80
+MFI 40,35,65
+MFI 14,20,75
+SMACross 50,100
+SMACross 50,100
+RSI 21,35,65
+#4
+195.66%
+5.57%
+79.94%
+-3.26%
+0.80
+0.27
+15.55%
+CCI 14,-100,200
+CCI 14,-100,200
+RSI 14,30,70
+MFI 21,25,75
+ARO 100
+BB 50,2
+MFI 40,35,65
+#5
+189.13%
+5.45%
+78.98%
+-3.55%
+0.79
+0.26
+14.44%
+MFI 14,40,80
+MFI 14,40,80
+BB 50,2
+RSI 7,20,75
+OBV 20,30
+MFI 40,35,70
+MFI 21,25,75
+#6
+170.41%
+5.10%
+78.61%
+-3.56%
+0.78
+0.26
+13.50%
+MFI 21,40,75
+MFI 21,40,75
+RSI 21,40,60
+MFI 14,20,80
+TRIX 25
+TRIX 30
+ARO 100
+#7
+166.16%
+5.02%
+78.27%
+-3.76%
+0.75
+0.26
+12.46%
+CCI 14,0,200
+CCI 14,0,200
+MFI 21,25,75
+MFI 21,30,70
+SMACross 20,100
+ARO 100
+RSI 14,30,70
+#8
+152.61%
+4.74%
+77.30%
+-3.84%
+0.74
+0.25
+12.02%
+CCI 40,-100,200
+CCI 40,-100,200
+CCI 40,-200,100
+RSI 21,35,65
+OBV 15,20
+MFI 14,20,80
+SMACross 50,100
+#9
+150.06%
+4.69%
+76.26%
+-3.96%
+0.73
+0.24
+11.61%
+MFI 14,35,80
+MFI 14,35,80
+RSI 14,35,65
+RSI 14,30,70
+ULT 40,70
+MFI 21,35,65
+MFI 14,20,80
+#10
+146.19%
+4.61%
+75.86%
+-4.26%
+0.70
+0.24
+10.93%
+RSI 7,30,80
+RSI 7,30,80
+RSI 7,20,75
+MFI 40,40,60
+MFI 40,35,65
+RSI 21,35,65
+BB 50,2
+*MINIMUM 1,000 TRADES *AVERAGE DAYS IN TRADE 30-200 DAYS
