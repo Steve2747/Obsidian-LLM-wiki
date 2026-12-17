@@ -1,0 +1,4 @@
+{"finished_at":"2026-12-17T23:04:05Z","reason_codes":["RECOVERY_CONFLICT"],"receipt_id":"receipt_cd51184435764f449ab878fd81ec8827","run_id":"run_8cef02e357e3480b832e79f71407ec30","verdict":"failed"}
+{"finished_at":"2026-12-17T23:24:41Z","reason_codes":["GIT_CHECKPOINT_FAILED"],"receipt_id":"receipt_0bff3a033ee64d149345f3f94cea18fd","run_id":"run_26a2cf4b1d4641f981b7811a733a1b01","verdict":"failed"}
+{"finished_at":"2026-12-17T23:26:45Z","reason_codes":["GIT_CHECKPOINT_FAILED"],"receipt_id":"receipt_73e063d902a64beea994edacb9ab0780","run_id":"run_a72306f6617c4abba17f5a52f1a60b17","verdict":"failed"}
+{"finished_at":"2026-12-17T23:27:50Z","reason_codes":["REVIEW_REQUIRED","SOURCE_NEW","UNCERTAINTY_REVIEW_REQUIRED","VALIDATION_PASSED"],"receipt_id":"receipt_bf57d789d6704e16b3d0ca5f85921d1c","run_id":"run_97e9fb6bfdb54230b47d7139e548c67d","verdict":"held"}
