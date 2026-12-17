@@ -1,0 +1,139 @@
+{
+  "case_id": "case_fefdf9c1a73f99ba4b64",
+  "case_revision": 1,
+  "case_type": "proposal",
+  "created_at": "2026-12-17T23:28:32Z",
+  "decision": null,
+  "dependencies": [],
+  "etag": "f0e5f1858f18d5db06444d822da90d83cdf39b40834b6c820b55c00364c042a3",
+  "evidence": [
+    {
+      "anchor": "The VIX short call ladder involves selling an at-the-money VIX call and using the credit from the sale of the ATM call to purchase two out-of-the-money VIX calls with the same expiration.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    },
+    {
+      "anchor": "The “Doomsday Hedge” component is entered by going long the 0.10 delta VIX call options with approximately 120 days to expiration.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    },
+    {
+      "anchor": "The worst thing that could happen is for the VIX to rise slightly and settle right at or near our long call strikes, $28 and $30.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    },
+    {
+      "anchor": "the maximum risk on the trade occurs if the VIX rallies slightly and expires near or between the long strikes.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    },
+    {
+      "anchor": "we believe a very small allocation target for the combined position could start around 0.25% each month. The recurring, laddered monthly entries build a hedge with approximately 1% overall allocation.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    },
+    {
+      "anchor": "having the hedge on before the market event was the important piece of the puzzle.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    },
+    {
+      "anchor": "Today’s pricing on the “Doomsday Hedge” makes it impractical.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    }
+  ],
+  "initial_evidence_count": 7,
+  "issue_fingerprint": "fefdf9c1a73f99ba4b64eae39fba3927661629874c63c7aca7f4acd8253416b7",
+  "kit_version": "2.1.1",
+  "new_evidence_count": 0,
+  "originating_runs": [
+    "run_23e9087b0b914e1bb8445d1403cb1470"
+  ],
+  "payload": {
+    "epistemic": {
+      "confidence": null,
+      "context_decisions": [],
+      "outcome": "needs_review",
+      "scope_limits": [],
+      "uncertainties": [
+        {
+          "affected_paths": [],
+          "category": "source_quality",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The frozen source contains no usable content; a fuller source would be required before any page could be proposed.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md"
+          ],
+          "statement": "The 'Giving Your Agent Memory' source is an 11-line stub with only 'hermes memory setup' and malformed metadata (creator is a date string); it supports no substantive Wiki claim."
+        },
+        {
+          "affected_paths": [],
+          "category": "temporal",
+          "material": true,
+          "resolution": {
+            "action": "request_human_decision",
+            "context_paths": [],
+            "rationale": "The discrepancy affects provenance and the page's dating; a human should confirm the intended publication date before the page is finalized.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+          ],
+          "statement": "The VIX source frontmatter gives 2001-10-13, while the case study describes entries and exits from November 2019 through March 2020; the publication date appears inconsistent with the case-study timeline."
+        },
+        {
+          "affected_paths": [],
+          "category": "source_quality",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The limitation is inherent in the source; the Guide presents the approach with that caveat rather than claiming independent verification.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+          ],
+          "statement": "The Microsoft To Do source is promotional and describes a specific third-party sync tool; it does not provide independent validation of long-term sync behavior or the post-To Do CalDAV bridge."
+        },
+        {
+          "affected_paths": [],
+          "category": "evidence_gap",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The page will state the hypothesis and its limits; no amount of source reading can turn a hypothesis into proof.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md"
+          ],
+          "statement": "The NSA weak-Diffie-Hellman explanation is a proposed hypothesis, not proof; the source cannot establish that NSA is performing the attack."
+        }
+      ]
+    },
+    "proposal_id": "proposal_17c9ecccf00384eb337b7850",
+    "validation_reason_codes": [
+      "REVIEW_REQUIRED",
+      "SOURCE_NEW",
+      "UNCERTAINTY_REVIEW_REQUIRED",
+      "VALIDATION_PASSED"
+    ]
+  },
+  "priority": "normal",
+  "proposal_revisions": [
+    "proposal_17c9ecccf00384eb337b7850"
+  ],
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "REVIEW_REQUIRED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED"
+  ],
+  "review_domain": "wiki",
+  "schema_version": "1.0.0",
+  "status": "awaiting_review",
+  "target": "Wiki/Concepts/vix-hedging-strategy.md",
+  "target_base_hashes": {},
+  "updated_at": "2026-12-17T23:28:32Z"
+}

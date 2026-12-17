@@ -1,0 +1,399 @@
+{
+  "agent": {
+    "host": "unknown",
+    "integration": "generic",
+    "model": "unknown"
+  },
+  "base_targets": [],
+  "changes": [
+    {
+      "content": "---\ntype: Guide\nknowledge_shape: \"playbook\"\ntags:\n  - \"guide\"\ntopics:\n  []\nstatus: seed\ncreated: \"2026-12-17\"\nupdated: \"2026-12-17\"\nsources:\n  - \"[[Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study]]\"\nsource_count: 1\naliases:\n  []\norigin: ai\nauthor: \"ai:unknown\"\ngenerated:\n  by: \"unknown\"\n  at: \"2026-12-17T23:27:46Z\"\nverified: []\n---\n\n# VIX hedging strategy\n\nA two-component VIX hedge—a short call ladder plus 0.10-delta Doomsday calls—its risk/allocation logic, the 2019-2020 Pandemic Crash case study, and why post-pandemic pricing makes it less practical.\n\n## Outcome\n\nProtect a portfolio from short-term volatility spikes and extreme tail-risk events. The hedge has two trades: a VIX short call ladder and a long 0.10-delta VIX “Doomsday” call position. The ladder is ideally costless or defined-risk; the Doomsday calls are cheap tail insurance. This is one of many hedging approaches, not a cure-all.\n\nIt builds on the index definition in [[Wiki/Concepts/the-vix-index|The VIX index]].\n\n## Process\n\n1. Short call ladder: sell an at-the-money VIX call and use the credit to buy two out-of-the-money VIX calls with the same expiration. Ideally the extra calls sit inside the long leg of the first spread for earlier protection. Target expiration is about 120 days. Enter for a small credit or break-even, making it a costless hedge with defined risk. Initial risk is the difference between the short call and the closest long call times the number of spreads. Example: sell an $18 strike, buy a $28 inside call and a $30 call; net cost $0.00; the $10 spread width is the risk before any credit.\n\n2. Doomsday Hedge: buy 0.10-delta VIX call options with about 120 days to expiration. They profit from a Black Swan-type tail event; if volatility rises by multiple standard deviations, profit potential is theoretically unlimited. They are meant for extreme events, so the likelihood of profit is low and no profit targets are set.\n\n3. Management: remove hedges in parts when volatility spikes, just as they were added in two components. Set 1.5x profit-taking GTC orders on the inside long call of the short call ladder. Do not set profit targets for the Doomsday calls. The worst case is a slight VIX rise that settles near or between the long strikes—the “valley of death”—because volatility increased but not enough or not early enough to realize a profit. If volatility declines, the ladder can expire worthless for breakeven or a small credit; if volatility spikes early, the long calls can rise faster than the short loses.\n\n4. Risk and allocation: maximum ladder risk is the spread width between the short and closest long call minus any credit; maximum Doomsday risk is the premium paid; combined maximum risk is the sum. A small allocation target could start around 0.25% per month, with recurring laddered monthly entries building roughly 1% overall allocation. The case study used entries on November 19, December 19, and January 24, 2020, with ladder risk of $555, $720, and $735 respectively and Doomsday purchases at $40/$45 and $40/$35 strikes. During the February-March 2020 sell-off, some inside legs were sold for profit, some Doomsday contracts were closed, and the final May Doomsday layer was sold for a large multiple of its cost. The total hedge was around 0.75% of capital before the crash; some legs were sold early, and some Doomsday contracts remained.\n\n5. Post-pandemic: today's pricing makes the ladder wider and higher-risk and the Doomsday calls much more expensive ($80 strikes versus $35/$40 in the case study). The strategy may become practical again; watch pricing and P&L, look for cheaper entries, and consider other hedging approaches.\n\n## Considerations\n\nHedging trades off risk and profitability: protecting a 10% drop is more expensive than protecting a 20% drop. There is no perfect hedge, and insurance costs money. Correlations tend to break down during volatility events, so diversification alone may not protect a portfolio. Risk-defined positions, a low overall allocation, and a VIX hedge performed well in the case study, but management is discretionary and some legs were sold early. The strategy is specific to VIX options and current market conditions; it is not investment advice, and the retrospective case study includes hindsight.\n\n## Verification\n\nUse payoff diagrams and explicit risk calculations. Track GTC orders and fills, review hedge allocation against portfolio capital, and test scenarios: VIX unchanged, a slight rise, an early sharp spike, and a prolonged high-volatility period. Compare post-pandemic pricing with the case study, and maintain the hedge before spikes rather than after.\n\n## Limitations\n\nThe case study is retrospective and includes discretionary exits; current VIX pricing makes the example less practical, and the strategy is not suitable for every portfolio or market outlook.\n\n## Related\n\n- [[Wiki/Concepts/the-vix-index]]\n\n## Sources\n\n- [[Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study]]\n",
+      "operation": "create",
+      "path": "Wiki/Concepts/vix-hedging-strategy.md",
+      "template_ref": "_templates/guide-note.md"
+    }
+  ],
+  "content_sha256": "28a2e6c9781010ef4a62a794341de83d56acf1771c37448843b5a66d4cdb34bc",
+  "context_budget": {
+    "budget_version": "1.0.0",
+    "enforced_scope": "deterministic_assignment_only",
+    "estimated_assigned_input_tokens": 25889,
+    "expandable_file_bytes": 0,
+    "known_instruction_profiles": {
+      "generic_repo_agent": {
+        "estimated_tokens": 3868,
+        "known_static_bytes": 15472,
+        "paths": [
+          "AGENTS.md",
+          ".agents/skills/llm-wiki-librarian/SKILL.md"
+        ]
+      },
+      "hermes_bridge": {
+        "estimated_tokens": 3368,
+        "known_static_bytes": 13469,
+        "paths": [
+          "AGENTS.md",
+          ".hermes/plugins/agentic-librarian/skills/agentic-librarian/SKILL.md"
+        ]
+      }
+    },
+    "max_assigned_input_tokens": 40000,
+    "max_model_tokens_per_run": 50000,
+    "output_token_reserve": 10000,
+    "required_file_bytes": 87589,
+    "status": "within_budget",
+    "thin_contract_bytes": 15966,
+    "total_provider_context_enforced": false,
+    "unmeasured_host_context": [
+      "provider system instructions",
+      "tool schemas",
+      "prior conversation and tool history",
+      "host-managed memory or background agents"
+    ]
+  },
+  "context_selection": {
+    "candidate_paths": [],
+    "consulted_paths": [
+      "Raw/28 llama.cpp Flags You Should Know 1.md",
+      "Raw/Articles/Authentication and authorization basics.md",
+      "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md",
+      "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md",
+      "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md",
+      "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+      "Raw/Articles/What Is Post-Quantum Cryptography.md"
+    ],
+    "diagnostics": {
+      "required_target_count": 0,
+      "selected_count": 0,
+      "source_selection_count": 7
+    },
+    "provider": "wiki_catalog",
+    "selection_version": "1.0.0"
+  },
+  "created_at": "2026-12-17T23:27:46Z",
+  "dependencies": [],
+  "epistemic": {
+    "confidence": null,
+    "context_decisions": [],
+    "outcome": "needs_review",
+    "scope_limits": [],
+    "uncertainties": [
+      {
+        "affected_paths": [],
+        "category": "source_quality",
+        "material": true,
+        "resolution": {
+          "action": "cannot_resolve",
+          "context_paths": [],
+          "rationale": "The frozen source contains no usable content; a fuller source would be required before any page could be proposed.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md"
+        ],
+        "statement": "The 'Giving Your Agent Memory' source is an 11-line stub with only 'hermes memory setup' and malformed metadata (creator is a date string); it supports no substantive Wiki claim."
+      },
+      {
+        "affected_paths": [],
+        "category": "temporal",
+        "material": true,
+        "resolution": {
+          "action": "request_human_decision",
+          "context_paths": [],
+          "rationale": "The discrepancy affects provenance and the page's dating; a human should confirm the intended publication date before the page is finalized.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+        ],
+        "statement": "The VIX source frontmatter gives 2001-10-13, while the case study describes entries and exits from November 2019 through March 2020; the publication date appears inconsistent with the case-study timeline."
+      },
+      {
+        "affected_paths": [],
+        "category": "source_quality",
+        "material": true,
+        "resolution": {
+          "action": "cannot_resolve",
+          "context_paths": [],
+          "rationale": "The limitation is inherent in the source; the Guide presents the approach with that caveat rather than claiming independent verification.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+        ],
+        "statement": "The Microsoft To Do source is promotional and describes a specific third-party sync tool; it does not provide independent validation of long-term sync behavior or the post-To Do CalDAV bridge."
+      },
+      {
+        "affected_paths": [],
+        "category": "evidence_gap",
+        "material": true,
+        "resolution": {
+          "action": "cannot_resolve",
+          "context_paths": [],
+          "rationale": "The page will state the hypothesis and its limits; no amount of source reading can turn a hypothesis into proof.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md"
+        ],
+        "statement": "The NSA weak-Diffie-Hellman explanation is a proposed hypothesis, not proof; the source cannot establish that NSA is performing the attack."
+      }
+    ]
+  },
+  "evidence_anchors": [
+    {
+      "anchor": "The VIX short call ladder involves selling an at-the-money VIX call and using the credit from the sale of the ATM call to purchase two out-of-the-money VIX calls with the same expiration.",
+      "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+      "source_sha256": "1dd0314305a5de25003d932b8211b6d07e712f647ce3f140a5c13b590a175116"
+    },
+    {
+      "anchor": "The “Doomsday Hedge” component is entered by going long the 0.10 delta VIX call options with approximately 120 days to expiration.",
+      "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+      "source_sha256": "1dd0314305a5de25003d932b8211b6d07e712f647ce3f140a5c13b590a175116"
+    },
+    {
+      "anchor": "The worst thing that could happen is for the VIX to rise slightly and settle right at or near our long call strikes, $28 and $30.",
+      "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+      "source_sha256": "1dd0314305a5de25003d932b8211b6d07e712f647ce3f140a5c13b590a175116"
+    },
+    {
+      "anchor": "the maximum risk on the trade occurs if the VIX rallies slightly and expires near or between the long strikes.",
+      "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+      "source_sha256": "1dd0314305a5de25003d932b8211b6d07e712f647ce3f140a5c13b590a175116"
+    },
+    {
+      "anchor": "we believe a very small allocation target for the combined position could start around 0.25% each month. The recurring, laddered monthly entries build a hedge with approximately 1% overall allocation.",
+      "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+      "source_sha256": "1dd0314305a5de25003d932b8211b6d07e712f647ce3f140a5c13b590a175116"
+    },
+    {
+      "anchor": "having the hedge on before the market event was the important piece of the puzzle.",
+      "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+      "source_sha256": "1dd0314305a5de25003d932b8211b6d07e712f647ce3f140a5c13b590a175116"
+    },
+    {
+      "anchor": "Today’s pricing on the “Doomsday Hedge” makes it impractical.",
+      "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+      "source_sha256": "1dd0314305a5de25003d932b8211b6d07e712f647ce3f140a5c13b590a175116"
+    }
+  ],
+  "goal": "The batch contains six substantive sources and one stub. I proposed eight pages: four Concept pages for foundational mechanisms (Microsoft Graph authentication, weak Diffie-Hellman, the VIX index, and post-quantum cryptography) and four Guide pages for practical/synthesis uses (llama-server configuration, the Microsoft To Do-to-Google Tasks migration, the VIX hedging playbook, and a cross-source quantum-safe migration synthesis). The two cryptography sources support the cross-source synthesis; the other pages are source-specific. The Hermes stub is out of scope. Several material uncertainties remain, so the proposal is routed to Review with a needs_review epistemic outcome.",
+  "kit_version": "2.1.1",
+  "mode": "review-first",
+  "model_egress": {
+    "attestation_present": false,
+    "counts": {
+      "eligible": 0,
+      "requested": 7,
+      "sent": 0,
+      "unknown": 7
+    },
+    "evidence_version": "1.0.0",
+    "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+    "records": [
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "c4ea0efdcd441ecb6a45ec77ce59c224c1a40965c507e1104cff159af6efd058",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_c4ea0efdcd441ecb6a45ec77"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "9d98d7c387a47b48a1f407ce558fee653517a2107d47a930da503693b6eda8ae",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_9d98d7c387a47b48a1f407ce"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "38a85efd74767e0cc4054e832c6cc0f3d980a96dcfb68ad9b53b6af8ef732f8b",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_38a85efd74767e0cc4054e83"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "9ee57ba8d928a1782f1313080209f63f7ea7fbbf435aa9d44d0d72afb8ca93ae",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_9ee57ba8d928a1782f131308"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "d4886ccc7cd8b16c737fb534d60bc87e58cd915f5a73ccb53a2b864276af6333",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_d4886ccc7cd8b16c737fb534"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "e58556ae5882829d91f89ac4000ff8428e6b1ac7375e5de6b72cc814ee232489",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_e58556ae5882829d91f89ac4"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "06708c02cbc9b261a6bd22763517d8d3992a2c47fd850b54868fe8ba8f6d21b3",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_06708c02cbc9b261a6bd2276"
+      }
+    ]
+  },
+  "model_provider": null,
+  "model_usage": null,
+  "overlap_candidates": [],
+  "page_plan": [
+    {
+      "action": "create",
+      "evidence_anchors": [
+        {
+          "anchor": "The VIX short call ladder involves selling an at-the-money VIX call and using the credit from the sale of the ATM call to purchase two out-of-the-money VIX calls with the same expiration.",
+          "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+          "source_sha256": "3e50eb3c3b75b77acebc562195ff795554996eb5f6a65e364c5adea3018a6f05"
+        },
+        {
+          "anchor": "The “Doomsday Hedge” component is entered by going long the 0.10 delta VIX call options with approximately 120 days to expiration.",
+          "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+          "source_sha256": "3e50eb3c3b75b77acebc562195ff795554996eb5f6a65e364c5adea3018a6f05"
+        },
+        {
+          "anchor": "The worst thing that could happen is for the VIX to rise slightly and settle right at or near our long call strikes, $28 and $30.",
+          "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+          "source_sha256": "3e50eb3c3b75b77acebc562195ff795554996eb5f6a65e364c5adea3018a6f05"
+        },
+        {
+          "anchor": "the maximum risk on the trade occurs if the VIX rallies slightly and expires near or between the long strikes.",
+          "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+          "source_sha256": "3e50eb3c3b75b77acebc562195ff795554996eb5f6a65e364c5adea3018a6f05"
+        },
+        {
+          "anchor": "we believe a very small allocation target for the combined position could start around 0.25% each month. The recurring, laddered monthly entries build a hedge with approximately 1% overall allocation.",
+          "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+          "source_sha256": "3e50eb3c3b75b77acebc562195ff795554996eb5f6a65e364c5adea3018a6f05"
+        },
+        {
+          "anchor": "having the hedge on before the market event was the important piece of the puzzle.",
+          "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+          "source_sha256": "3e50eb3c3b75b77acebc562195ff795554996eb5f6a65e364c5adea3018a6f05"
+        },
+        {
+          "anchor": "Today’s pricing on the “Doomsday Hedge” makes it impractical.",
+          "source_ref": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+          "source_sha256": "3e50eb3c3b75b77acebc562195ff795554996eb5f6a65e364c5adea3018a6f05"
+        }
+      ],
+      "knowledge_shape": "playbook",
+      "note_type": "guide",
+      "page_role": "knowledge",
+      "rationale": "The source is a detailed case study/playbook for a two-component VIX hedge; a Guide page captures the setup, risk logic, management rules, and historical outcome for portfolio-risk decisions.",
+      "related_page_titles": [
+        "The VIX index"
+      ],
+      "related_paths": [],
+      "sections": [
+        {
+          "heading": "Outcome",
+          "markdown": "Protect a portfolio from short-term volatility spikes and extreme tail-risk events. The hedge has two trades: a VIX short call ladder and a long 0.10-delta VIX “Doomsday” call position. The ladder is ideally costless or defined-risk; the Doomsday calls are cheap tail insurance. This is one of many hedging approaches, not a cure-all.\n\nIt builds on the index definition in [[Wiki/Concepts/the-vix-index|The VIX index]]."
+        },
+        {
+          "heading": "Process",
+          "markdown": "1. Short call ladder: sell an at-the-money VIX call and use the credit to buy two out-of-the-money VIX calls with the same expiration. Ideally the extra calls sit inside the long leg of the first spread for earlier protection. Target expiration is about 120 days. Enter for a small credit or break-even, making it a costless hedge with defined risk. Initial risk is the difference between the short call and the closest long call times the number of spreads. Example: sell an $18 strike, buy a $28 inside call and a $30 call; net cost $0.00; the $10 spread width is the risk before any credit.\n\n2. Doomsday Hedge: buy 0.10-delta VIX call options with about 120 days to expiration. They profit from a Black Swan-type tail event; if volatility rises by multiple standard deviations, profit potential is theoretically unlimited. They are meant for extreme events, so the likelihood of profit is low and no profit targets are set.\n\n3. Management: remove hedges in parts when volatility spikes, just as they were added in two components. Set 1.5x profit-taking GTC orders on the inside long call of the short call ladder. Do not set profit targets for the Doomsday calls. The worst case is a slight VIX rise that settles near or between the long strikes—the “valley of death”—because volatility increased but not enough or not early enough to realize a profit. If volatility declines, the ladder can expire worthless for breakeven or a small credit; if volatility spikes early, the long calls can rise faster than the short loses.\n\n4. Risk and allocation: maximum ladder risk is the spread width between the short and closest long call minus any credit; maximum Doomsday risk is the premium paid; combined maximum risk is the sum. A small allocation target could start around 0.25% per month, with recurring laddered monthly entries building roughly 1% overall allocation. The case study used entries on November 19, December 19, and January 24, 2020, with ladder risk of $555, $720, and $735 respectively and Doomsday purchases at $40/$45 and $40/$35 strikes. During the February-March 2020 sell-off, some inside legs were sold for profit, some Doomsday contracts were closed, and the final May Doomsday layer was sold for a large multiple of its cost. The total hedge was around 0.75% of capital before the crash; some legs were sold early, and some Doomsday contracts remained.\n\n5. Post-pandemic: today's pricing makes the ladder wider and higher-risk and the Doomsday calls much more expensive ($80 strikes versus $35/$40 in the case study). The strategy may become practical again; watch pricing and P&L, look for cheaper entries, and consider other hedging approaches."
+        },
+        {
+          "heading": "Considerations",
+          "markdown": "Hedging trades off risk and profitability: protecting a 10% drop is more expensive than protecting a 20% drop. There is no perfect hedge, and insurance costs money. Correlations tend to break down during volatility events, so diversification alone may not protect a portfolio. Risk-defined positions, a low overall allocation, and a VIX hedge performed well in the case study, but management is discretionary and some legs were sold early. The strategy is specific to VIX options and current market conditions; it is not investment advice, and the retrospective case study includes hindsight."
+        },
+        {
+          "heading": "Verification",
+          "markdown": "Use payoff diagrams and explicit risk calculations. Track GTC orders and fills, review hedge allocation against portfolio capital, and test scenarios: VIX unchanged, a slight rise, an early sharp spike, and a prolonged high-volatility period. Compare post-pandemic pricing with the case study, and maintain the hedge before spikes rather than after."
+        }
+      ],
+      "status": "seed",
+      "summary": "A two-component VIX hedge—a short call ladder plus 0.10-delta Doomsday calls—its risk/allocation logic, the 2019-2020 Pandemic Crash case study, and why post-pandemic pricing makes it less practical.",
+      "title": "VIX hedging strategy",
+      "topics": [],
+      "uncertainty": "The case study is retrospective and includes discretionary exits; current VIX pricing makes the example less practical, and the strategy is not suitable for every portfolio or market outlook."
+    }
+  ],
+  "policy_version": "1.0.0",
+  "preflight_id": "preflight_58c27169abe42cdcadc88ecf",
+  "proposal_id": "proposal_17c9ecccf00384eb337b7850",
+  "protocol_version": "1.0.0",
+  "rationale": "The batch contains six substantive sources and one stub. I proposed eight pages: four Concept pages for foundational mechanisms (Microsoft Graph authentication, weak Diffie-Hellman, the VIX index, and post-quantum cryptography) and four Guide pages for practical/synthesis uses (llama-server configuration, the Microsoft To Do-to-Google Tasks migration, the VIX hedging playbook, and a cross-source quantum-safe migration synthesis). The two cryptography sources support the cross-source synthesis; the other pages are source-specific. The Hermes stub is out of scope. Several material uncertainties remain, so the proposal is routed to Review with a needs_review epistemic outcome.",
+  "reason_codes": [
+    "REVIEW_REQUIRED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED"
+  ],
+  "recall_cue": {
+    "conflict_types": [],
+    "operation": "create",
+    "requested_decision": "needs_review",
+    "review_domain": "wiki",
+    "system": "librarian",
+    "topics": [],
+    "uncertainty_categories": [
+      "evidence_gap",
+      "source_quality",
+      "temporal"
+    ]
+  },
+  "review_domain": "wiki",
+  "run_id": "run_semantic_211fdbe94544b7b9f2caa601",
+  "schema_version": "1.0.0",
+  "semantic_contract_version": "2.0.0",
+  "semantic_input_sha256": "7a0920e8292bd41d9efa451a55643d3f17b299a7c3d43e4aa1b2d6328ef36718",
+  "source_refs": [
+    "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+  ],
+  "usage_measurement": {
+    "assignment_estimate_is_total_provider_usage": false,
+    "source": "not_reported"
+  },
+  "work_contract_id": "contract_a81e9fceebe07ac72e3e7aec"
+}
