@@ -1,0 +1,131 @@
+{
+  "case_id": "case_6418011c7cb02de7e2fe",
+  "case_revision": 1,
+  "case_type": "proposal",
+  "created_at": "2026-12-17T23:28:24Z",
+  "decision": null,
+  "dependencies": [],
+  "etag": "2ea0d70ac0f716a4a87b6361b8a0672a9008f147be2ec540925a2d06e3d96706",
+  "evidence": [
+    {
+      "anchor": "is a benchmark index where expected future volatility is calculated based on put and call option pricing in the S&P 500 index (SPX options).",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    },
+    {
+      "anchor": "The VIX index is a 30-day representation of volatility expectations for the S&P 500.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    },
+    {
+      "anchor": "The VIX is often referred to as a fear index because investors may buy VIX futures as a hedge against long stock positions, causing the VIX to increase in times of uncertainty.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    },
+    {
+      "anchor": "High VIX index levels typically correspond with declining equity prices.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    },
+    {
+      "anchor": "From a contrarian perspective, extreme readings on the VIX may indicate near-term or long-term bottoms in equity prices.",
+      "source": "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+    }
+  ],
+  "initial_evidence_count": 5,
+  "issue_fingerprint": "6418011c7cb02de7e2fe8e697227a627df40dc9f68c6d45262eabbb98b4951db",
+  "kit_version": "2.1.1",
+  "new_evidence_count": 0,
+  "originating_runs": [
+    "run_f305e5692d06431dad5177fcbfb7d4dd"
+  ],
+  "payload": {
+    "epistemic": {
+      "confidence": null,
+      "context_decisions": [],
+      "outcome": "needs_review",
+      "scope_limits": [],
+      "uncertainties": [
+        {
+          "affected_paths": [],
+          "category": "source_quality",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The frozen source contains no usable content; a fuller source would be required before any page could be proposed.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md"
+          ],
+          "statement": "The 'Giving Your Agent Memory' source is an 11-line stub with only 'hermes memory setup' and malformed metadata (creator is a date string); it supports no substantive Wiki claim."
+        },
+        {
+          "affected_paths": [],
+          "category": "temporal",
+          "material": true,
+          "resolution": {
+            "action": "request_human_decision",
+            "context_paths": [],
+            "rationale": "The discrepancy affects provenance and the page's dating; a human should confirm the intended publication date before the page is finalized.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+          ],
+          "statement": "The VIX source frontmatter gives 2001-10-13, while the case study describes entries and exits from November 2019 through March 2020; the publication date appears inconsistent with the case-study timeline."
+        },
+        {
+          "affected_paths": [],
+          "category": "source_quality",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The limitation is inherent in the source; the Guide presents the approach with that caveat rather than claiming independent verification.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+          ],
+          "statement": "The Microsoft To Do source is promotional and describes a specific third-party sync tool; it does not provide independent validation of long-term sync behavior or the post-To Do CalDAV bridge."
+        },
+        {
+          "affected_paths": [],
+          "category": "evidence_gap",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The page will state the hypothesis and its limits; no amount of source reading can turn a hypothesis into proof.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md"
+          ],
+          "statement": "The NSA weak-Diffie-Hellman explanation is a proposed hypothesis, not proof; the source cannot establish that NSA is performing the attack."
+        }
+      ]
+    },
+    "proposal_id": "proposal_ea25ca9d03911d09dc871383",
+    "validation_reason_codes": [
+      "REVIEW_REQUIRED",
+      "SOURCE_NEW",
+      "UNCERTAINTY_REVIEW_REQUIRED",
+      "VALIDATION_PASSED"
+    ]
+  },
+  "priority": "normal",
+  "proposal_revisions": [
+    "proposal_ea25ca9d03911d09dc871383"
+  ],
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "REVIEW_REQUIRED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED"
+  ],
+  "review_domain": "wiki",
+  "schema_version": "1.0.0",
+  "status": "awaiting_review",
+  "target": "Wiki/Concepts/the-vix-index.md",
+  "target_base_hashes": {},
+  "updated_at": "2026-12-17T23:28:24Z"
+}
