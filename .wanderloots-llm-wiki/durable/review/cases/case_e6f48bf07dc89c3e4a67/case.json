@@ -1,0 +1,139 @@
+{
+  "case_id": "case_e6f48bf07dc89c3e4a67",
+  "case_revision": 1,
+  "case_type": "proposal",
+  "created_at": "2026-12-17T23:28:03Z",
+  "decision": null,
+  "dependencies": [],
+  "etag": "386235589637ff9e90d5702d4ac0c6621d587a34eee19a82af1198f848f78417",
+  "evidence": [
+    {
+      "anchor": "Microsoft is retiring Microsoft To Do on June 30, 2027.",
+      "source": "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+    },
+    {
+      "anchor": "If you use a personal account, including a paid Microsoft 365 Personal or Family subscription, there is no replacement at all.",
+      "source": "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+    },
+    {
+      "anchor": "An export is a snapshot. The moment you save it, it starts going stale.",
+      "source": "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+    },
+    {
+      "anchor": "Tasks-To Do Sync keeps Microsoft To Do and Google Tasks in a continuous two-way sync.",
+      "source": "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+    },
+    {
+      "anchor": "updated automatically every 10 minutes, in both directions.",
+      "source": "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+    },
+    {
+      "anchor": "The sync engine runs inside your own Google account, in a Google Apps Script project that belongs to you.",
+      "source": "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+    },
+    {
+      "anchor": "after To Do retires, the Microsoft side of the bridge gives way to CalDAV",
+      "source": "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+    }
+  ],
+  "initial_evidence_count": 7,
+  "issue_fingerprint": "e6f48bf07dc89c3e4a6793a50af40b6a2212652b005f43ea314b7700384cef64",
+  "kit_version": "2.1.1",
+  "new_evidence_count": 0,
+  "originating_runs": [
+    "run_f0da8951033f411aa648d95120eb64fb"
+  ],
+  "payload": {
+    "epistemic": {
+      "confidence": null,
+      "context_decisions": [],
+      "outcome": "needs_review",
+      "scope_limits": [],
+      "uncertainties": [
+        {
+          "affected_paths": [],
+          "category": "source_quality",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The frozen source contains no usable content; a fuller source would be required before any page could be proposed.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md"
+          ],
+          "statement": "The 'Giving Your Agent Memory' source is an 11-line stub with only 'hermes memory setup' and malformed metadata (creator is a date string); it supports no substantive Wiki claim."
+        },
+        {
+          "affected_paths": [],
+          "category": "temporal",
+          "material": true,
+          "resolution": {
+            "action": "request_human_decision",
+            "context_paths": [],
+            "rationale": "The discrepancy affects provenance and the page's dating; a human should confirm the intended publication date before the page is finalized.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+          ],
+          "statement": "The VIX source frontmatter gives 2001-10-13, while the case study describes entries and exits from November 2019 through March 2020; the publication date appears inconsistent with the case-study timeline."
+        },
+        {
+          "affected_paths": [],
+          "category": "source_quality",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The limitation is inherent in the source; the Guide presents the approach with that caveat rather than claiming independent verification.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+          ],
+          "statement": "The Microsoft To Do source is promotional and describes a specific third-party sync tool; it does not provide independent validation of long-term sync behavior or the post-To Do CalDAV bridge."
+        },
+        {
+          "affected_paths": [],
+          "category": "evidence_gap",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The page will state the hypothesis and its limits; no amount of source reading can turn a hypothesis into proof.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md"
+          ],
+          "statement": "The NSA weak-Diffie-Hellman explanation is a proposed hypothesis, not proof; the source cannot establish that NSA is performing the attack."
+        }
+      ]
+    },
+    "proposal_id": "proposal_c41457b055aa0d33a7de898d",
+    "validation_reason_codes": [
+      "REVIEW_REQUIRED",
+      "SOURCE_NEW",
+      "UNCERTAINTY_REVIEW_REQUIRED",
+      "VALIDATION_PASSED"
+    ]
+  },
+  "priority": "normal",
+  "proposal_revisions": [
+    "proposal_c41457b055aa0d33a7de898d"
+  ],
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "REVIEW_REQUIRED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED"
+  ],
+  "review_domain": "wiki",
+  "schema_version": "1.0.0",
+  "status": "awaiting_review",
+  "target": "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md",
+  "target_base_hashes": {},
+  "updated_at": "2026-12-17T23:28:03Z"
+}
