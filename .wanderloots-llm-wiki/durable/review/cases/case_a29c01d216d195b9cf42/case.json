@@ -1,0 +1,131 @@
+{
+  "case_id": "case_a29c01d216d195b9cf42",
+  "case_revision": 1,
+  "case_type": "proposal",
+  "created_at": "2026-12-17T23:28:17Z",
+  "decision": null,
+  "dependencies": [],
+  "etag": "cd3bc19942cde7adcb6deff13387fc76667482d671de5924f9666b2e1b193dab",
+  "evidence": [
+    {
+      "anchor": "an adversary can perform a single enormous computation to “crack” a particular prime, then easily break any individual connection that uses that prime.",
+      "source": "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md"
+    },
+    {
+      "anchor": "Even if an adversary can’t crack the encryption that protects our secrets at the moment, it could still be beneficial to capture encrypted data and hold onto it, in the hopes that a quantum computer will break the encryption down the road.",
+      "source": "Raw/Articles/What Is Post-Quantum Cryptography.md"
+    },
+    {
+      "anchor": "The process can take 10 to 20 years, partly because companies have to respond to the changes by building the algorithms into products and services we use every day.",
+      "source": "Raw/Articles/What Is Post-Quantum Cryptography.md"
+    },
+    {
+      "anchor": "we can’t prove for certain that NSA is doing this.",
+      "source": "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md"
+    },
+    {
+      "anchor": "The first algorithms NIST announced for post-quantum cryptography are based on structured lattices and hash functions, two families of math problems that could resist a quantum computer's assault.",
+      "source": "Raw/Articles/What Is Post-Quantum Cryptography.md"
+    }
+  ],
+  "initial_evidence_count": 5,
+  "issue_fingerprint": "a29c01d216d195b9cf4233b686d666b02dbe933eb84c7e212e33333ba5289578",
+  "kit_version": "2.1.1",
+  "new_evidence_count": 0,
+  "originating_runs": [
+    "run_3299e70aa4ce4cdabcbb852d46c437cf"
+  ],
+  "payload": {
+    "epistemic": {
+      "confidence": null,
+      "context_decisions": [],
+      "outcome": "needs_review",
+      "scope_limits": [],
+      "uncertainties": [
+        {
+          "affected_paths": [],
+          "category": "source_quality",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The frozen source contains no usable content; a fuller source would be required before any page could be proposed.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md"
+          ],
+          "statement": "The 'Giving Your Agent Memory' source is an 11-line stub with only 'hermes memory setup' and malformed metadata (creator is a date string); it supports no substantive Wiki claim."
+        },
+        {
+          "affected_paths": [],
+          "category": "temporal",
+          "material": true,
+          "resolution": {
+            "action": "request_human_decision",
+            "context_paths": [],
+            "rationale": "The discrepancy affects provenance and the page's dating; a human should confirm the intended publication date before the page is finalized.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+          ],
+          "statement": "The VIX source frontmatter gives 2001-10-13, while the case study describes entries and exits from November 2019 through March 2020; the publication date appears inconsistent with the case-study timeline."
+        },
+        {
+          "affected_paths": [],
+          "category": "source_quality",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The limitation is inherent in the source; the Guide presents the approach with that caveat rather than claiming independent verification.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+          ],
+          "statement": "The Microsoft To Do source is promotional and describes a specific third-party sync tool; it does not provide independent validation of long-term sync behavior or the post-To Do CalDAV bridge."
+        },
+        {
+          "affected_paths": [],
+          "category": "evidence_gap",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The page will state the hypothesis and its limits; no amount of source reading can turn a hypothesis into proof.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md"
+          ],
+          "statement": "The NSA weak-Diffie-Hellman explanation is a proposed hypothesis, not proof; the source cannot establish that NSA is performing the attack."
+        }
+      ]
+    },
+    "proposal_id": "proposal_0f621772e462761f8ec03555",
+    "validation_reason_codes": [
+      "REVIEW_REQUIRED",
+      "SOURCE_NEW",
+      "UNCERTAINTY_REVIEW_REQUIRED",
+      "VALIDATION_PASSED"
+    ]
+  },
+  "priority": "normal",
+  "proposal_revisions": [
+    "proposal_0f621772e462761f8ec03555"
+  ],
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "REVIEW_REQUIRED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED"
+  ],
+  "review_domain": "wiki",
+  "schema_version": "1.0.0",
+  "status": "awaiting_review",
+  "target": "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md",
+  "target_base_hashes": {},
+  "updated_at": "2026-12-17T23:28:17Z"
+}
