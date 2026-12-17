@@ -1,0 +1,7 @@
+# Exact source contract for the private verified-update runtime.
+# Members do not run pip; first Check for updates fetches only locked wheels.
+cryptography==46.0.7
+cffi==2.0.0
+packaging==25.0
+pycparser==2.22
+typing_extensions==4.13.2

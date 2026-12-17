@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-upgrade-edges-1.0.0.json",
+  "title": "Agentic Librarian Supported Upgrade Edges",
+  "type": "object",
+  "required": ["schema_version", "product_id", "installed_manifest", "edges"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "product_id": {"type": "string", "minLength": 1},
+    "installed_manifest": {"type": "string", "minLength": 1},
+    "edges": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "edge_id",
+          "from_version",
+          "to_version",
+          "from_manifest",
+          "to_manifest",
+          "base_dir"
+        ],
+        "properties": {
+          "edge_id": {"type": "string", "minLength": 1},
+          "from_version": {"type": "string", "minLength": 1},
+          "to_version": {"type": "string", "minLength": 1},
+          "from_manifest": {"type": "string", "minLength": 1},
+          "to_manifest": {"type": "string", "minLength": 1},
+          "base_dir": {"type": "string", "minLength": 1},
+          "legacy_without_installed_manifest": {"type": "boolean"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

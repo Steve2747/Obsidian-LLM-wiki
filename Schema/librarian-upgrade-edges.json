@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "product_id": "llm-wiki-v2",
+  "installed_manifest": "Schema/kit-manifests/v2.json",
+  "edges": [
+    {
+      "edge_id": "llm-wiki-1.0.0-to-2.1.1",
+      "from_version": "1.0.0",
+      "to_version": "2.1.1",
+      "from_manifest": "Schema/kit-manifests/v1.json",
+      "to_manifest": "Schema/kit-manifests/v2.json",
+      "base_dir": "upgrade/v1-base",
+      "legacy_without_installed_manifest": true
+    },
+    {
+      "edge_id": "llm-wiki-2.0.0-to-2.1.1",
+      "from_version": "2.0.0",
+      "to_version": "2.1.1",
+      "from_manifest": "Schema/kit-manifests/v2.0.0.json",
+      "to_manifest": "Schema/kit-manifests/v2.json",
+      "base_dir": "upgrade/v2.0.0-base"
+    },
+    {
+      "edge_id": "llm-wiki-2.0.1-to-2.1.1",
+      "from_version": "2.0.1",
+      "to_version": "2.1.1",
+      "from_manifest": "Schema/kit-manifests/v2.0.1.json",
+      "to_manifest": "Schema/kit-manifests/v2.json",
+      "base_dir": "upgrade/v2.0.1-base"
+    },
+    {
+      "edge_id": "llm-wiki-2.0.2-to-2.1.1",
+      "from_version": "2.0.2",
+      "to_version": "2.1.1",
+      "from_manifest": "Schema/kit-manifests/v2.0.2.json",
+      "to_manifest": "Schema/kit-manifests/v2.json",
+      "base_dir": "upgrade/v2.0.2-base"
+    },
+    {
+      "edge_id": "llm-wiki-2.0.3-to-2.1.1",
+      "from_version": "2.0.3",
+      "to_version": "2.1.1",
+      "from_manifest": "Schema/kit-manifests/v2.0.3.json",
+      "to_manifest": "Schema/kit-manifests/v2.json",
+      "base_dir": "upgrade/v2.0.3-base"
+    },
+    {
+      "edge_id": "llm-wiki-2.0.4-to-2.1.1",
+      "from_version": "2.0.4",
+      "to_version": "2.1.1",
+      "from_manifest": "Schema/kit-manifests/v2.0.4.json",
+      "to_manifest": "Schema/kit-manifests/v2.json",
+      "base_dir": "upgrade/v2.0.4-base"
+    },
+    {
+      "edge_id": "llm-wiki-2.0.5-to-2.1.1",
+      "from_version": "2.0.5",
+      "to_version": "2.1.1",
+      "from_manifest": "Schema/kit-manifests/v2.0.5.json",
+      "to_manifest": "Schema/kit-manifests/v2.json",
+      "base_dir": "upgrade/v2.0.5-base"
+    },
+    {
+      "edge_id": "llm-wiki-2.1.0-to-2.1.1",
+      "from_version": "2.1.0",
+      "to_version": "2.1.1",
+      "from_manifest": "Schema/kit-manifests/v2.1.0.json",
+      "to_manifest": "Schema/kit-manifests/v2.json",
+      "base_dir": "upgrade/v2.1.0-base",
+      "contained_baseline": {
+        "from_manifest": "Schema/kit-manifests/v2.1.0-fresh.json",
+        "base_dir": "upgrade/v2.1.0-fresh-base",
+        "library_relative": "LLM Wiki"
+      }
+    }
+  ]
+}

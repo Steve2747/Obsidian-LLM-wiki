@@ -1,0 +1,8 @@
+{
+  "repository": "wanderloots-tutorials/wanderloots-release-bridge",
+  "commit": "530387d31784cbc04abeb9fe1e0d4c449dbb58b0",
+  "package": "wanderloots-release-bridge",
+  "version": "0.1.0",
+  "boundary": "VerifiedStagedPackage",
+  "integration": "consumer runtime vendored from the qualified Release Bridge fix for Agentic Librarian 2.0.1"
+}

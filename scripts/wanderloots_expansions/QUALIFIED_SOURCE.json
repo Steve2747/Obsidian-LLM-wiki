@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "source_repository": "wanderloots-agent-expansions",
+  "artifact_source_commit": "229310b3c87c623a0846e56c268b0ec4de34ff53",
+  "source_commit": "08f0ee582fec811630c31708204e9279e7d7467a",
+  "handoff_commit": "9635401dc5a5795c4aa3b88c12e679942988c894",
+  "boundary": "generic headless coordinator, Hermes adapter, installed index, and bounded component materializer",
+  "qualification": "124/124 upstream tests; corrected Librarian ordinary source workflow; native memory and scheduling; explicit reviewed unmanaged-profile adoption; owner-state-preserving install, update, repair, and rollback; network-disabled Docker path passthrough; path-independent digest-bound consent; Terra High and Luna High 4/4 behavioral reports",
+  "profile_recovery_qualification_sha256": "4016e279cd830bd9ee23e621e8d4f697ef40677490dbf48ba6bb36491cf4d996",
+  "integrated_qualification_sha256": "ac9e90b4e2bd8d69a2424a2f496bd7a6bd89c1f68b25da9d4beff2366448bf82",
+  "terra_high_qualification_sha256": "24febe58c33efa0eac5bbca915a2949174d8f4230d3fbf05f884a564710fd542",
+  "luna_high_qualification_sha256": "64c857fc1a5d4ea09c90c33aca0d6aa63917d878b74763a63863c021cc8f1d9c"
+}
