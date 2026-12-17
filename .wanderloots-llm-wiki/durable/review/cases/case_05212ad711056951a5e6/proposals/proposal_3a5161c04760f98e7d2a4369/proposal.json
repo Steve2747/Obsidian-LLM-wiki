@@ -1,0 +1,397 @@
+{
+  "agent": {
+    "host": "unknown",
+    "integration": "generic",
+    "model": "unknown"
+  },
+  "base_targets": [],
+  "changes": [
+    {
+      "content": "---\ntype: Guide\nknowledge_shape: \"workflow\"\ntags:\n  - \"guide\"\ntopics:\n  []\nstatus: seed\ncreated: \"2026-12-17\"\nupdated: \"2026-12-17\"\nsources:\n  - \"[[Raw/28 llama.cpp Flags You Should Know 1]]\"\nsource_count: 1\naliases:\n  []\norigin: ai\nauthor: \"ai:unknown\"\ngenerated:\n  by: \"unknown\"\n  at: \"2026-12-17T23:27:46Z\"\nverified: []\n---\n\n# llama-server launch flags\n\nA practical guide to the main llama.cpp/llama-server launch flags, grouped by model loading, memory and GPU use, context and batching, networking, sampling, adapters, multimodal inputs, and multi-GPU placement.\n\n## Outcome\n\nUse this guide when you need to configure a local llama-server for inference. It covers the flags that most often affect model loading, memory, speed, and response behavior. Start with the current build's help output because defaults and available options can change.\n\n## Process\n\n1. Model and loading: `-m` points to the GGUF model file; `--mlock` tries to keep model data in physical RAM; `--no-mmap` disables memory-mapped loading; newer builds may expose some loading behavior through `--load-mode`. Check that RAM/VRAM is sufficient before locking or mapping large models.\n\n2. GPU offload and server capacity: `-ngl` controls how many layers are offloaded to the GPU; a high value such as 999 (or `all` in newer builds) asks for all layers, and you lower it if VRAM is tight. `-np` sets the number of server slots for concurrent requests. `--host`, `--port`, and `--api-key` control network exposure and authentication; use an API key when the server is not localhost-only, and remember that an API key is not the only security layer for untrusted networks.\n\n3. Context and KV cache: `-c` sets the context window. Larger contexts increase KV-cache memory. `-ctk` and `-ctv` choose the data type for the key and value portions of the KV cache; quantized formats such as q8_0 reduce memory at some precision cost.\n\n4. Batching and threads: `-b` is the logical maximum batch size; `-ub` is the physical micro-batch size; `-t` controls CPU threads during token generation; `-tb` controls threads during prompt/batch processing. More threads do not automatically mean better performance; benchmark on the target hardware.\n\n5. Sampling: `--temp` controls randomness; `--top-p` keeps the most likely tokens until their combined probability reaches the threshold; `--min-p` filters relative to the most probable token; `--top-k` keeps a fixed number of candidates; `--repeat-penalty` discourages recently used tokens; `--seed` sets a reproducible sampling starting point. These settings interact, and a matching seed does not guarantee identical output across versions, backends, or hardware.\n\n6. Adapters and multimodal inputs: `--lora` loads a small adapter on top of the base model; `--mmproj` specifies the multimodal projector used by compatible vision/multimodal models. Text-only models normally do not need a projector.\n\n7. Multi-GPU placement: `--split-mode` controls how model data is distributed across GPUs (for example, by layer); `--tensor-split` uses ratios rather than percentages to assign model data; `--main-gpu` selects the primary device for operations whose placement depends on the split mode. The main GPU's role depends on the split mode.\n\n8. Illustrative command: `llama-server -m model.gguf -ngl 999 -c 32768 -b 2048 -ub 512 -t 6 -tb 12 --host 127.0.0.1 --port 8080 --temp 0.8 --top-p 0.95 --min-p 0.05 --top-k 40 --seed 42`. Replace the model path and tune values for the hardware; do not commit real API keys.\n\n## Considerations\n\nLarger contexts and more parallel slots increase memory use and can divide compute between requests. KV-cache quantization saves memory but reduces precision. Thread scaling has limits and depends on memory bandwidth and GPU work. Memory-mapped loading is generally useful; `--no-mmap` is mainly for specific environments or troubleshooting. LoRA changes behavior without replacing the base model. Multimodal loading requires a compatible projector. Multi-GPU split ratios are not percentages, and the main GPU is not simply the GPU holding most of the model. A fixed seed improves repeatability but not bitwise reproducibility across every environment.\n\n## Verification\n\nRun `llama-server --help` for the current build. Start with a modest configuration, then monitor VRAM/RAM, latency, and throughput. Test a representative prompt and the OpenAI-compatible endpoint, adjust one variable at a time, and check logs for offload, quantization, or loading messages. Re-check the help output after upgrades.\n\n## Limitations\n\nFlag names, defaults, and available options change between llama.cpp versions; check `llama-server --help` for the current build.\n\n## Related\n\n- [[Wiki/index]]\n\n## Sources\n\n- [[Raw/28 llama.cpp Flags You Should Know 1]]\n",
+      "operation": "create",
+      "path": "Wiki/Concepts/llama-server-launch-flags.md",
+      "template_ref": "_templates/guide-note.md"
+    }
+  ],
+  "content_sha256": "f5c3ca1052516837ef7c86840b800a09b7fa5d2173febefe141f91664508eff1",
+  "context_budget": {
+    "budget_version": "1.0.0",
+    "enforced_scope": "deterministic_assignment_only",
+    "estimated_assigned_input_tokens": 25889,
+    "expandable_file_bytes": 0,
+    "known_instruction_profiles": {
+      "generic_repo_agent": {
+        "estimated_tokens": 3868,
+        "known_static_bytes": 15472,
+        "paths": [
+          "AGENTS.md",
+          ".agents/skills/llm-wiki-librarian/SKILL.md"
+        ]
+      },
+      "hermes_bridge": {
+        "estimated_tokens": 3368,
+        "known_static_bytes": 13469,
+        "paths": [
+          "AGENTS.md",
+          ".hermes/plugins/agentic-librarian/skills/agentic-librarian/SKILL.md"
+        ]
+      }
+    },
+    "max_assigned_input_tokens": 40000,
+    "max_model_tokens_per_run": 50000,
+    "output_token_reserve": 10000,
+    "required_file_bytes": 87589,
+    "status": "within_budget",
+    "thin_contract_bytes": 15966,
+    "total_provider_context_enforced": false,
+    "unmeasured_host_context": [
+      "provider system instructions",
+      "tool schemas",
+      "prior conversation and tool history",
+      "host-managed memory or background agents"
+    ]
+  },
+  "context_selection": {
+    "candidate_paths": [],
+    "consulted_paths": [
+      "Raw/28 llama.cpp Flags You Should Know 1.md",
+      "Raw/Articles/Authentication and authorization basics.md",
+      "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md",
+      "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md",
+      "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md",
+      "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+      "Raw/Articles/What Is Post-Quantum Cryptography.md"
+    ],
+    "diagnostics": {
+      "required_target_count": 0,
+      "selected_count": 0,
+      "source_selection_count": 7
+    },
+    "provider": "wiki_catalog",
+    "selection_version": "1.0.0"
+  },
+  "created_at": "2026-12-17T23:27:46Z",
+  "dependencies": [],
+  "epistemic": {
+    "confidence": null,
+    "context_decisions": [],
+    "outcome": "needs_review",
+    "scope_limits": [],
+    "uncertainties": [
+      {
+        "affected_paths": [],
+        "category": "source_quality",
+        "material": true,
+        "resolution": {
+          "action": "cannot_resolve",
+          "context_paths": [],
+          "rationale": "The frozen source contains no usable content; a fuller source would be required before any page could be proposed.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md"
+        ],
+        "statement": "The 'Giving Your Agent Memory' source is an 11-line stub with only 'hermes memory setup' and malformed metadata (creator is a date string); it supports no substantive Wiki claim."
+      },
+      {
+        "affected_paths": [],
+        "category": "temporal",
+        "material": true,
+        "resolution": {
+          "action": "request_human_decision",
+          "context_paths": [],
+          "rationale": "The discrepancy affects provenance and the page's dating; a human should confirm the intended publication date before the page is finalized.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+        ],
+        "statement": "The VIX source frontmatter gives 2001-10-13, while the case study describes entries and exits from November 2019 through March 2020; the publication date appears inconsistent with the case-study timeline."
+      },
+      {
+        "affected_paths": [],
+        "category": "source_quality",
+        "material": true,
+        "resolution": {
+          "action": "cannot_resolve",
+          "context_paths": [],
+          "rationale": "The limitation is inherent in the source; the Guide presents the approach with that caveat rather than claiming independent verification.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+        ],
+        "statement": "The Microsoft To Do source is promotional and describes a specific third-party sync tool; it does not provide independent validation of long-term sync behavior or the post-To Do CalDAV bridge."
+      },
+      {
+        "affected_paths": [],
+        "category": "evidence_gap",
+        "material": true,
+        "resolution": {
+          "action": "cannot_resolve",
+          "context_paths": [],
+          "rationale": "The page will state the hypothesis and its limits; no amount of source reading can turn a hypothesis into proof.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md"
+        ],
+        "statement": "The NSA weak-Diffie-Hellman explanation is a proposed hypothesis, not proof; the source cannot establish that NSA is performing the attack."
+      }
+    ]
+  },
+  "evidence_anchors": [
+    {
+      "anchor": "Starting with llama server, this launches llama.cpp as a local HTTP server, giving you a web interface as well as an OpenAI compatible API that other applications can connect to.",
+      "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+      "source_sha256": "37352b5301ef94a15ca696f6bfa68c1d3e4ccff94decf58690151c3fb29a5b3c"
+    },
+    {
+      "anchor": "{dash}ngl controls how many layers of the model are offloaded to your GPU.",
+      "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+      "source_sha256": "37352b5301ef94a15ca696f6bfa68c1d3e4ccff94decf58690151c3fb29a5b3c"
+    },
+    {
+      "anchor": "{dash}ctk controls the data type used for the key portion of the KV cache.",
+      "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+      "source_sha256": "37352b5301ef94a15ca696f6bfa68c1d3e4ccff94decf58690151c3fb29a5b3c"
+    },
+    {
+      "anchor": "{dash}{dash} temp, or temperature, controls how much randomness is introduced when the model chooses its next token.",
+      "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+      "source_sha256": "37352b5301ef94a15ca696f6bfa68c1d3e4ccff94decf58690151c3fb29a5b3c"
+    },
+    {
+      "anchor": "{dash} {dash} lora loads a lora adapter and applies it on top of the base model.",
+      "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+      "source_sha256": "37352b5301ef94a15ca696f6bfa68c1d3e4ccff94decf58690151c3fb29a5b3c"
+    },
+    {
+      "anchor": "{dash}sm or split mode controls how llama.cpp distributes model data when multiple GPUs are available.",
+      "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+      "source_sha256": "37352b5301ef94a15ca696f6bfa68c1d3e4ccff94decf58690151c3fb29a5b3c"
+    },
+    {
+      "anchor": "llama.cpp changes quickly, so defaults and available options may change between versions. Always check the help output for your current build:",
+      "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+      "source_sha256": "37352b5301ef94a15ca696f6bfa68c1d3e4ccff94decf58690151c3fb29a5b3c"
+    }
+  ],
+  "goal": "The batch contains six substantive sources and one stub. I proposed eight pages: four Concept pages for foundational mechanisms (Microsoft Graph authentication, weak Diffie-Hellman, the VIX index, and post-quantum cryptography) and four Guide pages for practical/synthesis uses (llama-server configuration, the Microsoft To Do-to-Google Tasks migration, the VIX hedging playbook, and a cross-source quantum-safe migration synthesis). The two cryptography sources support the cross-source synthesis; the other pages are source-specific. The Hermes stub is out of scope. Several material uncertainties remain, so the proposal is routed to Review with a needs_review epistemic outcome.",
+  "kit_version": "2.1.1",
+  "mode": "review-first",
+  "model_egress": {
+    "attestation_present": false,
+    "counts": {
+      "eligible": 0,
+      "requested": 7,
+      "sent": 0,
+      "unknown": 7
+    },
+    "evidence_version": "1.0.0",
+    "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+    "records": [
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "c4ea0efdcd441ecb6a45ec77ce59c224c1a40965c507e1104cff159af6efd058",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_c4ea0efdcd441ecb6a45ec77"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "9d98d7c387a47b48a1f407ce558fee653517a2107d47a930da503693b6eda8ae",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_9d98d7c387a47b48a1f407ce"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "38a85efd74767e0cc4054e832c6cc0f3d980a96dcfb68ad9b53b6af8ef732f8b",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_38a85efd74767e0cc4054e83"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "9ee57ba8d928a1782f1313080209f63f7ea7fbbf435aa9d44d0d72afb8ca93ae",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_9ee57ba8d928a1782f131308"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "d4886ccc7cd8b16c737fb534d60bc87e58cd915f5a73ccb53a2b864276af6333",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_d4886ccc7cd8b16c737fb534"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "e58556ae5882829d91f89ac4000ff8428e6b1ac7375e5de6b72cc814ee232489",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_e58556ae5882829d91f89ac4"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "06708c02cbc9b261a6bd22763517d8d3992a2c47fd850b54868fe8ba8f6d21b3",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_06708c02cbc9b261a6bd2276"
+      }
+    ]
+  },
+  "model_provider": null,
+  "model_usage": null,
+  "overlap_candidates": [],
+  "page_plan": [
+    {
+      "action": "create",
+      "evidence_anchors": [
+        {
+          "anchor": "Starting with llama server, this launches llama.cpp as a local HTTP server, giving you a web interface as well as an OpenAI compatible API that other applications can connect to.",
+          "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+          "source_sha256": "0cedfa3e9bb75eca27fef1c1f0d763f188deb9b691e2f837b46e9f93c4d2e40a"
+        },
+        {
+          "anchor": "{dash}ngl controls how many layers of the model are offloaded to your GPU.",
+          "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+          "source_sha256": "0cedfa3e9bb75eca27fef1c1f0d763f188deb9b691e2f837b46e9f93c4d2e40a"
+        },
+        {
+          "anchor": "{dash}ctk controls the data type used for the key portion of the KV cache.",
+          "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+          "source_sha256": "0cedfa3e9bb75eca27fef1c1f0d763f188deb9b691e2f837b46e9f93c4d2e40a"
+        },
+        {
+          "anchor": "{dash}{dash} temp, or temperature, controls how much randomness is introduced when the model chooses its next token.",
+          "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+          "source_sha256": "0cedfa3e9bb75eca27fef1c1f0d763f188deb9b691e2f837b46e9f93c4d2e40a"
+        },
+        {
+          "anchor": "{dash} {dash} lora loads a lora adapter and applies it on top of the base model.",
+          "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+          "source_sha256": "0cedfa3e9bb75eca27fef1c1f0d763f188deb9b691e2f837b46e9f93c4d2e40a"
+        },
+        {
+          "anchor": "{dash}sm or split mode controls how llama.cpp distributes model data when multiple GPUs are available.",
+          "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+          "source_sha256": "0cedfa3e9bb75eca27fef1c1f0d763f188deb9b691e2f837b46e9f93c4d2e40a"
+        },
+        {
+          "anchor": "llama.cpp changes quickly, so defaults and available options may change between versions. Always check the help output for your current build:",
+          "source_ref": "Raw/28 llama.cpp Flags You Should Know 1.md",
+          "source_sha256": "0cedfa3e9bb75eca27fef1c1f0d763f188deb9b691e2f837b46e9f93c4d2e40a"
+        }
+      ],
+      "knowledge_shape": "workflow",
+      "note_type": "guide",
+      "page_role": "knowledge",
+      "rationale": "The source is a practical walkthrough of 28 launch flags; a Guide page gives users a reusable configuration map instead of a transcript-style summary. It is independently useful for anyone running local models.",
+      "related_page_titles": [],
+      "related_paths": [],
+      "sections": [
+        {
+          "heading": "Outcome",
+          "markdown": "Use this guide when you need to configure a local llama-server for inference. It covers the flags that most often affect model loading, memory, speed, and response behavior. Start with the current build's help output because defaults and available options can change."
+        },
+        {
+          "heading": "Process",
+          "markdown": "1. Model and loading: `-m` points to the GGUF model file; `--mlock` tries to keep model data in physical RAM; `--no-mmap` disables memory-mapped loading; newer builds may expose some loading behavior through `--load-mode`. Check that RAM/VRAM is sufficient before locking or mapping large models.\n\n2. GPU offload and server capacity: `-ngl` controls how many layers are offloaded to the GPU; a high value such as 999 (or `all` in newer builds) asks for all layers, and you lower it if VRAM is tight. `-np` sets the number of server slots for concurrent requests. `--host`, `--port`, and `--api-key` control network exposure and authentication; use an API key when the server is not localhost-only, and remember that an API key is not the only security layer for untrusted networks.\n\n3. Context and KV cache: `-c` sets the context window. Larger contexts increase KV-cache memory. `-ctk` and `-ctv` choose the data type for the key and value portions of the KV cache; quantized formats such as q8_0 reduce memory at some precision cost.\n\n4. Batching and threads: `-b` is the logical maximum batch size; `-ub` is the physical micro-batch size; `-t` controls CPU threads during token generation; `-tb` controls threads during prompt/batch processing. More threads do not automatically mean better performance; benchmark on the target hardware.\n\n5. Sampling: `--temp` controls randomness; `--top-p` keeps the most likely tokens until their combined probability reaches the threshold; `--min-p` filters relative to the most probable token; `--top-k` keeps a fixed number of candidates; `--repeat-penalty` discourages recently used tokens; `--seed` sets a reproducible sampling starting point. These settings interact, and a matching seed does not guarantee identical output across versions, backends, or hardware.\n\n6. Adapters and multimodal inputs: `--lora` loads a small adapter on top of the base model; `--mmproj` specifies the multimodal projector used by compatible vision/multimodal models. Text-only models normally do not need a projector.\n\n7. Multi-GPU placement: `--split-mode` controls how model data is distributed across GPUs (for example, by layer); `--tensor-split` uses ratios rather than percentages to assign model data; `--main-gpu` selects the primary device for operations whose placement depends on the split mode. The main GPU's role depends on the split mode.\n\n8. Illustrative command: `llama-server -m model.gguf -ngl 999 -c 32768 -b 2048 -ub 512 -t 6 -tb 12 --host 127.0.0.1 --port 8080 --temp 0.8 --top-p 0.95 --min-p 0.05 --top-k 40 --seed 42`. Replace the model path and tune values for the hardware; do not commit real API keys."
+        },
+        {
+          "heading": "Considerations",
+          "markdown": "Larger contexts and more parallel slots increase memory use and can divide compute between requests. KV-cache quantization saves memory but reduces precision. Thread scaling has limits and depends on memory bandwidth and GPU work. Memory-mapped loading is generally useful; `--no-mmap` is mainly for specific environments or troubleshooting. LoRA changes behavior without replacing the base model. Multimodal loading requires a compatible projector. Multi-GPU split ratios are not percentages, and the main GPU is not simply the GPU holding most of the model. A fixed seed improves repeatability but not bitwise reproducibility across every environment."
+        },
+        {
+          "heading": "Verification",
+          "markdown": "Run `llama-server --help` for the current build. Start with a modest configuration, then monitor VRAM/RAM, latency, and throughput. Test a representative prompt and the OpenAI-compatible endpoint, adjust one variable at a time, and check logs for offload, quantization, or loading messages. Re-check the help output after upgrades."
+        }
+      ],
+      "status": "seed",
+      "summary": "A practical guide to the main llama.cpp/llama-server launch flags, grouped by model loading, memory and GPU use, context and batching, networking, sampling, adapters, multimodal inputs, and multi-GPU placement.",
+      "title": "llama-server launch flags",
+      "topics": [],
+      "uncertainty": "Flag names, defaults, and available options change between llama.cpp versions; check `llama-server --help` for the current build."
+    }
+  ],
+  "policy_version": "1.0.0",
+  "preflight_id": "preflight_58c27169abe42cdcadc88ecf",
+  "proposal_id": "proposal_3a5161c04760f98e7d2a4369",
+  "protocol_version": "1.0.0",
+  "rationale": "The batch contains six substantive sources and one stub. I proposed eight pages: four Concept pages for foundational mechanisms (Microsoft Graph authentication, weak Diffie-Hellman, the VIX index, and post-quantum cryptography) and four Guide pages for practical/synthesis uses (llama-server configuration, the Microsoft To Do-to-Google Tasks migration, the VIX hedging playbook, and a cross-source quantum-safe migration synthesis). The two cryptography sources support the cross-source synthesis; the other pages are source-specific. The Hermes stub is out of scope. Several material uncertainties remain, so the proposal is routed to Review with a needs_review epistemic outcome.",
+  "reason_codes": [
+    "REVIEW_REQUIRED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED"
+  ],
+  "recall_cue": {
+    "conflict_types": [],
+    "operation": "create",
+    "requested_decision": "needs_review",
+    "review_domain": "wiki",
+    "system": "librarian",
+    "topics": [],
+    "uncertainty_categories": [
+      "evidence_gap",
+      "source_quality",
+      "temporal"
+    ]
+  },
+  "review_domain": "wiki",
+  "run_id": "run_semantic_211fdbe94544b7b9f2caa601",
+  "schema_version": "1.0.0",
+  "semantic_contract_version": "2.0.0",
+  "semantic_input_sha256": "12ce7c12129c409b350939e2a8d3b3749334030960a6ac9b6f000a13d2c2eff7",
+  "source_refs": [
+    "Raw/28 llama.cpp Flags You Should Know 1.md"
+  ],
+  "usage_measurement": {
+    "assignment_estimate_is_total_provider_usage": false,
+    "source": "not_reported"
+  },
+  "work_contract_id": "contract_a81e9fceebe07ac72e3e7aec"
+}

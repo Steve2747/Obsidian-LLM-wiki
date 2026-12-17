@@ -1,0 +1,139 @@
+{
+  "case_id": "case_05212ad711056951a5e6",
+  "case_revision": 1,
+  "case_type": "proposal",
+  "created_at": "2026-12-17T23:27:50Z",
+  "decision": null,
+  "dependencies": [],
+  "etag": "40fcbb2b35a324fa0ba003c6a05068134307ceeedb27dca2448c742ee454e600",
+  "evidence": [
+    {
+      "anchor": "Starting with llama server, this launches llama.cpp as a local HTTP server, giving you a web interface as well as an OpenAI compatible API that other applications can connect to.",
+      "source": "Raw/28 llama.cpp Flags You Should Know 1.md"
+    },
+    {
+      "anchor": "{dash}ngl controls how many layers of the model are offloaded to your GPU.",
+      "source": "Raw/28 llama.cpp Flags You Should Know 1.md"
+    },
+    {
+      "anchor": "{dash}ctk controls the data type used for the key portion of the KV cache.",
+      "source": "Raw/28 llama.cpp Flags You Should Know 1.md"
+    },
+    {
+      "anchor": "{dash}{dash} temp, or temperature, controls how much randomness is introduced when the model chooses its next token.",
+      "source": "Raw/28 llama.cpp Flags You Should Know 1.md"
+    },
+    {
+      "anchor": "{dash} {dash} lora loads a lora adapter and applies it on top of the base model.",
+      "source": "Raw/28 llama.cpp Flags You Should Know 1.md"
+    },
+    {
+      "anchor": "{dash}sm or split mode controls how llama.cpp distributes model data when multiple GPUs are available.",
+      "source": "Raw/28 llama.cpp Flags You Should Know 1.md"
+    },
+    {
+      "anchor": "llama.cpp changes quickly, so defaults and available options may change between versions. Always check the help output for your current build:",
+      "source": "Raw/28 llama.cpp Flags You Should Know 1.md"
+    }
+  ],
+  "initial_evidence_count": 7,
+  "issue_fingerprint": "05212ad711056951a5e65b15fddf4b9305635b5fbd414264cdf5ecee785c3038",
+  "kit_version": "2.1.1",
+  "new_evidence_count": 0,
+  "originating_runs": [
+    "run_97e9fb6bfdb54230b47d7139e548c67d"
+  ],
+  "payload": {
+    "epistemic": {
+      "confidence": null,
+      "context_decisions": [],
+      "outcome": "needs_review",
+      "scope_limits": [],
+      "uncertainties": [
+        {
+          "affected_paths": [],
+          "category": "source_quality",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The frozen source contains no usable content; a fuller source would be required before any page could be proposed.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md"
+          ],
+          "statement": "The 'Giving Your Agent Memory' source is an 11-line stub with only 'hermes memory setup' and malformed metadata (creator is a date string); it supports no substantive Wiki claim."
+        },
+        {
+          "affected_paths": [],
+          "category": "temporal",
+          "material": true,
+          "resolution": {
+            "action": "request_human_decision",
+            "context_paths": [],
+            "rationale": "The discrepancy affects provenance and the page's dating; a human should confirm the intended publication date before the page is finalized.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+          ],
+          "statement": "The VIX source frontmatter gives 2001-10-13, while the case study describes entries and exits from November 2019 through March 2020; the publication date appears inconsistent with the case-study timeline."
+        },
+        {
+          "affected_paths": [],
+          "category": "source_quality",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The limitation is inherent in the source; the Guide presents the approach with that caveat rather than claiming independent verification.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+          ],
+          "statement": "The Microsoft To Do source is promotional and describes a specific third-party sync tool; it does not provide independent validation of long-term sync behavior or the post-To Do CalDAV bridge."
+        },
+        {
+          "affected_paths": [],
+          "category": "evidence_gap",
+          "material": true,
+          "resolution": {
+            "action": "cannot_resolve",
+            "context_paths": [],
+            "rationale": "The page will state the hypothesis and its limits; no amount of source reading can turn a hypothesis into proof.",
+            "resolved": false
+          },
+          "source_refs": [
+            "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md"
+          ],
+          "statement": "The NSA weak-Diffie-Hellman explanation is a proposed hypothesis, not proof; the source cannot establish that NSA is performing the attack."
+        }
+      ]
+    },
+    "proposal_id": "proposal_3a5161c04760f98e7d2a4369",
+    "validation_reason_codes": [
+      "REVIEW_REQUIRED",
+      "SOURCE_NEW",
+      "UNCERTAINTY_REVIEW_REQUIRED",
+      "VALIDATION_PASSED"
+    ]
+  },
+  "priority": "normal",
+  "proposal_revisions": [
+    "proposal_3a5161c04760f98e7d2a4369"
+  ],
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "REVIEW_REQUIRED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED"
+  ],
+  "review_domain": "wiki",
+  "schema_version": "1.0.0",
+  "status": "awaiting_review",
+  "target": "Wiki/Concepts/llama-server-launch-flags.md",
+  "target_base_hashes": {},
+  "updated_at": "2026-12-17T23:27:50Z"
+}
