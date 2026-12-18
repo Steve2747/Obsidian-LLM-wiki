@@ -1,0 +1,375 @@
+{
+  "affected_paths": [
+    ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/case.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/decisions/decision_e327d46338fe605a21abe2b5.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/proposal.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/validation.json",
+    ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+    ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+    "Schema/source-manifest.jsonl",
+    "Wiki/Concepts/index.md",
+    "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md",
+    "Wiki/catalog.jsonl",
+    "Wiki/log.md"
+  ],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_e6f48bf07dc89c3e4a67",
+  "content_sha256": "b2a013fa9fdf94ea64a5da2d590b290d8ec6f6215f1333ea287e872321bdedbc",
+  "finished_at": "2026-12-18T00:47:01Z",
+  "git": {
+    "expected_parent": "af682477ba7254c9f670c12a76132375642bf1ce",
+    "paths": [
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/decisions/decision_e327d46338fe605a21abe2b5.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/validation.json",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md"
+    ],
+    "resulting_commit": "877c5ab6b19b1d2f54052f46ce3b5255459adae3",
+    "status": "committed"
+  },
+  "human_edit": null,
+  "invoker": {
+    "agent": "human-review",
+    "integration": "browser-rail",
+    "model": "none"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "calibration_lesson": null,
+    "content_sha256": null,
+    "decision_id": "decision_e327d46338fe605a21abe2b5",
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "rail_only",
+    "provider_ref": null,
+    "provider_status": "unknown",
+    "reason": "current_decision_only",
+    "recall_assessment": [],
+    "scope_hint": {
+      "applies_to": {
+        "case_type": "proposal",
+        "review_domain": "wiki",
+        "source_types": [
+          "articles"
+        ],
+        "topics": []
+      },
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "scope": "current",
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [
+      "receipt_6c8ede77a7db42c1a2ea392b114d9a9f"
+    ],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": {
+    "access_policy": {
+      "decisions": [
+        {
+          "allow": true,
+          "authority_mode": "managed",
+          "collection_id": "managed-wiki",
+          "collection_ids": [
+            "managed-wiki"
+          ],
+          "knowledge_system": "wiki",
+          "knowledge_systems": [
+            "wiki"
+          ],
+          "metadata_required": false,
+          "operation": "create",
+          "path": "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md",
+          "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+          "protection_effects": [],
+          "reason_codes": [
+            "ACCESS_ALLOWED"
+          ],
+          "requested_intent": "apply",
+          "target_basis": "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md"
+        }
+      ],
+      "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+      "reason_codes": [
+        "ACCESS_ALLOWED"
+      ],
+      "target_basis": [
+        "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md"
+      ]
+    },
+    "revision_ledger": {
+      "failures": [],
+      "records": [
+        {
+          "collection_id": "managed-wiki",
+          "object_id": "obj_8940e00465114bb9bbefe2f282d2d160",
+          "path": "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md",
+          "record_sha256": "12e2f28ba55dec1e52eaff02937819bd0f2d49cd65bc40d7a74880606db7b32d",
+          "revision_id": "rev_6a0b903afe1a8a5f42fc4406"
+        }
+      ],
+      "status": "recorded"
+    },
+    "type": "proposal_apply"
+  },
+  "policy_version": "1.0.0",
+  "proposal_id": "proposal_b4777cc231c2a1516081c43d",
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DECISION_APPROVED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED",
+    "VALIDATION_PASSED"
+  ],
+  "reason_details": [
+    {
+      "code": "DECISION_APPROVED",
+      "message": "The current Review proposal was approved and applied after revalidation.",
+      "severity": "success"
+    },
+    {
+      "code": "SOURCE_NEW",
+      "message": "A new Raw source is ready for librarian synthesis.",
+      "severity": "info"
+    },
+    {
+      "code": "UNCERTAINTY_REVIEW_REQUIRED",
+      "message": "A material evidence limit needs human judgment before promotion.",
+      "severity": "review"
+    },
+    {
+      "code": "VALIDATION_PASSED",
+      "message": "The proposal satisfies the deterministic validation contract.",
+      "severity": "success"
+    }
+  ],
+  "receipt_id": "receipt_7b3ed8ee75d04a5babec6ce39f8b7bda",
+  "run_id": "run_0bd67e0b0f1a4194ab4949bd1f9b430b",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:47:00Z",
+  "transaction": {
+    "allowlisted_paths": [
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/decisions/decision_e327d46338fe605a21abe2b5.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/validation.json",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl"
+    ],
+    "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_cfbeef5ca5534467b52d386d",
+    "base_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/case.json": "e4a89fde46781806d85bb2304ee79fa60b03bbbda97173bb8ea5fc326678494b",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/decisions/decision_e327d46338fe605a21abe2b5.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/proposal.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/validation.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "805c4f43bf1f9affb85b949dbdbf6346379e42fd6658b92bc78777e190cf0c14",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "484d240bc416293cee3974a7bf07800e1c1dadb312f6a4a71b2079f234e29a92",
+      "Schema/source-manifest.jsonl": "a443a90d80d4df45c4f6e44335246082c5378e794ac15b80b6096a4f48b471d7",
+      "Wiki/Concepts/index.md": "c36fec4cc681754b3f1ea6688684dc65637e41e1724e25743dbef5676e1fba7b",
+      "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md": null,
+      "Wiki/catalog.jsonl": "f9d64614788335bc02d879c536f27c0af13d66bdf621c09a1c4233470257b230",
+      "Wiki/log.md": "9601e2498546b0e86c2186702597cf0cdf81aa1c9a70feaeda1a245a5cd89927"
+    },
+    "changes": [
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_cfbeef5ca5534467b52d386d/0000.bin",
+        "base_sha256": "a443a90d80d4df45c4f6e44335246082c5378e794ac15b80b6096a4f48b471d7",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Schema/source-manifest.jsonl",
+        "result_sha256": "9987f868168bb297724ce78afd2810511da05f5d6ddeff44493fa6817c527515",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0000.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_cfbeef5ca5534467b52d386d/0001.bin",
+        "base_sha256": "c36fec4cc681754b3f1ea6688684dc65637e41e1724e25743dbef5676e1fba7b",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/Concepts/index.md",
+        "result_sha256": "fd7d62339f984afb54b8fd456067fe675b0e2f94a894e8295d9887871fa58480",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0001.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md",
+        "result_sha256": "85971ae67983cf3303a0a6579112428fa6b61f8d59d12639cd2f6bb588a5ab8d",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0002.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_cfbeef5ca5534467b52d386d/0003.bin",
+        "base_sha256": "f9d64614788335bc02d879c536f27c0af13d66bdf621c09a1c4233470257b230",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/catalog.jsonl",
+        "result_sha256": "2a3e27de012c94b12784cd9252c83eff20a158325cb4aeacddb508f3bbd081a9",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0003.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_cfbeef5ca5534467b52d386d/0004.bin",
+        "base_sha256": "9601e2498546b0e86c2186702597cf0cdf81aa1c9a70feaeda1a245a5cd89927",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/log.md",
+        "result_sha256": "f6424304936cc418a08f47af6580851a2e3e4c6c74e65cf594cfe17e31446bed",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0004.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_cfbeef5ca5534467b52d386d/0005.bin",
+        "base_sha256": "e4a89fde46781806d85bb2304ee79fa60b03bbbda97173bb8ea5fc326678494b",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/case.json",
+        "result_sha256": "b0c023016e07c0c7b91ba3a811678c3277369d0d1c65b47a39ccca0e97daf805",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0005.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/decisions/decision_e327d46338fe605a21abe2b5.json",
+        "result_sha256": "232b042e0f521d052c90ec216f7e2d9049f4731ace0cacb3c22596df4cf82f53",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0006.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/proposal.json",
+        "result_sha256": "7b299c0bbedf5ebcd11eb127cdce83291c057e4c7118868f1f3dbe4ceaffb519",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0007.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/validation.json",
+        "result_sha256": "83e75f91807d0413c2a34a6dd63f52f7b525fbd62d1ce249cf25aa3ead1da3cf",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0008.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_cfbeef5ca5534467b52d386d/0009.bin",
+        "base_sha256": "484d240bc416293cee3974a7bf07800e1c1dadb312f6a4a71b2079f234e29a92",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+        "result_sha256": "7f71391a9f6e2f822c8e9018cd736573a02e55ae82718bc49be63e77f56ee2b3",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0009.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_cfbeef5ca5534467b52d386d/0010.bin",
+        "base_sha256": "805c4f43bf1f9affb85b949dbdbf6346379e42fd6658b92bc78777e190cf0c14",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+        "result_sha256": "57994ad406551d2141860600b0d9762f4dd54e0ca23da39772c4c0bb4b7eb1ad",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_0bd67e0b0f1a4194ab4949bd1f9b430b/0010.txt"
+      }
+    ],
+    "completed_side_effects": [
+      "backup:Schema/source-manifest.jsonl",
+      "backup:Wiki/Concepts/index.md",
+      "backup:Wiki/catalog.jsonl",
+      "backup:Wiki/log.md",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/case.json",
+      "backup:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "write:Schema/source-manifest.jsonl",
+      "write:Wiki/Concepts/index.md",
+      "write:Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md",
+      "write:Wiki/catalog.jsonl",
+      "write:Wiki/log.md",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/case.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/decisions/decision_e327d46338fe605a21abe2b5.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/proposal.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/validation.json",
+      "write:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "write:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "commit:877c5ab6b19b1d2f54052f46ce3b5255459adae3"
+    ],
+    "expected_parent": "af682477ba7254c9f670c12a76132375642bf1ce",
+    "phase": "finalized",
+    "recovery_action": null,
+    "result_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/case.json": "b0c023016e07c0c7b91ba3a811678c3277369d0d1c65b47a39ccca0e97daf805",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/decisions/decision_e327d46338fe605a21abe2b5.json": "232b042e0f521d052c90ec216f7e2d9049f4731ace0cacb3c22596df4cf82f53",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/proposal.json": "7b299c0bbedf5ebcd11eb127cdce83291c057e4c7118868f1f3dbe4ceaffb519",
+      ".wanderloots-llm-wiki/durable/review/cases/case_e6f48bf07dc89c3e4a67/proposals/proposal_b4777cc231c2a1516081c43d/validation.json": "83e75f91807d0413c2a34a6dd63f52f7b525fbd62d1ce249cf25aa3ead1da3cf",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "57994ad406551d2141860600b0d9762f4dd54e0ca23da39772c4c0bb4b7eb1ad",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "7f71391a9f6e2f822c8e9018cd736573a02e55ae82718bc49be63e77f56ee2b3",
+      "Schema/source-manifest.jsonl": "9987f868168bb297724ce78afd2810511da05f5d6ddeff44493fa6817c527515",
+      "Wiki/Concepts/index.md": "fd7d62339f984afb54b8fd456067fe675b0e2f94a894e8295d9887871fa58480",
+      "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md": "85971ae67983cf3303a0a6579112428fa6b61f8d59d12639cd2f6bb588a5ab8d",
+      "Wiki/catalog.jsonl": "2a3e27de012c94b12784cd9252c83eff20a158325cb4aeacddb508f3bbd081a9",
+      "Wiki/log.md": "f6424304936cc418a08f47af6580851a2e3e4c6c74e65cf594cfe17e31446bed"
+    },
+    "resulting_commit": "877c5ab6b19b1d2f54052f46ce3b5255459adae3",
+    "run_id": "run_0bd67e0b0f1a4194ab4949bd1f9b430b",
+    "transaction_id": "txn_cfbeef5ca5534467b52d386d"
+  },
+  "trigger": "rail",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "pass"
+}
