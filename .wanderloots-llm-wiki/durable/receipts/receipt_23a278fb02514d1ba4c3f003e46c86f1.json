@@ -1,0 +1,375 @@
+{
+  "affected_paths": [
+    ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/case.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/decisions/decision_6489dad9793795a26ed1ef1a.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/proposal.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/validation.json",
+    ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+    ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+    "Schema/source-manifest.jsonl",
+    "Wiki/Concepts/index.md",
+    "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md",
+    "Wiki/catalog.jsonl",
+    "Wiki/log.md"
+  ],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_a29c01d216d195b9cf42",
+  "content_sha256": "41b44302ba80247c9a0a2d384ff13e06f2f66bb649317f2babdfcf0a54826a15",
+  "finished_at": "2026-12-18T00:47:28Z",
+  "git": {
+    "expected_parent": "fa22523221e0d31202d74ecc1947ac20cd921612",
+    "paths": [
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/decisions/decision_6489dad9793795a26ed1ef1a.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/validation.json",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md"
+    ],
+    "resulting_commit": "aa20a917a9cc35b7fc78df595d756e8d1453bc3c",
+    "status": "committed"
+  },
+  "human_edit": null,
+  "invoker": {
+    "agent": "human-review",
+    "integration": "browser-rail",
+    "model": "none"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "calibration_lesson": null,
+    "content_sha256": null,
+    "decision_id": "decision_6489dad9793795a26ed1ef1a",
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "rail_only",
+    "provider_ref": null,
+    "provider_status": "unknown",
+    "reason": "current_decision_only",
+    "recall_assessment": [],
+    "scope_hint": {
+      "applies_to": {
+        "case_type": "proposal",
+        "review_domain": "wiki",
+        "source_types": [
+          "articles"
+        ],
+        "topics": []
+      },
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "scope": "current",
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [
+      "receipt_7eae2c2493bc4d308d9ae250031362e5"
+    ],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": {
+    "access_policy": {
+      "decisions": [
+        {
+          "allow": true,
+          "authority_mode": "managed",
+          "collection_id": "managed-wiki",
+          "collection_ids": [
+            "managed-wiki"
+          ],
+          "knowledge_system": "wiki",
+          "knowledge_systems": [
+            "wiki"
+          ],
+          "metadata_required": false,
+          "operation": "create",
+          "path": "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md",
+          "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+          "protection_effects": [],
+          "reason_codes": [
+            "ACCESS_ALLOWED"
+          ],
+          "requested_intent": "apply",
+          "target_basis": "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md"
+        }
+      ],
+      "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+      "reason_codes": [
+        "ACCESS_ALLOWED"
+      ],
+      "target_basis": [
+        "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md"
+      ]
+    },
+    "revision_ledger": {
+      "failures": [],
+      "records": [
+        {
+          "collection_id": "managed-wiki",
+          "object_id": "obj_5ff36db968eb4ab78c54b4b40dea8046",
+          "path": "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md",
+          "record_sha256": "d49e1a807def5343d738186c3a97f2f3ca4072d4066557bee1429b74ae1d2697",
+          "revision_id": "rev_a3b5769e8cbfad610a532c49"
+        }
+      ],
+      "status": "recorded"
+    },
+    "type": "proposal_apply"
+  },
+  "policy_version": "1.0.0",
+  "proposal_id": "proposal_fb386ef0193bbdfb7089e03d",
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DECISION_APPROVED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED",
+    "VALIDATION_PASSED"
+  ],
+  "reason_details": [
+    {
+      "code": "DECISION_APPROVED",
+      "message": "The current Review proposal was approved and applied after revalidation.",
+      "severity": "success"
+    },
+    {
+      "code": "SOURCE_NEW",
+      "message": "A new Raw source is ready for librarian synthesis.",
+      "severity": "info"
+    },
+    {
+      "code": "UNCERTAINTY_REVIEW_REQUIRED",
+      "message": "A material evidence limit needs human judgment before promotion.",
+      "severity": "review"
+    },
+    {
+      "code": "VALIDATION_PASSED",
+      "message": "The proposal satisfies the deterministic validation contract.",
+      "severity": "success"
+    }
+  ],
+  "receipt_id": "receipt_23a278fb02514d1ba4c3f003e46c86f1",
+  "run_id": "run_b2ea3655acaf417fba948642b91456f1",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:47:28Z",
+  "transaction": {
+    "allowlisted_paths": [
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/decisions/decision_6489dad9793795a26ed1ef1a.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/validation.json",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl"
+    ],
+    "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_766e3121231f96b7eaf2d61d",
+    "base_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/case.json": "e318208d49d8466c523569ee49815e0db1e2565a842efe9fdbe849a98ff6b638",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/decisions/decision_6489dad9793795a26ed1ef1a.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/proposal.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/validation.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "8fa4d167d20b793dd397ebaf702bf6d26acd8704c5904e6d786072e8c8837c47",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "76141b0638f6e2bdfef1617f3b0977d624d8e4ae3a103176ce15a2ef981f9a2a",
+      "Schema/source-manifest.jsonl": "7f093b4e2e30cc24bb18ff951bb45e0a3891e9c2f344cb83e69f889cd85563a6",
+      "Wiki/Concepts/index.md": "e1fd0862d09297f8834200b6e10147beaa6e7846a8347517b4a813f30b85cf16",
+      "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md": null,
+      "Wiki/catalog.jsonl": "73cf52baa2bc66278e73986afa723fe8f01d600c9f71cf2856a9af93f35725d0",
+      "Wiki/log.md": "a67f444de9abb7c85434d58046673467c23438d12196aa4c26915203f7b028c8"
+    },
+    "changes": [
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_766e3121231f96b7eaf2d61d/0000.bin",
+        "base_sha256": "7f093b4e2e30cc24bb18ff951bb45e0a3891e9c2f344cb83e69f889cd85563a6",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Schema/source-manifest.jsonl",
+        "result_sha256": "19f5855c0201f1b823c718017e6d057aa4cc9994ffd29d5e961075dc2219fc77",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0000.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_766e3121231f96b7eaf2d61d/0001.bin",
+        "base_sha256": "e1fd0862d09297f8834200b6e10147beaa6e7846a8347517b4a813f30b85cf16",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/Concepts/index.md",
+        "result_sha256": "b7be764d0ce326db1667ba328e610a3fe83bf801f8f73ddb70c6e32636afbe4e",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0001.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md",
+        "result_sha256": "d26dabb911b0b20489918f67250fa09c62b781c9ee2b52d8fd5aacc90bb2b5fa",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0002.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_766e3121231f96b7eaf2d61d/0003.bin",
+        "base_sha256": "73cf52baa2bc66278e73986afa723fe8f01d600c9f71cf2856a9af93f35725d0",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/catalog.jsonl",
+        "result_sha256": "e5624ae5b61c01741a324eb1d7e44c21a0993942eadbc288d5f445fb00425e3e",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0003.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_766e3121231f96b7eaf2d61d/0004.bin",
+        "base_sha256": "a67f444de9abb7c85434d58046673467c23438d12196aa4c26915203f7b028c8",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/log.md",
+        "result_sha256": "31cc8416baf3a31b1ece278a96399cce6cb03e858043887017b287876b886b79",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0004.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_766e3121231f96b7eaf2d61d/0005.bin",
+        "base_sha256": "e318208d49d8466c523569ee49815e0db1e2565a842efe9fdbe849a98ff6b638",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/case.json",
+        "result_sha256": "3175cf20164abe7b2b364f0c1aac366671604754f2f9427491eccae3e2c20ad7",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0005.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/decisions/decision_6489dad9793795a26ed1ef1a.json",
+        "result_sha256": "b886273197ea64e63f8a0ef6dbe3c554cab8e7df91a744ca15f15904fb0cb203",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0006.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/proposal.json",
+        "result_sha256": "6567ea17906bc875f74e3e2c3edf806035af57bcc367ecece0993c3dfef990f5",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0007.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/validation.json",
+        "result_sha256": "0960b5b4ea36f6e1d428a4aa3a188d298673143912a2b66daa93bc7891e4ce3f",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0008.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_766e3121231f96b7eaf2d61d/0009.bin",
+        "base_sha256": "76141b0638f6e2bdfef1617f3b0977d624d8e4ae3a103176ce15a2ef981f9a2a",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+        "result_sha256": "d899183ba6aa9d50dc2f2bc897ac0857282d608047c7f41e78facaafcb3b8939",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0009.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_766e3121231f96b7eaf2d61d/0010.bin",
+        "base_sha256": "8fa4d167d20b793dd397ebaf702bf6d26acd8704c5904e6d786072e8c8837c47",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+        "result_sha256": "13ccdc4029aff57b455123d1f622f459e5be76b4012fc51a06f852fce6c3203d",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_b2ea3655acaf417fba948642b91456f1/0010.txt"
+      }
+    ],
+    "completed_side_effects": [
+      "backup:Schema/source-manifest.jsonl",
+      "backup:Wiki/Concepts/index.md",
+      "backup:Wiki/catalog.jsonl",
+      "backup:Wiki/log.md",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/case.json",
+      "backup:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "write:Schema/source-manifest.jsonl",
+      "write:Wiki/Concepts/index.md",
+      "write:Wiki/Concepts/quantum-safe-migration-threats-and-standards.md",
+      "write:Wiki/catalog.jsonl",
+      "write:Wiki/log.md",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/case.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/decisions/decision_6489dad9793795a26ed1ef1a.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/proposal.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/validation.json",
+      "write:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "write:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "commit:aa20a917a9cc35b7fc78df595d756e8d1453bc3c"
+    ],
+    "expected_parent": "fa22523221e0d31202d74ecc1947ac20cd921612",
+    "phase": "finalized",
+    "recovery_action": null,
+    "result_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/case.json": "3175cf20164abe7b2b364f0c1aac366671604754f2f9427491eccae3e2c20ad7",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/decisions/decision_6489dad9793795a26ed1ef1a.json": "b886273197ea64e63f8a0ef6dbe3c554cab8e7df91a744ca15f15904fb0cb203",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/proposal.json": "6567ea17906bc875f74e3e2c3edf806035af57bcc367ecece0993c3dfef990f5",
+      ".wanderloots-llm-wiki/durable/review/cases/case_a29c01d216d195b9cf42/proposals/proposal_fb386ef0193bbdfb7089e03d/validation.json": "0960b5b4ea36f6e1d428a4aa3a188d298673143912a2b66daa93bc7891e4ce3f",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "13ccdc4029aff57b455123d1f622f459e5be76b4012fc51a06f852fce6c3203d",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "d899183ba6aa9d50dc2f2bc897ac0857282d608047c7f41e78facaafcb3b8939",
+      "Schema/source-manifest.jsonl": "19f5855c0201f1b823c718017e6d057aa4cc9994ffd29d5e961075dc2219fc77",
+      "Wiki/Concepts/index.md": "b7be764d0ce326db1667ba328e610a3fe83bf801f8f73ddb70c6e32636afbe4e",
+      "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md": "d26dabb911b0b20489918f67250fa09c62b781c9ee2b52d8fd5aacc90bb2b5fa",
+      "Wiki/catalog.jsonl": "e5624ae5b61c01741a324eb1d7e44c21a0993942eadbc288d5f445fb00425e3e",
+      "Wiki/log.md": "31cc8416baf3a31b1ece278a96399cce6cb03e858043887017b287876b886b79"
+    },
+    "resulting_commit": "aa20a917a9cc35b7fc78df595d756e8d1453bc3c",
+    "run_id": "run_b2ea3655acaf417fba948642b91456f1",
+    "transaction_id": "txn_766e3121231f96b7eaf2d61d"
+  },
+  "trigger": "rail",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "pass"
+}
