@@ -1,0 +1,106 @@
+{
+  "affected_paths": [
+    "Wiki/log.md"
+  ],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_05212ad711056951a5e6",
+  "content_sha256": "0f60383d72c2059400636c21279faab1e4c9d7fa9c7220a0b22a115c3b3b8abb",
+  "finished_at": "2026-12-18T00:29:07Z",
+  "git": {
+    "expected_parent": "dc560f346755bd3dc37e9ecce8e77186543a5e06",
+    "paths": [
+      "Wiki/log.md"
+    ],
+    "resulting_commit": "e40aa7de41d065a65192f57bf5ddc7f71a3176ac",
+    "status": "committed"
+  },
+  "human_edit": null,
+  "invoker": {
+    "agent": "unknown",
+    "integration": "obsidian-markdown-review",
+    "model": "unknown",
+    "provider": "unknown"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "unknown",
+    "provider_status": "unknown",
+    "reason": "routine_operation",
+    "scope_hint": {
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": null,
+  "policy_version": "1.0.0",
+  "proposal_id": null,
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "REVIEW_INPUT_STALE"
+  ],
+  "reason_details": [
+    {
+      "code": "REVIEW_INPUT_STALE",
+      "message": "The Markdown Review input refers to an older case, target, or proposal revision and was not applied.",
+      "severity": "review"
+    }
+  ],
+  "receipt_id": "receipt_c79a0c4de92f4da9ba4b2d1e5a176b0b",
+  "run_id": "run_a1c76a0a9ace4fd4a9a3b57c54f7986d",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:29:01Z",
+  "transaction": {
+    "allowlisted_paths": [
+      "Wiki/log.md"
+    ],
+    "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_7c44c9084822085c5773f739",
+    "base_hashes": {
+      "Wiki/log.md": "36651bb957820e249b0387159cfcd552275549d4167807a18fc325a9715b63e2"
+    },
+    "changes": [
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_7c44c9084822085c5773f739/0000.bin",
+        "base_sha256": "36651bb957820e249b0387159cfcd552275549d4167807a18fc325a9715b63e2",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/log.md",
+        "result_sha256": "c8a362b1bc63387c029e3fdaeb89a459458709667ed4c4022ba6d1ca4a5c68de",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_a1c76a0a9ace4fd4a9a3b57c54f7986d/0000.txt"
+      }
+    ],
+    "completed_side_effects": [
+      "backup:Wiki/log.md",
+      "write:Wiki/log.md",
+      "commit:e40aa7de41d065a65192f57bf5ddc7f71a3176ac"
+    ],
+    "expected_parent": "dc560f346755bd3dc37e9ecce8e77186543a5e06",
+    "phase": "finalized",
+    "recovery_action": null,
+    "result_hashes": {
+      "Wiki/log.md": "c8a362b1bc63387c029e3fdaeb89a459458709667ed4c4022ba6d1ca4a5c68de"
+    },
+    "resulting_commit": "e40aa7de41d065a65192f57bf5ddc7f71a3176ac",
+    "run_id": "run_a1c76a0a9ace4fd4a9a3b57c54f7986d",
+    "transaction_id": "txn_7c44c9084822085c5773f739"
+  },
+  "trigger": "manual",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "held"
+}
