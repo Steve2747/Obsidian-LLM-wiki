@@ -1,11 +1,48 @@
 {
   "case_id": "case_0debb8960391b8f9a542",
-  "case_revision": 1,
+  "case_revision": 2,
   "case_type": "proposal",
   "created_at": "2026-12-17T23:27:56Z",
-  "decision": null,
+  "decision": {
+    "action": "approve",
+    "actor": "human",
+    "actor_role": "reviewer",
+    "actor_type": "human",
+    "applied_proposal_id": "proposal_c316c229d20540e365423695",
+    "applies_to": {
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "source_types": [
+        "articles"
+      ],
+      "topics": []
+    },
+    "case_id": "case_0debb8960391b8f9a542",
+    "case_revision": 1,
+    "client_idempotency_key": "diag_approve_fbc531bb92da4982a80d41496c9fecd7",
+    "contradiction_resolution": null,
+    "decided_at": "2026-12-18T00:45:06Z",
+    "decision_id": "decision_94a168a1ca39d6f7e7907031",
+    "draft_disposition": null,
+    "expires_at": null,
+    "feedback": null,
+    "human_edit": null,
+    "idempotency_key": "94a168a1ca39d6f7e79070312be3f8aa2a99156de17150c8850b4c9fda49a1f3",
+    "kit_version": "2.1.1",
+    "memory_preference": "default",
+    "policy_version": "1.0.0",
+    "protocol_version": "1.0.0",
+    "rationale": null,
+    "replacement_proposal_id": null,
+    "replay_fixture": null,
+    "schema_version": "1.0.0",
+    "scope": "current",
+    "source_receipts": [
+      "receipt_7e4686db952747b2b4db04d181a635c8"
+    ]
+  },
   "dependencies": [],
-  "etag": "590ac60e896f7963bea35be277825095e947498c1d626b45b0a22f8ed8d6e0d8",
+  "etag": "45ff9e15c5ac2fbcb4c2a186c5914103920b18a37e027de8fe41c7c9fd90c7df",
   "evidence": [
     {
       "anchor": "Microsoft Graph is a protected API gateway for accessing data in Microsoft cloud services like Microsoft Entra ID and Microsoft 365.",
@@ -118,7 +155,8 @@
   },
   "priority": "normal",
   "proposal_revisions": [
-    "proposal_24eb8f3f17e176171c48ac46"
+    "proposal_24eb8f3f17e176171c48ac46",
+    "proposal_c316c229d20540e365423695"
   ],
   "protocol_version": "1.0.0",
   "reason_codes": [
@@ -128,8 +166,8 @@
   ],
   "review_domain": "wiki",
   "schema_version": "1.0.0",
-  "status": "awaiting_review",
+  "status": "resolved",
   "target": "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md",
   "target_base_hashes": {},
-  "updated_at": "2026-12-17T23:27:56Z"
+  "updated_at": "2026-12-18T00:45:06Z"
 }

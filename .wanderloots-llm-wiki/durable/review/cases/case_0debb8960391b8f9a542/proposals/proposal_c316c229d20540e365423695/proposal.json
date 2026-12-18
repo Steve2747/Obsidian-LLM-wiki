@@ -1,0 +1,388 @@
+{
+  "agent": {
+    "host": "unknown",
+    "integration": "generic",
+    "model": "unknown"
+  },
+  "approved_from_proposal_id": "proposal_24eb8f3f17e176171c48ac46",
+  "base_targets": [],
+  "changes": [
+    {
+      "content": "---\ntype: Concept\nknowledge_shape: \"mechanism\"\ntags:\n  - \"concept\"\ntopics:\n  []\nstatus: seed\ncreated: \"2026-12-17\"\nupdated: \"2026-12-17\"\nsources:\n  - \"[[Raw/Articles/Authentication and authorization basics]]\"\nsource_count: 1\naliases:\n  []\norigin: ai\nauthor: \"ai:unknown\"\ngenerated:\n  by: \"unknown\"\n  at: \"2026-12-17T23:27:46Z\"\nverified:\n  - by: \"human:human\"\n    at: \"2026-12-18T00:45:06Z\"\n    decision: \"decision_94a168a1ca39d6f7e7907031\"\n---\n\n# Microsoft Graph authentication and authorization\n\nHow an app registers with the Microsoft identity platform, chooses delegated or app-only access, requests and consents to permissions, and presents a Bearer access token to Microsoft Graph.\n\n## Definition\n\nMicrosoft Graph is a protected API gateway for accessing data in Microsoft cloud services such as Microsoft Entra ID and Microsoft 365. The Microsoft identity platform authorizes and verifies that an app is allowed to call it. Before an app can be authorized, the identity platform must know about it: registration establishes an Application ID, one or more Redirect URIs, and a Credential (a client secret, certificate, or federated identity credential). Credentials are required for confidential client applications but not for public clients such as native, mobile, and single-page apps.\n\n## Mechanism\n\nThere are two access scenarios. Delegated access means the app acts on behalf of a signed-in user; both the client app and the user must be authorized. It combines delegated permissions (scopes) with the user's permissions to the resource, which may come from ownership, sharing, or role-based access control. App-only access means the app acts with its own identity, without a signed-in user; it is suitable for automation and background services. It uses application permissions (app roles) or ownership of the resource it manages.\n\nAn app must have permissions regardless of scenario. Delegated permissions let the app act on behalf of the user; application permissions let the app access data on its own. Permissions may be preauthorized by an administrator, consented by the user, or require administrator consent for higher-impact permissions. Access tokens contain claims about the app and, in delegated scenarios, the user; web APIs use those claims to validate the caller and authorization. The app sends the token as a Bearer token in the Authorization header. MSAL client libraries and Microsoft server middleware abstract validation, caching, and connection handling; direct endpoints are possible but libraries are recommended.\n\n## Why it matters\n\nCorrect registration, access-scenario choice, permissions, and consent prevent unauthorized access and failed requests. App-only identity is powerful and must be scoped and protected. Delegated access depends on the signed-in user's permissions. Access-token claims and the Bearer header are the enforcement mechanism for calling a protected resource.\n\n## Limitations\n\nThis is an overview of requirements, not a complete protocol guide. It does not cover token lifetimes, refresh flows, every identity platform scenario, or tenant-specific consent behavior. Application permissions are broad and should be granted only when the app's automation or background role justifies them; delegated access is limited by the user's existing permissions.\n\n## Related\n\n- [[Wiki/index]]\n\n## Sources\n\n- [[Raw/Articles/Authentication and authorization basics]]\n",
+      "operation": "create",
+      "path": "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md",
+      "template_ref": "_templates/concept-note.md"
+    }
+  ],
+  "content_sha256": "9782f805944f4adc38fcf51ee61f60b2837adb65472145a05342b7af281b04a6",
+  "context_budget": {
+    "budget_version": "1.0.0",
+    "enforced_scope": "deterministic_assignment_only",
+    "estimated_assigned_input_tokens": 25889,
+    "expandable_file_bytes": 0,
+    "known_instruction_profiles": {
+      "generic_repo_agent": {
+        "estimated_tokens": 3868,
+        "known_static_bytes": 15472,
+        "paths": [
+          "AGENTS.md",
+          ".agents/skills/llm-wiki-librarian/SKILL.md"
+        ]
+      },
+      "hermes_bridge": {
+        "estimated_tokens": 3368,
+        "known_static_bytes": 13469,
+        "paths": [
+          "AGENTS.md",
+          ".hermes/plugins/agentic-librarian/skills/agentic-librarian/SKILL.md"
+        ]
+      }
+    },
+    "max_assigned_input_tokens": 40000,
+    "max_model_tokens_per_run": 50000,
+    "output_token_reserve": 10000,
+    "required_file_bytes": 87589,
+    "status": "within_budget",
+    "thin_contract_bytes": 15966,
+    "total_provider_context_enforced": false,
+    "unmeasured_host_context": [
+      "provider system instructions",
+      "tool schemas",
+      "prior conversation and tool history",
+      "host-managed memory or background agents"
+    ]
+  },
+  "context_selection": {
+    "candidate_paths": [],
+    "consulted_paths": [
+      "Raw/28 llama.cpp Flags You Should Know 1.md",
+      "Raw/Articles/Authentication and authorization basics.md",
+      "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md",
+      "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md",
+      "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md",
+      "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md",
+      "Raw/Articles/What Is Post-Quantum Cryptography.md"
+    ],
+    "diagnostics": {
+      "required_target_count": 0,
+      "selected_count": 0,
+      "source_selection_count": 7
+    },
+    "provider": "wiki_catalog",
+    "selection_version": "1.0.0"
+  },
+  "created_at": "2026-12-18T00:45:06Z",
+  "dependencies": [],
+  "epistemic": {
+    "confidence": null,
+    "context_decisions": [],
+    "outcome": "needs_review",
+    "scope_limits": [],
+    "uncertainties": [
+      {
+        "affected_paths": [],
+        "category": "source_quality",
+        "material": true,
+        "resolution": {
+          "action": "cannot_resolve",
+          "context_paths": [],
+          "rationale": "The frozen source contains no usable content; a fuller source would be required before any page could be proposed.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/Giving Your Agent Memory Hermes Mnemosyne + Hindsight Setup Guide.md"
+        ],
+        "statement": "The 'Giving Your Agent Memory' source is an 11-line stub with only 'hermes memory setup' and malformed metadata (creator is a date string); it supports no substantive Wiki claim."
+      },
+      {
+        "affected_paths": [],
+        "category": "temporal",
+        "material": true,
+        "resolution": {
+          "action": "request_human_decision",
+          "context_paths": [],
+          "rationale": "The discrepancy affects provenance and the page's dating; a human should confirm the intended publication date before the page is finalized.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/Portfolio Hedging Strategy with VIX Options Case Study.md"
+        ],
+        "statement": "The VIX source frontmatter gives 2001-10-13, while the case study describes entries and exits from November 2019 through March 2020; the publication date appears inconsistent with the case-study timeline."
+      },
+      {
+        "affected_paths": [],
+        "category": "source_quality",
+        "material": true,
+        "resolution": {
+          "action": "cannot_resolve",
+          "context_paths": [],
+          "rationale": "The limitation is inherent in the source; the Guide presents the approach with that caveat rather than claiming independent verification.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/Microsoft To Do Is Shutting Down Move Your Tasks to Google Tasks Without Re-typing.md"
+        ],
+        "statement": "The Microsoft To Do source is promotional and describes a specific third-party sync tool; it does not provide independent validation of long-term sync behavior or the post-To Do CalDAV bridge."
+      },
+      {
+        "affected_paths": [],
+        "category": "evidence_gap",
+        "material": true,
+        "resolution": {
+          "action": "cannot_resolve",
+          "context_paths": [],
+          "rationale": "The page will state the hypothesis and its limits; no amount of source reading can turn a hypothesis into proof.",
+          "resolved": false
+        },
+        "source_refs": [
+          "Raw/Articles/How is NSA breaking so much crypto - CITP Blog.md"
+        ],
+        "statement": "The NSA weak-Diffie-Hellman explanation is a proposed hypothesis, not proof; the source cannot establish that NSA is performing the attack."
+      }
+    ]
+  },
+  "evidence_anchors": [
+    {
+      "anchor": "Microsoft Graph is a protected API gateway for accessing data in Microsoft cloud services like Microsoft Entra ID and Microsoft 365.",
+      "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+      "source_sha256": "e9baad76cf50f6567e759d775754306fb2fd355c845fae9382710a0c5163c7fa"
+    },
+    {
+      "anchor": "Before your app can be authorized to call any Microsoft Graph API, the Microsoft identity platform must first be aware of it.",
+      "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+      "source_sha256": "e9baad76cf50f6567e759d775754306fb2fd355c845fae9382710a0c5163c7fa"
+    },
+    {
+      "anchor": "- **Delegated access**, an app acting on behalf of a signed-in user.",
+      "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+      "source_sha256": "e9baad76cf50f6567e759d775754306fb2fd355c845fae9382710a0c5163c7fa"
+    },
+    {
+      "anchor": "*Both the client app and the user must be authorized to make the request*.",
+      "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+      "source_sha256": "e9baad76cf50f6567e759d775754306fb2fd355c845fae9382710a0c5163c7fa"
+    },
+    {
+      "anchor": "- The app is assigned supported Microsoft Graph *application permissions*, also called *app roles*",
+      "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+      "source_sha256": "e9baad76cf50f6567e759d775754306fb2fd355c845fae9382710a0c5163c7fa"
+    },
+    {
+      "anchor": "the app makes an authorization request by attaching the access token",
+      "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+      "source_sha256": "e9baad76cf50f6567e759d775754306fb2fd355c845fae9382710a0c5163c7fa"
+    }
+  ],
+  "goal": "The batch contains six substantive sources and one stub. I proposed eight pages: four Concept pages for foundational mechanisms (Microsoft Graph authentication, weak Diffie-Hellman, the VIX index, and post-quantum cryptography) and four Guide pages for practical/synthesis uses (llama-server configuration, the Microsoft To Do-to-Google Tasks migration, the VIX hedging playbook, and a cross-source quantum-safe migration synthesis). The two cryptography sources support the cross-source synthesis; the other pages are source-specific. The Hermes stub is out of scope. Several material uncertainties remain, so the proposal is routed to Review with a needs_review epistemic outcome.",
+  "kit_version": "2.1.1",
+  "mode": "automatic",
+  "model_egress": {
+    "attestation_present": false,
+    "counts": {
+      "eligible": 0,
+      "requested": 7,
+      "sent": 0,
+      "unknown": 7
+    },
+    "evidence_version": "1.0.0",
+    "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+    "records": [
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "c4ea0efdcd441ecb6a45ec77ce59c224c1a40965c507e1104cff159af6efd058",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_c4ea0efdcd441ecb6a45ec77"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "9d98d7c387a47b48a1f407ce558fee653517a2107d47a930da503693b6eda8ae",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_9d98d7c387a47b48a1f407ce"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "38a85efd74767e0cc4054e832c6cc0f3d980a96dcfb68ad9b53b6af8ef732f8b",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_38a85efd74767e0cc4054e83"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "9ee57ba8d928a1782f1313080209f63f7ea7fbbf435aa9d44d0d72afb8ca93ae",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_9ee57ba8d928a1782f131308"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "d4886ccc7cd8b16c737fb534d60bc87e58cd915f5a73ccb53a2b864276af6333",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_d4886ccc7cd8b16c737fb534"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "e58556ae5882829d91f89ac4000ff8428e6b1ac7375e5de6b72cc814ee232489",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_e58556ae5882829d91f89ac4"
+      },
+      {
+        "actual_state": "unknown",
+        "collection_ids": [],
+        "content_sha256": null,
+        "eligible": false,
+        "host_attested_sent": null,
+        "locator_sha256": "06708c02cbc9b261a6bd22763517d8d3992a2c47fd850b54868fe8ba8f6d21b3",
+        "reason_codes": [
+          "ACCESS_UNREGISTERED"
+        ],
+        "requested": true,
+        "subject_id": "subject_06708c02cbc9b261a6bd2276"
+      }
+    ]
+  },
+  "model_provider": null,
+  "model_usage": null,
+  "overlap_candidates": [],
+  "page_plan": [
+    {
+      "action": "create",
+      "evidence_anchors": [
+        {
+          "anchor": "Microsoft Graph is a protected API gateway for accessing data in Microsoft cloud services like Microsoft Entra ID and Microsoft 365.",
+          "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+          "source_sha256": "aaea60163da75ca0f2b2082d811142c268e93e11aaefc20afe82522a15fa0ff0"
+        },
+        {
+          "anchor": "Before your app can be authorized to call any Microsoft Graph API, the Microsoft identity platform must first be aware of it.",
+          "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+          "source_sha256": "aaea60163da75ca0f2b2082d811142c268e93e11aaefc20afe82522a15fa0ff0"
+        },
+        {
+          "anchor": "- **Delegated access**, an app acting on behalf of a signed-in user.",
+          "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+          "source_sha256": "aaea60163da75ca0f2b2082d811142c268e93e11aaefc20afe82522a15fa0ff0"
+        },
+        {
+          "anchor": "*Both the client app and the user must be authorized to make the request*.",
+          "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+          "source_sha256": "aaea60163da75ca0f2b2082d811142c268e93e11aaefc20afe82522a15fa0ff0"
+        },
+        {
+          "anchor": "- The app is assigned supported Microsoft Graph *application permissions*, also called *app roles*",
+          "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+          "source_sha256": "aaea60163da75ca0f2b2082d811142c268e93e11aaefc20afe82522a15fa0ff0"
+        },
+        {
+          "anchor": "the app makes an authorization request by attaching the access token",
+          "source_ref": "Raw/Articles/Authentication and authorization basics.md",
+          "source_sha256": "aaea60163da75ca0f2b2082d811142c268e93e11aaefc20afe82522a15fa0ff0"
+        }
+      ],
+      "knowledge_shape": "mechanism",
+      "note_type": "concept",
+      "page_role": "knowledge",
+      "rationale": "The source explains the core requirements for an app to access Microsoft Graph; a Concept page gives identity/access work a durable mechanism overview rather than a source-specific walkthrough.",
+      "related_page_titles": [],
+      "related_paths": [],
+      "sections": [
+        {
+          "heading": "Definition",
+          "markdown": "Microsoft Graph is a protected API gateway for accessing data in Microsoft cloud services such as Microsoft Entra ID and Microsoft 365. The Microsoft identity platform authorizes and verifies that an app is allowed to call it. Before an app can be authorized, the identity platform must know about it: registration establishes an Application ID, one or more Redirect URIs, and a Credential (a client secret, certificate, or federated identity credential). Credentials are required for confidential client applications but not for public clients such as native, mobile, and single-page apps."
+        },
+        {
+          "heading": "Mechanism",
+          "markdown": "There are two access scenarios. Delegated access means the app acts on behalf of a signed-in user; both the client app and the user must be authorized. It combines delegated permissions (scopes) with the user's permissions to the resource, which may come from ownership, sharing, or role-based access control. App-only access means the app acts with its own identity, without a signed-in user; it is suitable for automation and background services. It uses application permissions (app roles) or ownership of the resource it manages.\n\nAn app must have permissions regardless of scenario. Delegated permissions let the app act on behalf of the user; application permissions let the app access data on its own. Permissions may be preauthorized by an administrator, consented by the user, or require administrator consent for higher-impact permissions. Access tokens contain claims about the app and, in delegated scenarios, the user; web APIs use those claims to validate the caller and authorization. The app sends the token as a Bearer token in the Authorization header. MSAL client libraries and Microsoft server middleware abstract validation, caching, and connection handling; direct endpoints are possible but libraries are recommended."
+        },
+        {
+          "heading": "Why it matters",
+          "markdown": "Correct registration, access-scenario choice, permissions, and consent prevent unauthorized access and failed requests. App-only identity is powerful and must be scoped and protected. Delegated access depends on the signed-in user's permissions. Access-token claims and the Bearer header are the enforcement mechanism for calling a protected resource."
+        },
+        {
+          "heading": "Limitations",
+          "markdown": "This is an overview of requirements, not a complete protocol guide. It does not cover token lifetimes, refresh flows, every identity platform scenario, or tenant-specific consent behavior. Application permissions are broad and should be granted only when the app's automation or background role justifies them; delegated access is limited by the user's existing permissions."
+        }
+      ],
+      "status": "seed",
+      "summary": "How an app registers with the Microsoft identity platform, chooses delegated or app-only access, requests and consents to permissions, and presents a Bearer access token to Microsoft Graph.",
+      "title": "Microsoft Graph authentication and authorization",
+      "topics": [],
+      "uncertainty": "The source is an overview; it does not cover token lifetimes, refresh flows, every identity platform scenario, or tenant-specific consent behavior."
+    }
+  ],
+  "policy_version": "1.0.0",
+  "preflight_id": "preflight_58c27169abe42cdcadc88ecf",
+  "proposal_id": "proposal_c316c229d20540e365423695",
+  "protocol_version": "1.0.0",
+  "rationale": "The batch contains six substantive sources and one stub. I proposed eight pages: four Concept pages for foundational mechanisms (Microsoft Graph authentication, weak Diffie-Hellman, the VIX index, and post-quantum cryptography) and four Guide pages for practical/synthesis uses (llama-server configuration, the Microsoft To Do-to-Google Tasks migration, the VIX hedging playbook, and a cross-source quantum-safe migration synthesis). The two cryptography sources support the cross-source synthesis; the other pages are source-specific. The Hermes stub is out of scope. Several material uncertainties remain, so the proposal is routed to Review with a needs_review epistemic outcome.",
+  "reason_codes": [
+    "REVIEW_REQUIRED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED"
+  ],
+  "recall_cue": {
+    "conflict_types": [],
+    "operation": "create",
+    "requested_decision": "needs_review",
+    "review_domain": "wiki",
+    "system": "librarian",
+    "topics": [],
+    "uncertainty_categories": [
+      "evidence_gap",
+      "source_quality",
+      "temporal"
+    ]
+  },
+  "review_domain": "wiki",
+  "run_id": "run_6d351da1c8f44484b4d4cd1a1f4c2639",
+  "schema_version": "1.0.0",
+  "semantic_contract_version": "2.0.0",
+  "semantic_input_sha256": "315384598a9f789c36e32597f8dba715b1321d3c9c84ea2a885cfb8096bdbe42",
+  "source_refs": [
+    "Raw/Articles/Authentication and authorization basics.md"
+  ],
+  "usage_measurement": {
+    "assignment_estimate_is_total_provider_usage": false,
+    "source": "not_reported"
+  },
+  "work_contract_id": "contract_a81e9fceebe07ac72e3e7aec"
+}
