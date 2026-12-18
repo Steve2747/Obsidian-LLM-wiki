@@ -1,0 +1,45 @@
+{
+  "access": {
+    "allow": true,
+    "decisions": [
+      {
+        "allow": true,
+        "authority_mode": "managed",
+        "collection_id": "managed-wiki",
+        "collection_ids": [
+          "managed-wiki"
+        ],
+        "knowledge_system": "wiki",
+        "knowledge_systems": [
+          "wiki"
+        ],
+        "metadata_required": false,
+        "operation": "create",
+        "path": "Wiki/Concepts/the-vix-index.md",
+        "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+        "protection_effects": [],
+        "reason_codes": [
+          "ACCESS_ALLOWED"
+        ],
+        "requested_intent": "propose",
+        "target_basis": "Wiki/Concepts/the-vix-index.md"
+      }
+    ],
+    "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+    "reason_codes": [
+      "ACCESS_ALLOWED"
+    ],
+    "target_basis": [
+      "Wiki/Concepts/the-vix-index.md"
+    ]
+  },
+  "auto_eligible": false,
+  "issues": [],
+  "reason_codes": [
+    "REVIEW_REQUIRED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED",
+    "VALIDATION_PASSED"
+  ],
+  "valid": true
+}
