@@ -1,0 +1,375 @@
+{
+  "affected_paths": [
+    ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/case.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/decisions/decision_f6f41a10afd2ce68a53cdae8.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/proposal.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/validation.json",
+    ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+    ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+    "Schema/source-manifest.jsonl",
+    "Wiki/Concepts/index.md",
+    "Wiki/Concepts/the-vix-index.md",
+    "Wiki/catalog.jsonl",
+    "Wiki/log.md"
+  ],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_6418011c7cb02de7e2fe",
+  "content_sha256": "f82eeeeb0a95fad526b397967db75acd980d0cc3062841e1a686bb2423574bd2",
+  "finished_at": "2026-12-18T00:47:43Z",
+  "git": {
+    "expected_parent": "72e2131cdf015c734e2569c023faf9e5312e7077",
+    "paths": [
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/decisions/decision_f6f41a10afd2ce68a53cdae8.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/validation.json",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/the-vix-index.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md"
+    ],
+    "resulting_commit": "6ce65aa88d391078406a1aff2dd28b614e89d079",
+    "status": "committed"
+  },
+  "human_edit": null,
+  "invoker": {
+    "agent": "human-review",
+    "integration": "browser-rail",
+    "model": "none"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "calibration_lesson": null,
+    "content_sha256": null,
+    "decision_id": "decision_f6f41a10afd2ce68a53cdae8",
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "rail_only",
+    "provider_ref": null,
+    "provider_status": "unknown",
+    "reason": "current_decision_only",
+    "recall_assessment": [],
+    "scope_hint": {
+      "applies_to": {
+        "case_type": "proposal",
+        "review_domain": "wiki",
+        "source_types": [
+          "articles"
+        ],
+        "topics": []
+      },
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "scope": "current",
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [
+      "receipt_3342bf9aed9940d2a9360642338defb3"
+    ],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": {
+    "access_policy": {
+      "decisions": [
+        {
+          "allow": true,
+          "authority_mode": "managed",
+          "collection_id": "managed-wiki",
+          "collection_ids": [
+            "managed-wiki"
+          ],
+          "knowledge_system": "wiki",
+          "knowledge_systems": [
+            "wiki"
+          ],
+          "metadata_required": false,
+          "operation": "create",
+          "path": "Wiki/Concepts/the-vix-index.md",
+          "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+          "protection_effects": [],
+          "reason_codes": [
+            "ACCESS_ALLOWED"
+          ],
+          "requested_intent": "apply",
+          "target_basis": "Wiki/Concepts/the-vix-index.md"
+        }
+      ],
+      "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+      "reason_codes": [
+        "ACCESS_ALLOWED"
+      ],
+      "target_basis": [
+        "Wiki/Concepts/the-vix-index.md"
+      ]
+    },
+    "revision_ledger": {
+      "failures": [],
+      "records": [
+        {
+          "collection_id": "managed-wiki",
+          "object_id": "obj_d81c68f59cf7495d9745ebb752626488",
+          "path": "Wiki/Concepts/the-vix-index.md",
+          "record_sha256": "be20b6a5005e43efb1a339ceb245c45fae23a814995b73bcab23bd712bcfd96c",
+          "revision_id": "rev_1e4df46b7e7dc651103c2b80"
+        }
+      ],
+      "status": "recorded"
+    },
+    "type": "proposal_apply"
+  },
+  "policy_version": "1.0.0",
+  "proposal_id": "proposal_378346daa6ba4289deea350b",
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DECISION_APPROVED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED",
+    "VALIDATION_PASSED"
+  ],
+  "reason_details": [
+    {
+      "code": "DECISION_APPROVED",
+      "message": "The current Review proposal was approved and applied after revalidation.",
+      "severity": "success"
+    },
+    {
+      "code": "SOURCE_NEW",
+      "message": "A new Raw source is ready for librarian synthesis.",
+      "severity": "info"
+    },
+    {
+      "code": "UNCERTAINTY_REVIEW_REQUIRED",
+      "message": "A material evidence limit needs human judgment before promotion.",
+      "severity": "review"
+    },
+    {
+      "code": "VALIDATION_PASSED",
+      "message": "The proposal satisfies the deterministic validation contract.",
+      "severity": "success"
+    }
+  ],
+  "receipt_id": "receipt_01c2fae3a55c462ebb10f4db707ad231",
+  "run_id": "run_14e1d5c200e44841abd053aaf2dca3e5",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:47:42Z",
+  "transaction": {
+    "allowlisted_paths": [
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/the-vix-index.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/decisions/decision_f6f41a10afd2ce68a53cdae8.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/validation.json",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl"
+    ],
+    "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_e4b6101ce4842f656de8e31d",
+    "base_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/case.json": "2ad3b31c9ea3806a290c7d197badb9146436717322eb1228e11181c4047e475f",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/decisions/decision_f6f41a10afd2ce68a53cdae8.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/proposal.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/validation.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "13ccdc4029aff57b455123d1f622f459e5be76b4012fc51a06f852fce6c3203d",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "d899183ba6aa9d50dc2f2bc897ac0857282d608047c7f41e78facaafcb3b8939",
+      "Schema/source-manifest.jsonl": "19f5855c0201f1b823c718017e6d057aa4cc9994ffd29d5e961075dc2219fc77",
+      "Wiki/Concepts/index.md": "b7be764d0ce326db1667ba328e610a3fe83bf801f8f73ddb70c6e32636afbe4e",
+      "Wiki/Concepts/the-vix-index.md": null,
+      "Wiki/catalog.jsonl": "e5624ae5b61c01741a324eb1d7e44c21a0993942eadbc288d5f445fb00425e3e",
+      "Wiki/log.md": "31cc8416baf3a31b1ece278a96399cce6cb03e858043887017b287876b886b79"
+    },
+    "changes": [
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_e4b6101ce4842f656de8e31d/0000.bin",
+        "base_sha256": "19f5855c0201f1b823c718017e6d057aa4cc9994ffd29d5e961075dc2219fc77",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Schema/source-manifest.jsonl",
+        "result_sha256": "8808fd98a63df78f27a9e381ed6c0637a7c82d14fe7fe692727b4327aad1b28b",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0000.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_e4b6101ce4842f656de8e31d/0001.bin",
+        "base_sha256": "b7be764d0ce326db1667ba328e610a3fe83bf801f8f73ddb70c6e32636afbe4e",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/Concepts/index.md",
+        "result_sha256": "b4e61c47f369fb47fa6025e2597338f237cf925ca1630631794123655df5d020",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0001.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": "Wiki/Concepts/the-vix-index.md",
+        "result_sha256": "a2bdc3447c9bdee3e1430f3b5b3894bd1434a4fee3116eed4d80fc70929c12e9",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0002.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_e4b6101ce4842f656de8e31d/0003.bin",
+        "base_sha256": "e5624ae5b61c01741a324eb1d7e44c21a0993942eadbc288d5f445fb00425e3e",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/catalog.jsonl",
+        "result_sha256": "62ab57fcc9be8e4e4d9761d70db63d325b85a09e7c266f825aa749ea3e3a5e63",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0003.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_e4b6101ce4842f656de8e31d/0004.bin",
+        "base_sha256": "31cc8416baf3a31b1ece278a96399cce6cb03e858043887017b287876b886b79",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/log.md",
+        "result_sha256": "88abab5588318d03598362d68f7aba2f0717355f59576155d8d68824d5ee77fa",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0004.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_e4b6101ce4842f656de8e31d/0005.bin",
+        "base_sha256": "2ad3b31c9ea3806a290c7d197badb9146436717322eb1228e11181c4047e475f",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/case.json",
+        "result_sha256": "a831ae51fb889cbb41aa284db28b8e91697c8b202f569c2df67b6ee0d53e5f47",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0005.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/decisions/decision_f6f41a10afd2ce68a53cdae8.json",
+        "result_sha256": "4291989d4845c182865f3e61f391f3bc76baf7c5d0228e51e5eed0a123d8cd32",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0006.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/proposal.json",
+        "result_sha256": "f125b6020bf7af2d7f40aebb6afe851f41cbdfc28c8bc59c68c1710d8fcd1cb1",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0007.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/validation.json",
+        "result_sha256": "49d1cec9fc8b1360c907873e27f884cfea022ab9e3f80e00ff6124323e884c28",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0008.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_e4b6101ce4842f656de8e31d/0009.bin",
+        "base_sha256": "d899183ba6aa9d50dc2f2bc897ac0857282d608047c7f41e78facaafcb3b8939",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+        "result_sha256": "a62354d4411867a6ddd12f06c4871bef1fb91a75f79acacecf615e90e6ffcd4c",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0009.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_e4b6101ce4842f656de8e31d/0010.bin",
+        "base_sha256": "13ccdc4029aff57b455123d1f622f459e5be76b4012fc51a06f852fce6c3203d",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+        "result_sha256": "f7a1eb73bf0462bfc10abce055c77ff688ae092ee199bd1c79c42ee091cace66",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_14e1d5c200e44841abd053aaf2dca3e5/0010.txt"
+      }
+    ],
+    "completed_side_effects": [
+      "backup:Schema/source-manifest.jsonl",
+      "backup:Wiki/Concepts/index.md",
+      "backup:Wiki/catalog.jsonl",
+      "backup:Wiki/log.md",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/case.json",
+      "backup:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "write:Schema/source-manifest.jsonl",
+      "write:Wiki/Concepts/index.md",
+      "write:Wiki/Concepts/the-vix-index.md",
+      "write:Wiki/catalog.jsonl",
+      "write:Wiki/log.md",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/case.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/decisions/decision_f6f41a10afd2ce68a53cdae8.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/proposal.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/validation.json",
+      "write:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "write:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "commit:6ce65aa88d391078406a1aff2dd28b614e89d079"
+    ],
+    "expected_parent": "72e2131cdf015c734e2569c023faf9e5312e7077",
+    "phase": "finalized",
+    "recovery_action": null,
+    "result_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/case.json": "a831ae51fb889cbb41aa284db28b8e91697c8b202f569c2df67b6ee0d53e5f47",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/decisions/decision_f6f41a10afd2ce68a53cdae8.json": "4291989d4845c182865f3e61f391f3bc76baf7c5d0228e51e5eed0a123d8cd32",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/proposal.json": "f125b6020bf7af2d7f40aebb6afe851f41cbdfc28c8bc59c68c1710d8fcd1cb1",
+      ".wanderloots-llm-wiki/durable/review/cases/case_6418011c7cb02de7e2fe/proposals/proposal_378346daa6ba4289deea350b/validation.json": "49d1cec9fc8b1360c907873e27f884cfea022ab9e3f80e00ff6124323e884c28",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "f7a1eb73bf0462bfc10abce055c77ff688ae092ee199bd1c79c42ee091cace66",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "a62354d4411867a6ddd12f06c4871bef1fb91a75f79acacecf615e90e6ffcd4c",
+      "Schema/source-manifest.jsonl": "8808fd98a63df78f27a9e381ed6c0637a7c82d14fe7fe692727b4327aad1b28b",
+      "Wiki/Concepts/index.md": "b4e61c47f369fb47fa6025e2597338f237cf925ca1630631794123655df5d020",
+      "Wiki/Concepts/the-vix-index.md": "a2bdc3447c9bdee3e1430f3b5b3894bd1434a4fee3116eed4d80fc70929c12e9",
+      "Wiki/catalog.jsonl": "62ab57fcc9be8e4e4d9761d70db63d325b85a09e7c266f825aa749ea3e3a5e63",
+      "Wiki/log.md": "88abab5588318d03598362d68f7aba2f0717355f59576155d8d68824d5ee77fa"
+    },
+    "resulting_commit": "6ce65aa88d391078406a1aff2dd28b614e89d079",
+    "run_id": "run_14e1d5c200e44841abd053aaf2dca3e5",
+    "transaction_id": "txn_e4b6101ce4842f656de8e31d"
+  },
+  "trigger": "rail",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "pass"
+}
