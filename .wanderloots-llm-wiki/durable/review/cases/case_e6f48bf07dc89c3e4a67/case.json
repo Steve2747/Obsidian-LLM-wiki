@@ -1,11 +1,48 @@
 {
   "case_id": "case_e6f48bf07dc89c3e4a67",
-  "case_revision": 1,
+  "case_revision": 2,
   "case_type": "proposal",
   "created_at": "2026-12-17T23:28:03Z",
-  "decision": null,
+  "decision": {
+    "action": "approve",
+    "actor": "human",
+    "actor_role": "reviewer",
+    "actor_type": "human",
+    "applied_proposal_id": "proposal_b4777cc231c2a1516081c43d",
+    "applies_to": {
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "source_types": [
+        "articles"
+      ],
+      "topics": []
+    },
+    "case_id": "case_e6f48bf07dc89c3e4a67",
+    "case_revision": 1,
+    "client_idempotency_key": "batch_approve_c9323df561414052a320c085db175089",
+    "contradiction_resolution": null,
+    "decided_at": "2026-12-18T00:47:00Z",
+    "decision_id": "decision_e327d46338fe605a21abe2b5",
+    "draft_disposition": null,
+    "expires_at": null,
+    "feedback": null,
+    "human_edit": null,
+    "idempotency_key": "e327d46338fe605a21abe2b580bb04adf60672e0273ffdf77670812fef8f1bd0",
+    "kit_version": "2.1.1",
+    "memory_preference": "default",
+    "policy_version": "1.0.0",
+    "protocol_version": "1.0.0",
+    "rationale": null,
+    "replacement_proposal_id": null,
+    "replay_fixture": null,
+    "schema_version": "1.0.0",
+    "scope": "current",
+    "source_receipts": [
+      "receipt_6c8ede77a7db42c1a2ea392b114d9a9f"
+    ]
+  },
   "dependencies": [],
-  "etag": "386235589637ff9e90d5702d4ac0c6621d587a34eee19a82af1198f848f78417",
+  "etag": "5c084b66c43d3ab452b498e566735a3bfc920ac1edf0d07f42c9ff1303da704f",
   "evidence": [
     {
       "anchor": "Microsoft is retiring Microsoft To Do on June 30, 2027.",
@@ -122,7 +159,8 @@
   },
   "priority": "normal",
   "proposal_revisions": [
-    "proposal_c41457b055aa0d33a7de898d"
+    "proposal_c41457b055aa0d33a7de898d",
+    "proposal_b4777cc231c2a1516081c43d"
   ],
   "protocol_version": "1.0.0",
   "reason_codes": [
@@ -132,8 +170,8 @@
   ],
   "review_domain": "wiki",
   "schema_version": "1.0.0",
-  "status": "awaiting_review",
+  "status": "resolved",
   "target": "Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks.md",
   "target_base_hashes": {},
-  "updated_at": "2026-12-17T23:28:03Z"
+  "updated_at": "2026-12-18T00:47:00Z"
 }

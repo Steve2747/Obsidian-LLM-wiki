@@ -4,3 +4,4 @@ Reusable concept pages.
 
 - [[Wiki/Concepts/llama-server-launch-flags|llama-server launch flags]] - A practical guide to the main llama.cpp/llama-server launch flags, grouped by model loading, memory and GPU use, context and batching, networking, sampling, adapters, multimodal inputs, and multi-GPU placement.
 - [[Wiki/Concepts/microsoft-graph-authentication-and-authorization|Microsoft Graph authentication and authorization]] - How an app registers with the Microsoft identity platform, chooses delegated or app-only access, requests and consents to permissions, and presents a Bearer access token to Microsoft Graph.
+- [[Wiki/Concepts/migrating-from-microsoft-to-do-to-google-tasks|Migrating from Microsoft To Do to Google Tasks]] - How to move gradually from Microsoft To Do to Google Tasks with continuous two-way sync, avoiding a one-time export and cutover, and what happens after To Do retires.
