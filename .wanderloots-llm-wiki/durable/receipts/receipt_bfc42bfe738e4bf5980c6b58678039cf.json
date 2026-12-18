@@ -1,0 +1,375 @@
+{
+  "affected_paths": [
+    ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/case.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/decisions/decision_94a168a1ca39d6f7e7907031.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/proposal.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/validation.json",
+    ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+    ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+    "Schema/source-manifest.jsonl",
+    "Wiki/Concepts/index.md",
+    "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md",
+    "Wiki/catalog.jsonl",
+    "Wiki/log.md"
+  ],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_0debb8960391b8f9a542",
+  "content_sha256": "1064d5a3ea1e1f09a54f179b9a9fc0f298ed28b5e3c114d14ec4a786a3a03085",
+  "finished_at": "2026-12-18T00:45:07Z",
+  "git": {
+    "expected_parent": "1711e39abdbaf2b96a46b2c6d9a6dcb590c01d02",
+    "paths": [
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/decisions/decision_94a168a1ca39d6f7e7907031.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/validation.json",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md"
+    ],
+    "resulting_commit": "6f2ce2e2e20e6a7da9bd3efe06404372dfc2f3c4",
+    "status": "committed"
+  },
+  "human_edit": null,
+  "invoker": {
+    "agent": "human-review",
+    "integration": "browser-rail",
+    "model": "none"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "calibration_lesson": null,
+    "content_sha256": null,
+    "decision_id": "decision_94a168a1ca39d6f7e7907031",
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "rail_only",
+    "provider_ref": null,
+    "provider_status": "unknown",
+    "reason": "current_decision_only",
+    "recall_assessment": [],
+    "scope_hint": {
+      "applies_to": {
+        "case_type": "proposal",
+        "review_domain": "wiki",
+        "source_types": [
+          "articles"
+        ],
+        "topics": []
+      },
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "scope": "current",
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [
+      "receipt_7e4686db952747b2b4db04d181a635c8"
+    ],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": {
+    "access_policy": {
+      "decisions": [
+        {
+          "allow": true,
+          "authority_mode": "managed",
+          "collection_id": "managed-wiki",
+          "collection_ids": [
+            "managed-wiki"
+          ],
+          "knowledge_system": "wiki",
+          "knowledge_systems": [
+            "wiki"
+          ],
+          "metadata_required": false,
+          "operation": "create",
+          "path": "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md",
+          "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+          "protection_effects": [],
+          "reason_codes": [
+            "ACCESS_ALLOWED"
+          ],
+          "requested_intent": "apply",
+          "target_basis": "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md"
+        }
+      ],
+      "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+      "reason_codes": [
+        "ACCESS_ALLOWED"
+      ],
+      "target_basis": [
+        "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md"
+      ]
+    },
+    "revision_ledger": {
+      "failures": [],
+      "records": [
+        {
+          "collection_id": "managed-wiki",
+          "object_id": "obj_40d2cec67a184ad892aa13f4405c3c89",
+          "path": "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md",
+          "record_sha256": "f10b134aa2abe59db9093de80aafacd030e04dc7ef222d63af843b2b2a9fe684",
+          "revision_id": "rev_75787d08087c1aaefd93f4be"
+        }
+      ],
+      "status": "recorded"
+    },
+    "type": "proposal_apply"
+  },
+  "policy_version": "1.0.0",
+  "proposal_id": "proposal_c316c229d20540e365423695",
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DECISION_APPROVED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED",
+    "VALIDATION_PASSED"
+  ],
+  "reason_details": [
+    {
+      "code": "DECISION_APPROVED",
+      "message": "The current Review proposal was approved and applied after revalidation.",
+      "severity": "success"
+    },
+    {
+      "code": "SOURCE_NEW",
+      "message": "A new Raw source is ready for librarian synthesis.",
+      "severity": "info"
+    },
+    {
+      "code": "UNCERTAINTY_REVIEW_REQUIRED",
+      "message": "A material evidence limit needs human judgment before promotion.",
+      "severity": "review"
+    },
+    {
+      "code": "VALIDATION_PASSED",
+      "message": "The proposal satisfies the deterministic validation contract.",
+      "severity": "success"
+    }
+  ],
+  "receipt_id": "receipt_bfc42bfe738e4bf5980c6b58678039cf",
+  "run_id": "run_6d351da1c8f44484b4d4cd1a1f4c2639",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:45:06Z",
+  "transaction": {
+    "allowlisted_paths": [
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/decisions/decision_94a168a1ca39d6f7e7907031.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/validation.json",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl"
+    ],
+    "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_b84ea402a0a8de200331952f",
+    "base_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/case.json": "36a632e06eedf33d707a5755a01dce725b648ebcb042a8b014167fce193dd40a",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/decisions/decision_94a168a1ca39d6f7e7907031.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/proposal.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/validation.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "e66943367d45c9685c38032ae0d4f234744793b478e389f5058d28cf7a9599fa",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "33164b99cd7b6e8e326a5ad2a8ec55681ed745363aac392d7f924c057dc5e046",
+      "Schema/source-manifest.jsonl": "0360db4da039e415bc9e50c9cd18a56cb954f2fe6253df845a94b6e6dc71537b",
+      "Wiki/Concepts/index.md": "e68aeafff869ff7aca580259929635e34785e8298a77c23ec9eeedeaa25bbe59",
+      "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md": null,
+      "Wiki/catalog.jsonl": "695aeab79fc771d4b8207cf3761a5c71c6cb750db218eb262e6054e66056f814",
+      "Wiki/log.md": "a29853a8b8f4c3840372ee74d736b164c440c1d96bc8f3a22f9439c1c582120f"
+    },
+    "changes": [
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_b84ea402a0a8de200331952f/0000.bin",
+        "base_sha256": "0360db4da039e415bc9e50c9cd18a56cb954f2fe6253df845a94b6e6dc71537b",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Schema/source-manifest.jsonl",
+        "result_sha256": "a443a90d80d4df45c4f6e44335246082c5378e794ac15b80b6096a4f48b471d7",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0000.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_b84ea402a0a8de200331952f/0001.bin",
+        "base_sha256": "e68aeafff869ff7aca580259929635e34785e8298a77c23ec9eeedeaa25bbe59",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/Concepts/index.md",
+        "result_sha256": "c36fec4cc681754b3f1ea6688684dc65637e41e1724e25743dbef5676e1fba7b",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0001.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md",
+        "result_sha256": "12bad05774fc2b3a972cdcbd2b419b8f272755621264daaf09031691a73a6f1c",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0002.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_b84ea402a0a8de200331952f/0003.bin",
+        "base_sha256": "695aeab79fc771d4b8207cf3761a5c71c6cb750db218eb262e6054e66056f814",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/catalog.jsonl",
+        "result_sha256": "f9d64614788335bc02d879c536f27c0af13d66bdf621c09a1c4233470257b230",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0003.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_b84ea402a0a8de200331952f/0004.bin",
+        "base_sha256": "a29853a8b8f4c3840372ee74d736b164c440c1d96bc8f3a22f9439c1c582120f",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/log.md",
+        "result_sha256": "9601e2498546b0e86c2186702597cf0cdf81aa1c9a70feaeda1a245a5cd89927",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0004.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_b84ea402a0a8de200331952f/0005.bin",
+        "base_sha256": "36a632e06eedf33d707a5755a01dce725b648ebcb042a8b014167fce193dd40a",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/case.json",
+        "result_sha256": "40895bd6f98b721d97b0d8d0a538e4eeb6510d3f7ef0f5460adb8aa8700b74c7",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0005.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/decisions/decision_94a168a1ca39d6f7e7907031.json",
+        "result_sha256": "3a678e17f1fe2dac44345884add98e1f43a2c03535a8ddcd28991940a3232a0d",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0006.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/proposal.json",
+        "result_sha256": "30575e72e3e06508328cc60192c1d099bad56ee937efbedced81f93a4be8af95",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0007.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/validation.json",
+        "result_sha256": "5307b59190e4f9e1d4715f025f6b09f51842452c305f1128b95dd8b3bc620388",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0008.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_b84ea402a0a8de200331952f/0009.bin",
+        "base_sha256": "33164b99cd7b6e8e326a5ad2a8ec55681ed745363aac392d7f924c057dc5e046",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+        "result_sha256": "484d240bc416293cee3974a7bf07800e1c1dadb312f6a4a71b2079f234e29a92",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0009.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_b84ea402a0a8de200331952f/0010.bin",
+        "base_sha256": "e66943367d45c9685c38032ae0d4f234744793b478e389f5058d28cf7a9599fa",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+        "result_sha256": "805c4f43bf1f9affb85b949dbdbf6346379e42fd6658b92bc78777e190cf0c14",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_6d351da1c8f44484b4d4cd1a1f4c2639/0010.txt"
+      }
+    ],
+    "completed_side_effects": [
+      "backup:Schema/source-manifest.jsonl",
+      "backup:Wiki/Concepts/index.md",
+      "backup:Wiki/catalog.jsonl",
+      "backup:Wiki/log.md",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/case.json",
+      "backup:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "write:Schema/source-manifest.jsonl",
+      "write:Wiki/Concepts/index.md",
+      "write:Wiki/Concepts/microsoft-graph-authentication-and-authorization.md",
+      "write:Wiki/catalog.jsonl",
+      "write:Wiki/log.md",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/case.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/decisions/decision_94a168a1ca39d6f7e7907031.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/proposal.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/validation.json",
+      "write:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "write:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "commit:6f2ce2e2e20e6a7da9bd3efe06404372dfc2f3c4"
+    ],
+    "expected_parent": "1711e39abdbaf2b96a46b2c6d9a6dcb590c01d02",
+    "phase": "finalized",
+    "recovery_action": null,
+    "result_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/case.json": "40895bd6f98b721d97b0d8d0a538e4eeb6510d3f7ef0f5460adb8aa8700b74c7",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/decisions/decision_94a168a1ca39d6f7e7907031.json": "3a678e17f1fe2dac44345884add98e1f43a2c03535a8ddcd28991940a3232a0d",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/proposal.json": "30575e72e3e06508328cc60192c1d099bad56ee937efbedced81f93a4be8af95",
+      ".wanderloots-llm-wiki/durable/review/cases/case_0debb8960391b8f9a542/proposals/proposal_c316c229d20540e365423695/validation.json": "5307b59190e4f9e1d4715f025f6b09f51842452c305f1128b95dd8b3bc620388",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "805c4f43bf1f9affb85b949dbdbf6346379e42fd6658b92bc78777e190cf0c14",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "484d240bc416293cee3974a7bf07800e1c1dadb312f6a4a71b2079f234e29a92",
+      "Schema/source-manifest.jsonl": "a443a90d80d4df45c4f6e44335246082c5378e794ac15b80b6096a4f48b471d7",
+      "Wiki/Concepts/index.md": "c36fec4cc681754b3f1ea6688684dc65637e41e1724e25743dbef5676e1fba7b",
+      "Wiki/Concepts/microsoft-graph-authentication-and-authorization.md": "12bad05774fc2b3a972cdcbd2b419b8f272755621264daaf09031691a73a6f1c",
+      "Wiki/catalog.jsonl": "f9d64614788335bc02d879c536f27c0af13d66bdf621c09a1c4233470257b230",
+      "Wiki/log.md": "9601e2498546b0e86c2186702597cf0cdf81aa1c9a70feaeda1a245a5cd89927"
+    },
+    "resulting_commit": "6f2ce2e2e20e6a7da9bd3efe06404372dfc2f3c4",
+    "run_id": "run_6d351da1c8f44484b4d4cd1a1f4c2639",
+    "transaction_id": "txn_b84ea402a0a8de200331952f"
+  },
+  "trigger": "rail",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "pass"
+}
