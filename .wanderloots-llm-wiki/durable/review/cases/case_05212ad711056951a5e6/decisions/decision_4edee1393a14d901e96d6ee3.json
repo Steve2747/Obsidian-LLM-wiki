@@ -1,0 +1,36 @@
+{
+  "action": "approve",
+  "actor": "obsidian",
+  "actor_role": "reviewer",
+  "actor_type": "human",
+  "applied_proposal_id": "proposal_bdb2cd207a06cf7632eca840",
+  "applies_to": {
+    "case_type": "proposal",
+    "review_domain": "wiki",
+    "source_types": [],
+    "topics": []
+  },
+  "case_id": "case_05212ad711056951a5e6",
+  "case_revision": 1,
+  "client_idempotency_key": "obsidian:case_05212ad711056951a5e6:1:approve",
+  "contradiction_resolution": null,
+  "decided_at": "2026-12-18T00:30:47Z",
+  "decision_id": "decision_4edee1393a14d901e96d6ee3",
+  "draft_disposition": null,
+  "expires_at": null,
+  "feedback": null,
+  "human_edit": null,
+  "idempotency_key": "4edee1393a14d901e96d6ee3de244a877106e9b4cf4f91d2b804e88be88f102c",
+  "kit_version": "2.1.1",
+  "memory_preference": "default",
+  "policy_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "rationale": null,
+  "replacement_proposal_id": null,
+  "replay_fixture": null,
+  "schema_version": "1.0.0",
+  "scope": "current",
+  "source_receipts": [
+    "receipt_bf57d789d6704e16b3d0ca5f85921d1c"
+  ]
+}
