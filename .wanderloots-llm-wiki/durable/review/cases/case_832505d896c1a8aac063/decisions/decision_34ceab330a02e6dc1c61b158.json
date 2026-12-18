@@ -1,0 +1,38 @@
+{
+  "action": "approve",
+  "actor": "human",
+  "actor_role": "reviewer",
+  "actor_type": "human",
+  "applied_proposal_id": "proposal_a4947375a6e47f8b8356834a",
+  "applies_to": {
+    "case_type": "proposal",
+    "review_domain": "wiki",
+    "source_types": [
+      "articles"
+    ],
+    "topics": []
+  },
+  "case_id": "case_832505d896c1a8aac063",
+  "case_revision": 1,
+  "client_idempotency_key": "batch_approve_3374ae9646b04b82a1f4aa464aaa3cbc",
+  "contradiction_resolution": null,
+  "decided_at": "2026-12-18T00:47:14Z",
+  "decision_id": "decision_34ceab330a02e6dc1c61b158",
+  "draft_disposition": null,
+  "expires_at": null,
+  "feedback": null,
+  "human_edit": null,
+  "idempotency_key": "34ceab330a02e6dc1c61b158e8bd98660cf39c2d55e6deeb418a0dea331daef3",
+  "kit_version": "2.1.1",
+  "memory_preference": "default",
+  "policy_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "rationale": null,
+  "replacement_proposal_id": null,
+  "replay_fixture": null,
+  "schema_version": "1.0.0",
+  "scope": "current",
+  "source_receipts": [
+    "receipt_a006d9f975cc470097e38b6e0fdc8ec7"
+  ]
+}
