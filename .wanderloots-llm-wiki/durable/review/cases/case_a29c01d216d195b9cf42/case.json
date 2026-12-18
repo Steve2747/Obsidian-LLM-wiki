@@ -1,11 +1,48 @@
 {
   "case_id": "case_a29c01d216d195b9cf42",
-  "case_revision": 1,
+  "case_revision": 2,
   "case_type": "proposal",
   "created_at": "2026-12-17T23:28:17Z",
-  "decision": null,
+  "decision": {
+    "action": "approve",
+    "actor": "human",
+    "actor_role": "reviewer",
+    "actor_type": "human",
+    "applied_proposal_id": "proposal_fb386ef0193bbdfb7089e03d",
+    "applies_to": {
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "source_types": [
+        "articles"
+      ],
+      "topics": []
+    },
+    "case_id": "case_a29c01d216d195b9cf42",
+    "case_revision": 1,
+    "client_idempotency_key": "batch_approve_54d1045c4eb4432d992340ad6bb24200",
+    "contradiction_resolution": null,
+    "decided_at": "2026-12-18T00:47:28Z",
+    "decision_id": "decision_6489dad9793795a26ed1ef1a",
+    "draft_disposition": null,
+    "expires_at": null,
+    "feedback": null,
+    "human_edit": null,
+    "idempotency_key": "6489dad9793795a26ed1ef1adf554f70cbadb3b6955b9988003aa4f1c5a1d1da",
+    "kit_version": "2.1.1",
+    "memory_preference": "default",
+    "policy_version": "1.0.0",
+    "protocol_version": "1.0.0",
+    "rationale": null,
+    "replacement_proposal_id": null,
+    "replay_fixture": null,
+    "schema_version": "1.0.0",
+    "scope": "current",
+    "source_receipts": [
+      "receipt_7eae2c2493bc4d308d9ae250031362e5"
+    ]
+  },
   "dependencies": [],
-  "etag": "cd3bc19942cde7adcb6deff13387fc76667482d671de5924f9666b2e1b193dab",
+  "etag": "81dee2beb2d1d47f7140a383bd3cd2058fc3fe0220aaf6930909d28a4d7c2d17",
   "evidence": [
     {
       "anchor": "an adversary can perform a single enormous computation to “crack” a particular prime, then easily break any individual connection that uses that prime.",
@@ -114,7 +151,8 @@
   },
   "priority": "normal",
   "proposal_revisions": [
-    "proposal_0f621772e462761f8ec03555"
+    "proposal_0f621772e462761f8ec03555",
+    "proposal_fb386ef0193bbdfb7089e03d"
   ],
   "protocol_version": "1.0.0",
   "reason_codes": [
@@ -124,8 +162,8 @@
   ],
   "review_domain": "wiki",
   "schema_version": "1.0.0",
-  "status": "awaiting_review",
+  "status": "resolved",
   "target": "Wiki/Concepts/quantum-safe-migration-threats-and-standards.md",
   "target_base_hashes": {},
-  "updated_at": "2026-12-17T23:28:17Z"
+  "updated_at": "2026-12-18T00:47:28Z"
 }
