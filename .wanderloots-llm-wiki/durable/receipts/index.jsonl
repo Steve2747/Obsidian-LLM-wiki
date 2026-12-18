@@ -11,3 +11,4 @@
 {"finished_at":"2026-12-17T23:28:39Z","reason_codes":["REVIEW_REQUIRED","SOURCE_NEW","UNCERTAINTY_REVIEW_REQUIRED","VALIDATION_PASSED"],"receipt_id":"receipt_00b71d3ad8e44f01826332521e2d024b","run_id":"run_c5209196e5b3449c88f6d9597a3f3481","verdict":"held"}
 {"finished_at":"2026-12-17T23:28:46Z","reason_codes":["NO_PAGE_JUSTIFIED","VALIDATION_PASSED"],"receipt_id":"receipt_02082db131bd41019b66a2762b78ae01","run_id":"run_6bd076334b064464b4ec9f7588e75c22","verdict":"pass"}
 {"finished_at":"2026-12-18T00:29:07Z","reason_codes":["REVIEW_INPUT_STALE"],"receipt_id":"receipt_c79a0c4de92f4da9ba4b2d1e5a176b0b","run_id":"run_a1c76a0a9ace4fd4a9a3b57c54f7986d","verdict":"held"}
+{"finished_at":"2026-12-18T00:30:48Z","reason_codes":["DECISION_APPROVED","SOURCE_NEW","UNCERTAINTY_REVIEW_REQUIRED","VALIDATION_PASSED"],"receipt_id":"receipt_e45abcef8f554b838d5074deb68b3bbc","run_id":"run_bcb3dc31f35d4172a48ceccac81fcb0a","verdict":"pass"}

@@ -1,0 +1,373 @@
+{
+  "affected_paths": [
+    ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/case.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/decisions/decision_4edee1393a14d901e96d6ee3.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/proposal.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/validation.json",
+    ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+    ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+    "Schema/source-manifest.jsonl",
+    "Wiki/Concepts/index.md",
+    "Wiki/Concepts/llama-server-launch-flags.md",
+    "Wiki/catalog.jsonl",
+    "Wiki/log.md"
+  ],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_05212ad711056951a5e6",
+  "content_sha256": "c67190f20d7541f51f097ce286d49001025a9950721f51f43e49f97d63909f41",
+  "finished_at": "2026-12-18T00:30:48Z",
+  "git": {
+    "expected_parent": "6b10759e0bb5fcb3c71d10181dd98c3dc7c8611b",
+    "paths": [
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/decisions/decision_4edee1393a14d901e96d6ee3.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/validation.json",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/llama-server-launch-flags.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md"
+    ],
+    "resulting_commit": "7f24ec8fe3fc384eb027cf2ba6972acd2d087f76",
+    "status": "committed"
+  },
+  "human_edit": null,
+  "invoker": {
+    "agent": "unknown",
+    "integration": "obsidian-markdown-review",
+    "model": "unknown",
+    "provider": "unknown"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "calibration_lesson": null,
+    "content_sha256": null,
+    "decision_id": "decision_4edee1393a14d901e96d6ee3",
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "unknown",
+    "provider_ref": null,
+    "provider_status": "unknown",
+    "reason": "current_decision_only",
+    "recall_assessment": [],
+    "scope_hint": {
+      "applies_to": {
+        "case_type": "proposal",
+        "review_domain": "wiki",
+        "source_types": [],
+        "topics": []
+      },
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "scope": "current",
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [
+      "receipt_bf57d789d6704e16b3d0ca5f85921d1c"
+    ],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": {
+    "access_policy": {
+      "decisions": [
+        {
+          "allow": true,
+          "authority_mode": "managed",
+          "collection_id": "managed-wiki",
+          "collection_ids": [
+            "managed-wiki"
+          ],
+          "knowledge_system": "wiki",
+          "knowledge_systems": [
+            "wiki"
+          ],
+          "metadata_required": false,
+          "operation": "create",
+          "path": "Wiki/Concepts/llama-server-launch-flags.md",
+          "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+          "protection_effects": [],
+          "reason_codes": [
+            "ACCESS_ALLOWED"
+          ],
+          "requested_intent": "apply",
+          "target_basis": "Wiki/Concepts/llama-server-launch-flags.md"
+        }
+      ],
+      "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+      "reason_codes": [
+        "ACCESS_ALLOWED"
+      ],
+      "target_basis": [
+        "Wiki/Concepts/llama-server-launch-flags.md"
+      ]
+    },
+    "revision_ledger": {
+      "failures": [],
+      "records": [
+        {
+          "collection_id": "managed-wiki",
+          "object_id": "obj_9ebd39b152b34553a43d0f015a4eb9a2",
+          "path": "Wiki/Concepts/llama-server-launch-flags.md",
+          "record_sha256": "23864167e4a41ee136abeec23f39296478b0c94dbc064e1d3cb7737ba20e9185",
+          "revision_id": "rev_07c9e02ce315f7eef1e79b39"
+        }
+      ],
+      "status": "recorded"
+    },
+    "type": "proposal_apply"
+  },
+  "policy_version": "1.0.0",
+  "proposal_id": "proposal_bdb2cd207a06cf7632eca840",
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DECISION_APPROVED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED",
+    "VALIDATION_PASSED"
+  ],
+  "reason_details": [
+    {
+      "code": "DECISION_APPROVED",
+      "message": "The current Review proposal was approved and applied after revalidation.",
+      "severity": "success"
+    },
+    {
+      "code": "SOURCE_NEW",
+      "message": "A new Raw source is ready for librarian synthesis.",
+      "severity": "info"
+    },
+    {
+      "code": "UNCERTAINTY_REVIEW_REQUIRED",
+      "message": "A material evidence limit needs human judgment before promotion.",
+      "severity": "review"
+    },
+    {
+      "code": "VALIDATION_PASSED",
+      "message": "The proposal satisfies the deterministic validation contract.",
+      "severity": "success"
+    }
+  ],
+  "receipt_id": "receipt_e45abcef8f554b838d5074deb68b3bbc",
+  "run_id": "run_bcb3dc31f35d4172a48ceccac81fcb0a",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:30:47Z",
+  "transaction": {
+    "allowlisted_paths": [
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/llama-server-launch-flags.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/decisions/decision_4edee1393a14d901e96d6ee3.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/validation.json",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl"
+    ],
+    "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_408dc883917e050a0a6d3313",
+    "base_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/case.json": "54b5c848fa309268059403f923e5cde794912b9e97b9865b86006f392c76a693",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/decisions/decision_4edee1393a14d901e96d6ee3.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/proposal.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/validation.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "a6a5dc5158351aee722a9e39a29a3d67897c7e66b5df16d324ab3247e791df65",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": null,
+      "Schema/source-manifest.jsonl": "fdf139fb1b608ef87b9a6b25cdb1d988f67906ca4ef68ea776b3a9b0bcd031d0",
+      "Wiki/Concepts/index.md": "3370ccae3872e46650ccbb6147ecdce536d7ecb74edc494002ba47c360b94b49",
+      "Wiki/Concepts/llama-server-launch-flags.md": null,
+      "Wiki/catalog.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Wiki/log.md": "c8a362b1bc63387c029e3fdaeb89a459458709667ed4c4022ba6d1ca4a5c68de"
+    },
+    "changes": [
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_408dc883917e050a0a6d3313/0000.bin",
+        "base_sha256": "fdf139fb1b608ef87b9a6b25cdb1d988f67906ca4ef68ea776b3a9b0bcd031d0",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Schema/source-manifest.jsonl",
+        "result_sha256": "0360db4da039e415bc9e50c9cd18a56cb954f2fe6253df845a94b6e6dc71537b",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0000.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_408dc883917e050a0a6d3313/0001.bin",
+        "base_sha256": "3370ccae3872e46650ccbb6147ecdce536d7ecb74edc494002ba47c360b94b49",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/Concepts/index.md",
+        "result_sha256": "e68aeafff869ff7aca580259929635e34785e8298a77c23ec9eeedeaa25bbe59",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0001.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": "Wiki/Concepts/llama-server-launch-flags.md",
+        "result_sha256": "c4736a406dfa8cb961b1901073997a7bd94b0570f2e10f23776abd7adf5529b5",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0002.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_408dc883917e050a0a6d3313/0003.bin",
+        "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/catalog.jsonl",
+        "result_sha256": "695aeab79fc771d4b8207cf3761a5c71c6cb750db218eb262e6054e66056f814",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0003.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_408dc883917e050a0a6d3313/0004.bin",
+        "base_sha256": "c8a362b1bc63387c029e3fdaeb89a459458709667ed4c4022ba6d1ca4a5c68de",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/log.md",
+        "result_sha256": "a29853a8b8f4c3840372ee74d736b164c440c1d96bc8f3a22f9439c1c582120f",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0004.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_408dc883917e050a0a6d3313/0005.bin",
+        "base_sha256": "54b5c848fa309268059403f923e5cde794912b9e97b9865b86006f392c76a693",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/case.json",
+        "result_sha256": "1ea2df7b8aba665dd00fccfbfa1263085b7f80421712a8280a2461e6c58dff69",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0005.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/decisions/decision_4edee1393a14d901e96d6ee3.json",
+        "result_sha256": "8fd160b245982ee02e89ec2cb8f68184af2203a4ed35e213b73a21cd8a22c659",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0006.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/proposal.json",
+        "result_sha256": "1301ffda09e9dee48bc57fd97925080a3db133f6be3b5b9299511f056aeb0590",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0007.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/validation.json",
+        "result_sha256": "8b52c0cf952f2682e72ad59ddd94ea649aa931428c972075d11a2deaec04e0f1",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0008.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+        "result_sha256": "33164b99cd7b6e8e326a5ad2a8ec55681ed745363aac392d7f924c057dc5e046",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0009.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_408dc883917e050a0a6d3313/0010.bin",
+        "base_sha256": "a6a5dc5158351aee722a9e39a29a3d67897c7e66b5df16d324ab3247e791df65",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+        "result_sha256": "e66943367d45c9685c38032ae0d4f234744793b478e389f5058d28cf7a9599fa",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_bcb3dc31f35d4172a48ceccac81fcb0a/0010.txt"
+      }
+    ],
+    "completed_side_effects": [
+      "backup:Schema/source-manifest.jsonl",
+      "backup:Wiki/Concepts/index.md",
+      "backup:Wiki/catalog.jsonl",
+      "backup:Wiki/log.md",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/case.json",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "write:Schema/source-manifest.jsonl",
+      "write:Wiki/Concepts/index.md",
+      "write:Wiki/Concepts/llama-server-launch-flags.md",
+      "write:Wiki/catalog.jsonl",
+      "write:Wiki/log.md",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/case.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/decisions/decision_4edee1393a14d901e96d6ee3.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/proposal.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/validation.json",
+      "write:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "write:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "commit:7f24ec8fe3fc384eb027cf2ba6972acd2d087f76"
+    ],
+    "expected_parent": "6b10759e0bb5fcb3c71d10181dd98c3dc7c8611b",
+    "phase": "finalized",
+    "recovery_action": null,
+    "result_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/case.json": "1ea2df7b8aba665dd00fccfbfa1263085b7f80421712a8280a2461e6c58dff69",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/decisions/decision_4edee1393a14d901e96d6ee3.json": "8fd160b245982ee02e89ec2cb8f68184af2203a4ed35e213b73a21cd8a22c659",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/proposal.json": "1301ffda09e9dee48bc57fd97925080a3db133f6be3b5b9299511f056aeb0590",
+      ".wanderloots-llm-wiki/durable/review/cases/case_05212ad711056951a5e6/proposals/proposal_bdb2cd207a06cf7632eca840/validation.json": "8b52c0cf952f2682e72ad59ddd94ea649aa931428c972075d11a2deaec04e0f1",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "e66943367d45c9685c38032ae0d4f234744793b478e389f5058d28cf7a9599fa",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "33164b99cd7b6e8e326a5ad2a8ec55681ed745363aac392d7f924c057dc5e046",
+      "Schema/source-manifest.jsonl": "0360db4da039e415bc9e50c9cd18a56cb954f2fe6253df845a94b6e6dc71537b",
+      "Wiki/Concepts/index.md": "e68aeafff869ff7aca580259929635e34785e8298a77c23ec9eeedeaa25bbe59",
+      "Wiki/Concepts/llama-server-launch-flags.md": "c4736a406dfa8cb961b1901073997a7bd94b0570f2e10f23776abd7adf5529b5",
+      "Wiki/catalog.jsonl": "695aeab79fc771d4b8207cf3761a5c71c6cb750db218eb262e6054e66056f814",
+      "Wiki/log.md": "a29853a8b8f4c3840372ee74d736b164c440c1d96bc8f3a22f9439c1c582120f"
+    },
+    "resulting_commit": "7f24ec8fe3fc384eb027cf2ba6972acd2d087f76",
+    "run_id": "run_bcb3dc31f35d4172a48ceccac81fcb0a",
+    "transaction_id": "txn_408dc883917e050a0a6d3313"
+  },
+  "trigger": "manual",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "pass"
+}
