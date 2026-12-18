@@ -1,0 +1,375 @@
+{
+  "affected_paths": [
+    ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/case.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/decisions/decision_6967b748c03c2e4794b1f723.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/proposal.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/validation.json",
+    ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+    ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+    "Schema/source-manifest.jsonl",
+    "Wiki/Concepts/index.md",
+    "Wiki/Concepts/vix-hedging-strategy.md",
+    "Wiki/catalog.jsonl",
+    "Wiki/log.md"
+  ],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_fefdf9c1a73f99ba4b64",
+  "content_sha256": "95f0bebb249847723c516c0154eb7d57a0220f3c374d0c86be8894edd423fbe9",
+  "finished_at": "2026-12-18T00:47:57Z",
+  "git": {
+    "expected_parent": "f4d1605aee65bdc52dfb7e111a33cab175b3a229",
+    "paths": [
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/decisions/decision_6967b748c03c2e4794b1f723.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/validation.json",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/vix-hedging-strategy.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md"
+    ],
+    "resulting_commit": "1a7a501ed64cc2ac68111c0deb63bc2a7a673505",
+    "status": "committed"
+  },
+  "human_edit": null,
+  "invoker": {
+    "agent": "human-review",
+    "integration": "browser-rail",
+    "model": "none"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "calibration_lesson": null,
+    "content_sha256": null,
+    "decision_id": "decision_6967b748c03c2e4794b1f723",
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "rail_only",
+    "provider_ref": null,
+    "provider_status": "unknown",
+    "reason": "current_decision_only",
+    "recall_assessment": [],
+    "scope_hint": {
+      "applies_to": {
+        "case_type": "proposal",
+        "review_domain": "wiki",
+        "source_types": [
+          "articles"
+        ],
+        "topics": []
+      },
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "scope": "current",
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [
+      "receipt_4aac55d0f5f648f79d9820b2babf94c7"
+    ],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": {
+    "access_policy": {
+      "decisions": [
+        {
+          "allow": true,
+          "authority_mode": "managed",
+          "collection_id": "managed-wiki",
+          "collection_ids": [
+            "managed-wiki"
+          ],
+          "knowledge_system": "wiki",
+          "knowledge_systems": [
+            "wiki"
+          ],
+          "metadata_required": false,
+          "operation": "create",
+          "path": "Wiki/Concepts/vix-hedging-strategy.md",
+          "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+          "protection_effects": [],
+          "reason_codes": [
+            "ACCESS_ALLOWED"
+          ],
+          "requested_intent": "apply",
+          "target_basis": "Wiki/Concepts/vix-hedging-strategy.md"
+        }
+      ],
+      "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+      "reason_codes": [
+        "ACCESS_ALLOWED"
+      ],
+      "target_basis": [
+        "Wiki/Concepts/vix-hedging-strategy.md"
+      ]
+    },
+    "revision_ledger": {
+      "failures": [],
+      "records": [
+        {
+          "collection_id": "managed-wiki",
+          "object_id": "obj_1dbc9ad5331542d0a94b3d65ae0e3ddf",
+          "path": "Wiki/Concepts/vix-hedging-strategy.md",
+          "record_sha256": "117824212eda6e3287f196e198f545c4c0e3ba824804fecb6569664ec1b95068",
+          "revision_id": "rev_2bebacbf2ccdcf457899f08b"
+        }
+      ],
+      "status": "recorded"
+    },
+    "type": "proposal_apply"
+  },
+  "policy_version": "1.0.0",
+  "proposal_id": "proposal_aa4a19c4463fb76e5dff7f72",
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DECISION_APPROVED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED",
+    "VALIDATION_PASSED"
+  ],
+  "reason_details": [
+    {
+      "code": "DECISION_APPROVED",
+      "message": "The current Review proposal was approved and applied after revalidation.",
+      "severity": "success"
+    },
+    {
+      "code": "SOURCE_NEW",
+      "message": "A new Raw source is ready for librarian synthesis.",
+      "severity": "info"
+    },
+    {
+      "code": "UNCERTAINTY_REVIEW_REQUIRED",
+      "message": "A material evidence limit needs human judgment before promotion.",
+      "severity": "review"
+    },
+    {
+      "code": "VALIDATION_PASSED",
+      "message": "The proposal satisfies the deterministic validation contract.",
+      "severity": "success"
+    }
+  ],
+  "receipt_id": "receipt_5de76404194640bbb56068967a4bde7c",
+  "run_id": "run_700fae8b31824a0dbb0d1536d8aa511e",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:47:56Z",
+  "transaction": {
+    "allowlisted_paths": [
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/vix-hedging-strategy.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/decisions/decision_6967b748c03c2e4794b1f723.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/validation.json",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl"
+    ],
+    "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_0aee14768d6e4889085b23c4",
+    "base_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/case.json": "146ea8c61668a4da2b9a5514b88c8b25cd6c06d2e344f780f26545369a946cb9",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/decisions/decision_6967b748c03c2e4794b1f723.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/proposal.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/validation.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "f7a1eb73bf0462bfc10abce055c77ff688ae092ee199bd1c79c42ee091cace66",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "a62354d4411867a6ddd12f06c4871bef1fb91a75f79acacecf615e90e6ffcd4c",
+      "Schema/source-manifest.jsonl": "8808fd98a63df78f27a9e381ed6c0637a7c82d14fe7fe692727b4327aad1b28b",
+      "Wiki/Concepts/index.md": "b4e61c47f369fb47fa6025e2597338f237cf925ca1630631794123655df5d020",
+      "Wiki/Concepts/vix-hedging-strategy.md": null,
+      "Wiki/catalog.jsonl": "62ab57fcc9be8e4e4d9761d70db63d325b85a09e7c266f825aa749ea3e3a5e63",
+      "Wiki/log.md": "88abab5588318d03598362d68f7aba2f0717355f59576155d8d68824d5ee77fa"
+    },
+    "changes": [
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_0aee14768d6e4889085b23c4/0000.bin",
+        "base_sha256": "8808fd98a63df78f27a9e381ed6c0637a7c82d14fe7fe692727b4327aad1b28b",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Schema/source-manifest.jsonl",
+        "result_sha256": "36ad931aa50cd0854f865e04237d866ca0227822314e878a8889125b07ff22e0",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0000.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_0aee14768d6e4889085b23c4/0001.bin",
+        "base_sha256": "b4e61c47f369fb47fa6025e2597338f237cf925ca1630631794123655df5d020",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/Concepts/index.md",
+        "result_sha256": "d5d3f9d8ce66cedf2fceccfb13cf34034e4b9478c432bdbec49e3f52023546ad",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0001.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": "Wiki/Concepts/vix-hedging-strategy.md",
+        "result_sha256": "ea7f966815993608a92605957437aecb635856d34ef5a0d8765145313179e9e4",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0002.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_0aee14768d6e4889085b23c4/0003.bin",
+        "base_sha256": "62ab57fcc9be8e4e4d9761d70db63d325b85a09e7c266f825aa749ea3e3a5e63",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/catalog.jsonl",
+        "result_sha256": "0cf921f9ed9c37e24ce238a51da7bc232fd3093a28b23c532583d6cd53d9bed6",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0003.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_0aee14768d6e4889085b23c4/0004.bin",
+        "base_sha256": "88abab5588318d03598362d68f7aba2f0717355f59576155d8d68824d5ee77fa",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/log.md",
+        "result_sha256": "7ffa60316f5d877c578b46632bf3c4b5afbf0555ccf81a107faea79e60879b86",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0004.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_0aee14768d6e4889085b23c4/0005.bin",
+        "base_sha256": "146ea8c61668a4da2b9a5514b88c8b25cd6c06d2e344f780f26545369a946cb9",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/case.json",
+        "result_sha256": "87d5f997bf4c844e0824b83550323739030a6279ff8d3b7b7d81d40f5e21af87",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0005.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/decisions/decision_6967b748c03c2e4794b1f723.json",
+        "result_sha256": "f9dbfbaa22ac515f37babcb4edd3e71e79a31a4b1eac6b8b128b22496c4bb1e2",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0006.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/proposal.json",
+        "result_sha256": "bee8024fdd00dc63e5f648df14980b69482a773dd76a02f4a4565df2cf39e1c9",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0007.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/validation.json",
+        "result_sha256": "1e7a9a059379dc55791c7ab5cad6ab85f58892b34c5ed85fb078b79421148594",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0008.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_0aee14768d6e4889085b23c4/0009.bin",
+        "base_sha256": "a62354d4411867a6ddd12f06c4871bef1fb91a75f79acacecf615e90e6ffcd4c",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+        "result_sha256": "855f7a1b6dd50ea1e3e96be792782cd6f140f9f07e517acf1f9d2816980eea67",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0009.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_0aee14768d6e4889085b23c4/0010.bin",
+        "base_sha256": "f7a1eb73bf0462bfc10abce055c77ff688ae092ee199bd1c79c42ee091cace66",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+        "result_sha256": "5a627f1f2de8690be8402e2601bc5a9c30f763af71bc3131a4ad3f8bab0da07e",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_700fae8b31824a0dbb0d1536d8aa511e/0010.txt"
+      }
+    ],
+    "completed_side_effects": [
+      "backup:Schema/source-manifest.jsonl",
+      "backup:Wiki/Concepts/index.md",
+      "backup:Wiki/catalog.jsonl",
+      "backup:Wiki/log.md",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/case.json",
+      "backup:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "write:Schema/source-manifest.jsonl",
+      "write:Wiki/Concepts/index.md",
+      "write:Wiki/Concepts/vix-hedging-strategy.md",
+      "write:Wiki/catalog.jsonl",
+      "write:Wiki/log.md",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/case.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/decisions/decision_6967b748c03c2e4794b1f723.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/proposal.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/validation.json",
+      "write:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "write:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "commit:1a7a501ed64cc2ac68111c0deb63bc2a7a673505"
+    ],
+    "expected_parent": "f4d1605aee65bdc52dfb7e111a33cab175b3a229",
+    "phase": "finalized",
+    "recovery_action": null,
+    "result_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/case.json": "87d5f997bf4c844e0824b83550323739030a6279ff8d3b7b7d81d40f5e21af87",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/decisions/decision_6967b748c03c2e4794b1f723.json": "f9dbfbaa22ac515f37babcb4edd3e71e79a31a4b1eac6b8b128b22496c4bb1e2",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/proposal.json": "bee8024fdd00dc63e5f648df14980b69482a773dd76a02f4a4565df2cf39e1c9",
+      ".wanderloots-llm-wiki/durable/review/cases/case_fefdf9c1a73f99ba4b64/proposals/proposal_aa4a19c4463fb76e5dff7f72/validation.json": "1e7a9a059379dc55791c7ab5cad6ab85f58892b34c5ed85fb078b79421148594",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "5a627f1f2de8690be8402e2601bc5a9c30f763af71bc3131a4ad3f8bab0da07e",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "855f7a1b6dd50ea1e3e96be792782cd6f140f9f07e517acf1f9d2816980eea67",
+      "Schema/source-manifest.jsonl": "36ad931aa50cd0854f865e04237d866ca0227822314e878a8889125b07ff22e0",
+      "Wiki/Concepts/index.md": "d5d3f9d8ce66cedf2fceccfb13cf34034e4b9478c432bdbec49e3f52023546ad",
+      "Wiki/Concepts/vix-hedging-strategy.md": "ea7f966815993608a92605957437aecb635856d34ef5a0d8765145313179e9e4",
+      "Wiki/catalog.jsonl": "0cf921f9ed9c37e24ce238a51da7bc232fd3093a28b23c532583d6cd53d9bed6",
+      "Wiki/log.md": "7ffa60316f5d877c578b46632bf3c4b5afbf0555ccf81a107faea79e60879b86"
+    },
+    "resulting_commit": "1a7a501ed64cc2ac68111c0deb63bc2a7a673505",
+    "run_id": "run_700fae8b31824a0dbb0d1536d8aa511e",
+    "transaction_id": "txn_0aee14768d6e4889085b23c4"
+  },
+  "trigger": "rail",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "pass"
+}
