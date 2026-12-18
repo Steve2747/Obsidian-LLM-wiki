@@ -11,7 +11,7 @@ summary: Microsoft To Do retires 2027 with no personal-account replacement; grad
 
 # Microsoft To Do Is Shutting Down (2027) — Migrate to Google Tasks
 
-**Source:** the project's migration guide. This is the "why"; see [Tasks–To Do Sync](tasks-todo-sync.md) for the tool.
+**Source:** the project's migration guide. This is the "why"; it contrasts with a one-time export.
 
 ## The situation
 

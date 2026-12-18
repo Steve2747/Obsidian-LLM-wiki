@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-10 | Total pages: 65
+> Last updated: 2026-12-18 | Total pages: 64
 
 ## Entities
 
@@ -34,7 +34,6 @@
 - [[computer-hardware-reference]] — Laptop hardware reference (CPU, RAM, GPU)
 - [[local-llm-config]] — Model, quantization, context configuration
 - [[ollama-setup]] — Local LLM setup on 8GB VRAM
-- [[tasks-todo-sync]] — Google Tasks ↔ Microsoft To Do two-way sync bridge
 - [[hermes-desktop-app]] — Hermes Agent 1.0 desktop/web app: terminology map, 3-layer model, agent inbox, cross-machine group chats
 - [[hermes-local-models]] — Hermes built-in Local Models (desktop app)
 - [[microsoft-to-do-shutdown]] — Microsoft To Do retires 2027; migrate to Google Tasks gradually

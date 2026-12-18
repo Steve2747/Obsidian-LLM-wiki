@@ -1,7 +1,7 @@
 ---
 type: llm-wiki-review
-status: applied
-decision: approve
+status: rejected
+decision: reject
 revision: 1
 operation: update
 target: concepts/tasks-todo-sync.md
@@ -53,6 +53,9 @@ The capture is a search/AI Mode result, not primary documentation; verify scopes
 - No conflicting source in the vault. The existing page describes the personal Apps Script bridge; this addition is explicitly framed as an alternative for custom apps.
 - Low risk to existing content: additive section only, no rewrites or contradictions.
 
+## Rejection / rollback
+2026-12-18 — Rolled back with the 2026-12-06 page removal. The Developer/API route section was removed with the page; this update was not retained separately.
+
 ## Human feedback
 
-None yet — awaiting reviewer decision.
+Rolled back with the 2026-12-06 page removal on 2026-12-18; the Developer/API section was removed with the page.

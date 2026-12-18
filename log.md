@@ -71,3 +71,4 @@
 
 ## [2026-12-10] create | concepts/hermes-desktop-app.md <- Raw/Youtube/NEW Hermes Desktop App 🧠 Everything You Need to Know to Get Started.md (approved via 2026-12-10-hermes-desktop-app-proposal); index updated, total 64 -> 65
 ## [2026-12-10] update | concepts/tasks-todo-sync.md (approved via 2026-12-10-tasks-todo-sync-api-route-proposal) - added Developer/API route section; frontmatter updated/sources expanded; index updated
+## [2026-12-18] reject/rollback | concepts/tasks-todo-sync.md — rejected after apply; source obsolete, methods tried did not work, easier way found. Page removed; Developer/API section from 2026-12-10 update removed with it; index total 65 -> 64.

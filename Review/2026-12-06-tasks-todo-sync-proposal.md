@@ -1,7 +1,7 @@
 ---
 type: llm-wiki-review
-status: applied
-decision: approve
+status: rejected
+decision: reject
 revision: 2
 operation: create
 target: concepts/tasks-todo-sync.md
@@ -49,5 +49,8 @@ Sections to draft:
 ## Applied
 Approved and created 2026-12-06. See concepts/ for the resulting page(s).
 
+## Rejection
+2026-12-18 — Rejected after the page had been applied. The source material is obsolete; the methods were tried and did not work for the reviewer, who found an easier way. The page was rolled back/removed on 2026-12-18, including the Developer/API route section added by the 2026-12-10 update.
+
 ## Human feedback
-Approved — applied.
+Approved — applied 2026-12-06; rejected and rolled back 2026-12-18.
