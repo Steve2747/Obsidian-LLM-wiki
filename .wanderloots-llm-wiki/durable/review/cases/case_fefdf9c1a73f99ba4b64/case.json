@@ -1,11 +1,48 @@
 {
   "case_id": "case_fefdf9c1a73f99ba4b64",
-  "case_revision": 1,
+  "case_revision": 2,
   "case_type": "proposal",
   "created_at": "2026-12-17T23:28:32Z",
-  "decision": null,
+  "decision": {
+    "action": "approve",
+    "actor": "human",
+    "actor_role": "reviewer",
+    "actor_type": "human",
+    "applied_proposal_id": "proposal_aa4a19c4463fb76e5dff7f72",
+    "applies_to": {
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "source_types": [
+        "articles"
+      ],
+      "topics": []
+    },
+    "case_id": "case_fefdf9c1a73f99ba4b64",
+    "case_revision": 1,
+    "client_idempotency_key": "batch_approve_1ad93bfa8cf54db4afd5a2974cc752e5",
+    "contradiction_resolution": null,
+    "decided_at": "2026-12-18T00:47:56Z",
+    "decision_id": "decision_6967b748c03c2e4794b1f723",
+    "draft_disposition": null,
+    "expires_at": null,
+    "feedback": null,
+    "human_edit": null,
+    "idempotency_key": "6967b748c03c2e4794b1f723d7b4dcea075b7082760737d56e19feb451e126a1",
+    "kit_version": "2.1.1",
+    "memory_preference": "default",
+    "policy_version": "1.0.0",
+    "protocol_version": "1.0.0",
+    "rationale": null,
+    "replacement_proposal_id": null,
+    "replay_fixture": null,
+    "schema_version": "1.0.0",
+    "scope": "current",
+    "source_receipts": [
+      "receipt_4aac55d0f5f648f79d9820b2babf94c7"
+    ]
+  },
   "dependencies": [],
-  "etag": "f0e5f1858f18d5db06444d822da90d83cdf39b40834b6c820b55c00364c042a3",
+  "etag": "69ca33e2149ed1b69ecd5a06df4b2c109a911613426a0077d65aba0a710bd27b",
   "evidence": [
     {
       "anchor": "The VIX short call ladder involves selling an at-the-money VIX call and using the credit from the sale of the ATM call to purchase two out-of-the-money VIX calls with the same expiration.",
@@ -122,7 +159,8 @@
   },
   "priority": "normal",
   "proposal_revisions": [
-    "proposal_17c9ecccf00384eb337b7850"
+    "proposal_17c9ecccf00384eb337b7850",
+    "proposal_aa4a19c4463fb76e5dff7f72"
   ],
   "protocol_version": "1.0.0",
   "reason_codes": [
@@ -132,8 +170,8 @@
   ],
   "review_domain": "wiki",
   "schema_version": "1.0.0",
-  "status": "awaiting_review",
+  "status": "resolved",
   "target": "Wiki/Concepts/vix-hedging-strategy.md",
   "target_base_hashes": {},
-  "updated_at": "2026-12-17T23:28:32Z"
+  "updated_at": "2026-12-18T00:47:56Z"
 }
