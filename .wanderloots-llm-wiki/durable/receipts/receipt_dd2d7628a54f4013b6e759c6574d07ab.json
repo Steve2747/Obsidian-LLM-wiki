@@ -1,0 +1,375 @@
+{
+  "affected_paths": [
+    ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/case.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/decisions/decision_34ceab330a02e6dc1c61b158.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/proposal.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/validation.json",
+    ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+    ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+    "Schema/source-manifest.jsonl",
+    "Wiki/Concepts/index.md",
+    "Wiki/Concepts/post-quantum-cryptography.md",
+    "Wiki/catalog.jsonl",
+    "Wiki/log.md"
+  ],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_832505d896c1a8aac063",
+  "content_sha256": "6d7e00fb48d84a54ebd3c879920794a0133e52a7e6b42670b115fac81cc69495",
+  "finished_at": "2026-12-18T00:47:15Z",
+  "git": {
+    "expected_parent": "3783810acef92f3d61a3f4ed9eaff3321229b597",
+    "paths": [
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/decisions/decision_34ceab330a02e6dc1c61b158.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/validation.json",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/post-quantum-cryptography.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md"
+    ],
+    "resulting_commit": "2b5a11b0015fb5eb7f56bbcdaaab1c31242688d6",
+    "status": "committed"
+  },
+  "human_edit": null,
+  "invoker": {
+    "agent": "human-review",
+    "integration": "browser-rail",
+    "model": "none"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "calibration_lesson": null,
+    "content_sha256": null,
+    "decision_id": "decision_34ceab330a02e6dc1c61b158",
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "rail_only",
+    "provider_ref": null,
+    "provider_status": "unknown",
+    "reason": "current_decision_only",
+    "recall_assessment": [],
+    "scope_hint": {
+      "applies_to": {
+        "case_type": "proposal",
+        "review_domain": "wiki",
+        "source_types": [
+          "articles"
+        ],
+        "topics": []
+      },
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "scope": "current",
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [
+      "receipt_a006d9f975cc470097e38b6e0fdc8ec7"
+    ],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": {
+    "access_policy": {
+      "decisions": [
+        {
+          "allow": true,
+          "authority_mode": "managed",
+          "collection_id": "managed-wiki",
+          "collection_ids": [
+            "managed-wiki"
+          ],
+          "knowledge_system": "wiki",
+          "knowledge_systems": [
+            "wiki"
+          ],
+          "metadata_required": false,
+          "operation": "create",
+          "path": "Wiki/Concepts/post-quantum-cryptography.md",
+          "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+          "protection_effects": [],
+          "reason_codes": [
+            "ACCESS_ALLOWED"
+          ],
+          "requested_intent": "apply",
+          "target_basis": "Wiki/Concepts/post-quantum-cryptography.md"
+        }
+      ],
+      "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+      "reason_codes": [
+        "ACCESS_ALLOWED"
+      ],
+      "target_basis": [
+        "Wiki/Concepts/post-quantum-cryptography.md"
+      ]
+    },
+    "revision_ledger": {
+      "failures": [],
+      "records": [
+        {
+          "collection_id": "managed-wiki",
+          "object_id": "obj_7e0c6486a2a6437b903225f6f10a4072",
+          "path": "Wiki/Concepts/post-quantum-cryptography.md",
+          "record_sha256": "91e51fcd9f3e491c464c86f5e278b5875eca8343770afa81dc566c32ec841c9a",
+          "revision_id": "rev_4ace418122728e1327bdae6f"
+        }
+      ],
+      "status": "recorded"
+    },
+    "type": "proposal_apply"
+  },
+  "policy_version": "1.0.0",
+  "proposal_id": "proposal_a4947375a6e47f8b8356834a",
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DECISION_APPROVED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED",
+    "VALIDATION_PASSED"
+  ],
+  "reason_details": [
+    {
+      "code": "DECISION_APPROVED",
+      "message": "The current Review proposal was approved and applied after revalidation.",
+      "severity": "success"
+    },
+    {
+      "code": "SOURCE_NEW",
+      "message": "A new Raw source is ready for librarian synthesis.",
+      "severity": "info"
+    },
+    {
+      "code": "UNCERTAINTY_REVIEW_REQUIRED",
+      "message": "A material evidence limit needs human judgment before promotion.",
+      "severity": "review"
+    },
+    {
+      "code": "VALIDATION_PASSED",
+      "message": "The proposal satisfies the deterministic validation contract.",
+      "severity": "success"
+    }
+  ],
+  "receipt_id": "receipt_dd2d7628a54f4013b6e759c6574d07ab",
+  "run_id": "run_aa9163dc55b84f9ea8ab1f09fa1e8756",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:47:14Z",
+  "transaction": {
+    "allowlisted_paths": [
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/post-quantum-cryptography.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/decisions/decision_34ceab330a02e6dc1c61b158.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/validation.json",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl"
+    ],
+    "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_2469558313576aa2a3495810",
+    "base_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/case.json": "5682c8382cf45c30008c47637eb9b08271ba6786ab5ae0790ce976bc2f91ad5d",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/decisions/decision_34ceab330a02e6dc1c61b158.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/proposal.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/validation.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "57994ad406551d2141860600b0d9762f4dd54e0ca23da39772c4c0bb4b7eb1ad",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "7f71391a9f6e2f822c8e9018cd736573a02e55ae82718bc49be63e77f56ee2b3",
+      "Schema/source-manifest.jsonl": "9987f868168bb297724ce78afd2810511da05f5d6ddeff44493fa6817c527515",
+      "Wiki/Concepts/index.md": "fd7d62339f984afb54b8fd456067fe675b0e2f94a894e8295d9887871fa58480",
+      "Wiki/Concepts/post-quantum-cryptography.md": null,
+      "Wiki/catalog.jsonl": "2a3e27de012c94b12784cd9252c83eff20a158325cb4aeacddb508f3bbd081a9",
+      "Wiki/log.md": "f6424304936cc418a08f47af6580851a2e3e4c6c74e65cf594cfe17e31446bed"
+    },
+    "changes": [
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_2469558313576aa2a3495810/0000.bin",
+        "base_sha256": "9987f868168bb297724ce78afd2810511da05f5d6ddeff44493fa6817c527515",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Schema/source-manifest.jsonl",
+        "result_sha256": "7f093b4e2e30cc24bb18ff951bb45e0a3891e9c2f344cb83e69f889cd85563a6",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0000.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_2469558313576aa2a3495810/0001.bin",
+        "base_sha256": "fd7d62339f984afb54b8fd456067fe675b0e2f94a894e8295d9887871fa58480",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/Concepts/index.md",
+        "result_sha256": "e1fd0862d09297f8834200b6e10147beaa6e7846a8347517b4a813f30b85cf16",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0001.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": "Wiki/Concepts/post-quantum-cryptography.md",
+        "result_sha256": "ff63352b60f2e7da747c8f09ac35f0bddd0fd52ec1c6851c45bb4e721633c342",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0002.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_2469558313576aa2a3495810/0003.bin",
+        "base_sha256": "2a3e27de012c94b12784cd9252c83eff20a158325cb4aeacddb508f3bbd081a9",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/catalog.jsonl",
+        "result_sha256": "73cf52baa2bc66278e73986afa723fe8f01d600c9f71cf2856a9af93f35725d0",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0003.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_2469558313576aa2a3495810/0004.bin",
+        "base_sha256": "f6424304936cc418a08f47af6580851a2e3e4c6c74e65cf594cfe17e31446bed",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/log.md",
+        "result_sha256": "a67f444de9abb7c85434d58046673467c23438d12196aa4c26915203f7b028c8",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0004.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_2469558313576aa2a3495810/0005.bin",
+        "base_sha256": "5682c8382cf45c30008c47637eb9b08271ba6786ab5ae0790ce976bc2f91ad5d",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/case.json",
+        "result_sha256": "cf3c28d7bd4de94926631b5d77d517d57b852f5a214d525d3f5b1140a3aad01c",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0005.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/decisions/decision_34ceab330a02e6dc1c61b158.json",
+        "result_sha256": "e666dc25f93391b9cf0c8ed9974d7ce23b305d97995fa889ee5e355ba42ac127",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0006.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/proposal.json",
+        "result_sha256": "04cc8be2990b4d94230d260ca39cd5d0373ced8ea46e0acc647c2f4eafbb727e",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0007.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/validation.json",
+        "result_sha256": "b11e12e88039f39295006018f87232ab281fc3acffd22335ec6c3e707425b96a",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0008.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_2469558313576aa2a3495810/0009.bin",
+        "base_sha256": "7f71391a9f6e2f822c8e9018cd736573a02e55ae82718bc49be63e77f56ee2b3",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+        "result_sha256": "76141b0638f6e2bdfef1617f3b0977d624d8e4ae3a103176ce15a2ef981f9a2a",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0009.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_2469558313576aa2a3495810/0010.bin",
+        "base_sha256": "57994ad406551d2141860600b0d9762f4dd54e0ca23da39772c4c0bb4b7eb1ad",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+        "result_sha256": "8fa4d167d20b793dd397ebaf702bf6d26acd8704c5904e6d786072e8c8837c47",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_aa9163dc55b84f9ea8ab1f09fa1e8756/0010.txt"
+      }
+    ],
+    "completed_side_effects": [
+      "backup:Schema/source-manifest.jsonl",
+      "backup:Wiki/Concepts/index.md",
+      "backup:Wiki/catalog.jsonl",
+      "backup:Wiki/log.md",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/case.json",
+      "backup:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "write:Schema/source-manifest.jsonl",
+      "write:Wiki/Concepts/index.md",
+      "write:Wiki/Concepts/post-quantum-cryptography.md",
+      "write:Wiki/catalog.jsonl",
+      "write:Wiki/log.md",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/case.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/decisions/decision_34ceab330a02e6dc1c61b158.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/proposal.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/validation.json",
+      "write:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "write:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "commit:2b5a11b0015fb5eb7f56bbcdaaab1c31242688d6"
+    ],
+    "expected_parent": "3783810acef92f3d61a3f4ed9eaff3321229b597",
+    "phase": "finalized",
+    "recovery_action": null,
+    "result_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/case.json": "cf3c28d7bd4de94926631b5d77d517d57b852f5a214d525d3f5b1140a3aad01c",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/decisions/decision_34ceab330a02e6dc1c61b158.json": "e666dc25f93391b9cf0c8ed9974d7ce23b305d97995fa889ee5e355ba42ac127",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/proposal.json": "04cc8be2990b4d94230d260ca39cd5d0373ced8ea46e0acc647c2f4eafbb727e",
+      ".wanderloots-llm-wiki/durable/review/cases/case_832505d896c1a8aac063/proposals/proposal_a4947375a6e47f8b8356834a/validation.json": "b11e12e88039f39295006018f87232ab281fc3acffd22335ec6c3e707425b96a",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "8fa4d167d20b793dd397ebaf702bf6d26acd8704c5904e6d786072e8c8837c47",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "76141b0638f6e2bdfef1617f3b0977d624d8e4ae3a103176ce15a2ef981f9a2a",
+      "Schema/source-manifest.jsonl": "7f093b4e2e30cc24bb18ff951bb45e0a3891e9c2f344cb83e69f889cd85563a6",
+      "Wiki/Concepts/index.md": "e1fd0862d09297f8834200b6e10147beaa6e7846a8347517b4a813f30b85cf16",
+      "Wiki/Concepts/post-quantum-cryptography.md": "ff63352b60f2e7da747c8f09ac35f0bddd0fd52ec1c6851c45bb4e721633c342",
+      "Wiki/catalog.jsonl": "73cf52baa2bc66278e73986afa723fe8f01d600c9f71cf2856a9af93f35725d0",
+      "Wiki/log.md": "a67f444de9abb7c85434d58046673467c23438d12196aa4c26915203f7b028c8"
+    },
+    "resulting_commit": "2b5a11b0015fb5eb7f56bbcdaaab1c31242688d6",
+    "run_id": "run_aa9163dc55b84f9ea8ab1f09fa1e8756",
+    "transaction_id": "txn_2469558313576aa2a3495810"
+  },
+  "trigger": "rail",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "pass"
+}
