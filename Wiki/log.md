@@ -38,3 +38,4 @@
 
 - 2026-12-18T00:48:12Z — Approved and applied Review case case_847150ff88cf027137a9 (`pass`; DECISION_APPROVED, SOURCE_NEW, UNCERTAINTY_REVIEW_REQUIRED, VALIDATION_PASSED; receipt `receipt_8adefd6789af4806b2c3bfe06e891e58`)
 - 2026-12-18T01:03:10Z — Rejected and rolled back `concepts/tasks-todo-sync.md` (2026-12-06 proposal); source obsolete, methods tried did not work, easier way found; page removed, index total 65 -> 64.
+- 2026-12-18T01:10:47Z — Created handoff report reports/2026-12-18-session-report.md; index total 64 -> 65.

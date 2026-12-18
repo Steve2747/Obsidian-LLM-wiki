@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-18 | Total pages: 64
+> Last updated: 2026-12-18 | Total pages: 65
 
 ## Entities
 
@@ -96,8 +96,9 @@
 - [[2026-11-29-session-report]] — 2026-11-29 / 12-03 digest session handoff report
 - [[2026-12-04-session-report]] — 2026-12-04 ingest session handoff report (Strike domain, link cleanup, review-gating, 12-04 raw scan)
 - [[2026-12-06-session-report]] — 2026-12-06 handoff (4 Hermes concept pages, agent-skills, run-your-own extension, Cluster A tasks-todo-sync + MS To Do shutdown, investment-thesis + risk, Logjam/weak-DH, Post-Quantum Cryptography, Factfulness ten-instincts under a new Knowledge section; Cluster B skipped)
+- [[2026-12-18-session-report]] — 2026-12-18 handoff: Decision Studio stale-instance fix, 8 approvals, tasks-todo-sync rejection/rollback; open 42-source new Raw batch
 
 ## How to use this
-1. Start at [[2026-12-06-session-report]] for the latest context on what has been built.
+1. Start at [[2026-12-18-session-report]] for the latest context on what has been built.
 2. Use the [[00-task-index]] table to find the pages for your current task.
 3. For anything the index doesn't cover, run `retrieve-wiki.py "your question"`.
