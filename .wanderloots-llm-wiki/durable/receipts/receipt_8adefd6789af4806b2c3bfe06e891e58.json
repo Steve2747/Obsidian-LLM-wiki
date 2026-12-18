@@ -1,0 +1,375 @@
+{
+  "affected_paths": [
+    ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/case.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/decisions/decision_e4466487358812a3f8f2a4cc.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/proposal.json",
+    ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/validation.json",
+    ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+    ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+    "Schema/source-manifest.jsonl",
+    "Wiki/Concepts/index.md",
+    "Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md",
+    "Wiki/catalog.jsonl",
+    "Wiki/log.md"
+  ],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_847150ff88cf027137a9",
+  "content_sha256": "061f9bb4d75446d11127ab9131b8ee43a36941ca8bd8748718dd15c426bd626f",
+  "finished_at": "2026-12-18T00:48:12Z",
+  "git": {
+    "expected_parent": "c76905e88ebcc4fdfc9ff4a58c1e2a5aae60bb59",
+    "paths": [
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/decisions/decision_e4466487358812a3f8f2a4cc.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/validation.json",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md"
+    ],
+    "resulting_commit": "3a76861e08efce4637f1ed985c188b01545fa9ae",
+    "status": "committed"
+  },
+  "human_edit": null,
+  "invoker": {
+    "agent": "human-review",
+    "integration": "browser-rail",
+    "model": "none"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "calibration_lesson": null,
+    "content_sha256": null,
+    "decision_id": "decision_e4466487358812a3f8f2a4cc",
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "rail_only",
+    "provider_ref": null,
+    "provider_status": "unknown",
+    "reason": "current_decision_only",
+    "recall_assessment": [],
+    "scope_hint": {
+      "applies_to": {
+        "case_type": "proposal",
+        "review_domain": "wiki",
+        "source_types": [
+          "articles"
+        ],
+        "topics": []
+      },
+      "case_type": "proposal",
+      "review_domain": "wiki",
+      "scope": "current",
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [
+      "receipt_00b71d3ad8e44f01826332521e2d024b"
+    ],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": {
+    "access_policy": {
+      "decisions": [
+        {
+          "allow": true,
+          "authority_mode": "managed",
+          "collection_id": "managed-wiki",
+          "collection_ids": [
+            "managed-wiki"
+          ],
+          "knowledge_system": "wiki",
+          "knowledge_systems": [
+            "wiki"
+          ],
+          "metadata_required": false,
+          "operation": "create",
+          "path": "Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md",
+          "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+          "protection_effects": [],
+          "reason_codes": [
+            "ACCESS_ALLOWED"
+          ],
+          "requested_intent": "apply",
+          "target_basis": "Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md"
+        }
+      ],
+      "policy_hash": "f510f3238d870c922ba909d1072c55ca602f5f5689271dcb74559a1018a1d942",
+      "reason_codes": [
+        "ACCESS_ALLOWED"
+      ],
+      "target_basis": [
+        "Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md"
+      ]
+    },
+    "revision_ledger": {
+      "failures": [],
+      "records": [
+        {
+          "collection_id": "managed-wiki",
+          "object_id": "obj_0e845c6dc61e4f55b57deae604b74c75",
+          "path": "Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md",
+          "record_sha256": "e584718b38880cf7f14c234c55002006f6ebc9e407ac086b3204f2d49f060132",
+          "revision_id": "rev_2d3145560eaff5109dd26f6a"
+        }
+      ],
+      "status": "recorded"
+    },
+    "type": "proposal_apply"
+  },
+  "policy_version": "1.0.0",
+  "proposal_id": "proposal_18fc9b7956f465e55032f966",
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DECISION_APPROVED",
+    "SOURCE_NEW",
+    "UNCERTAINTY_REVIEW_REQUIRED",
+    "VALIDATION_PASSED"
+  ],
+  "reason_details": [
+    {
+      "code": "DECISION_APPROVED",
+      "message": "The current Review proposal was approved and applied after revalidation.",
+      "severity": "success"
+    },
+    {
+      "code": "SOURCE_NEW",
+      "message": "A new Raw source is ready for librarian synthesis.",
+      "severity": "info"
+    },
+    {
+      "code": "UNCERTAINTY_REVIEW_REQUIRED",
+      "message": "A material evidence limit needs human judgment before promotion.",
+      "severity": "review"
+    },
+    {
+      "code": "VALIDATION_PASSED",
+      "message": "The proposal satisfies the deterministic validation contract.",
+      "severity": "success"
+    }
+  ],
+  "receipt_id": "receipt_8adefd6789af4806b2c3bfe06e891e58",
+  "run_id": "run_2ffda34e7d294102a7dae30431df14a7",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:48:11Z",
+  "transaction": {
+    "allowlisted_paths": [
+      "Schema/source-manifest.jsonl",
+      "Wiki/Concepts/index.md",
+      "Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md",
+      "Wiki/catalog.jsonl",
+      "Wiki/log.md",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/case.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/decisions/decision_e4466487358812a3f8f2a4cc.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/proposal.json",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/validation.json",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl"
+    ],
+    "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_9ca59d7410ca97bd7e2378ab",
+    "base_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/case.json": "c93871adffc958d6c7edc27ba486bf18a63be28aced8d0980b6a59d7b445b2b5",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/decisions/decision_e4466487358812a3f8f2a4cc.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/proposal.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/validation.json": null,
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "5a627f1f2de8690be8402e2601bc5a9c30f763af71bc3131a4ad3f8bab0da07e",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "855f7a1b6dd50ea1e3e96be792782cd6f140f9f07e517acf1f9d2816980eea67",
+      "Schema/source-manifest.jsonl": "36ad931aa50cd0854f865e04237d866ca0227822314e878a8889125b07ff22e0",
+      "Wiki/Concepts/index.md": "d5d3f9d8ce66cedf2fceccfb13cf34034e4b9478c432bdbec49e3f52023546ad",
+      "Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md": null,
+      "Wiki/catalog.jsonl": "0cf921f9ed9c37e24ce238a51da7bc232fd3093a28b23c532583d6cd53d9bed6",
+      "Wiki/log.md": "7ffa60316f5d877c578b46632bf3c4b5afbf0555ccf81a107faea79e60879b86"
+    },
+    "changes": [
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_9ca59d7410ca97bd7e2378ab/0000.bin",
+        "base_sha256": "36ad931aa50cd0854f865e04237d866ca0227822314e878a8889125b07ff22e0",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Schema/source-manifest.jsonl",
+        "result_sha256": "4076839d3cd4ee4e8d7f8351efd82b290a952b0800cded5640560f22d288ddec",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0000.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_9ca59d7410ca97bd7e2378ab/0001.bin",
+        "base_sha256": "d5d3f9d8ce66cedf2fceccfb13cf34034e4b9478c432bdbec49e3f52023546ad",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/Concepts/index.md",
+        "result_sha256": "9a79ea32a8a7383473954d5b952aa4c42a26353a4e581bea19c3680c76860379",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0001.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": "Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md",
+        "result_sha256": "425fe9efb0eb2425dd74116ee3d9184cfc437c9b74d04a70e8e13946692157c0",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0002.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_9ca59d7410ca97bd7e2378ab/0003.bin",
+        "base_sha256": "0cf921f9ed9c37e24ce238a51da7bc232fd3093a28b23c532583d6cd53d9bed6",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/catalog.jsonl",
+        "result_sha256": "cc55bd23ec3502c12825570470aaabf9d122f35efede5e1533dc324b7e61f3a1",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0003.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_9ca59d7410ca97bd7e2378ab/0004.bin",
+        "base_sha256": "7ffa60316f5d877c578b46632bf3c4b5afbf0555ccf81a107faea79e60879b86",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/log.md",
+        "result_sha256": "7df176e4602110b68ffca7f6336c36ea630192e73c097f68f21f491fc99ddbdb",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0004.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_9ca59d7410ca97bd7e2378ab/0005.bin",
+        "base_sha256": "c93871adffc958d6c7edc27ba486bf18a63be28aced8d0980b6a59d7b445b2b5",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/case.json",
+        "result_sha256": "5b88c84e8601cb678b2b899e2600118d6d6ca71e2319c918b3847f53ed04ced8",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0005.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/decisions/decision_e4466487358812a3f8f2a4cc.json",
+        "result_sha256": "a08509a146b1afb3ec22c38f616c10492cd450a9ce94b3a67f121f8d91a62ef9",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0006.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/proposal.json",
+        "result_sha256": "403667466cb3a867e27653047dfaa12445368d5796dc09e85ba0ec7028ab6fed",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0007.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": null,
+        "base_sha256": null,
+        "content_encoding": "utf-8",
+        "existed": false,
+        "mutation_pending": false,
+        "operation": "create",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/validation.json",
+        "result_sha256": "af11aaabe21e3c327f3bd157fda64eddb82037daf58a87851c7ef0c7aea5cf15",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0008.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_9ca59d7410ca97bd7e2378ab/0009.bin",
+        "base_sha256": "855f7a1b6dd50ea1e3e96be792782cd6f140f9f07e517acf1f9d2816980eea67",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/decisions.jsonl",
+        "result_sha256": "143ce111afd7b2bf541679558949ad30ce4259d1b9114aa171d040649058c8b7",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0009.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_9ca59d7410ca97bd7e2378ab/0010.bin",
+        "base_sha256": "5a627f1f2de8690be8402e2601bc5a9c30f763af71bc3131a4ad3f8bab0da07e",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+        "result_sha256": "2151c776891941df365c98c1eeef835e196f14a2168ef5ed5176e5411a2e9e2b",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_2ffda34e7d294102a7dae30431df14a7/0010.txt"
+      }
+    ],
+    "completed_side_effects": [
+      "backup:Schema/source-manifest.jsonl",
+      "backup:Wiki/Concepts/index.md",
+      "backup:Wiki/catalog.jsonl",
+      "backup:Wiki/log.md",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/case.json",
+      "backup:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "backup:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "write:Schema/source-manifest.jsonl",
+      "write:Wiki/Concepts/index.md",
+      "write:Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md",
+      "write:Wiki/catalog.jsonl",
+      "write:Wiki/log.md",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/case.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/decisions/decision_e4466487358812a3f8f2a4cc.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/proposal.json",
+      "write:.wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/validation.json",
+      "write:.wanderloots-llm-wiki/durable/review/decisions.jsonl",
+      "write:.wanderloots-llm-wiki/durable/review/cases/index.jsonl",
+      "commit:3a76861e08efce4637f1ed985c188b01545fa9ae"
+    ],
+    "expected_parent": "c76905e88ebcc4fdfc9ff4a58c1e2a5aae60bb59",
+    "phase": "finalized",
+    "recovery_action": null,
+    "result_hashes": {
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/case.json": "5b88c84e8601cb678b2b899e2600118d6d6ca71e2319c918b3847f53ed04ced8",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/decisions/decision_e4466487358812a3f8f2a4cc.json": "a08509a146b1afb3ec22c38f616c10492cd450a9ce94b3a67f121f8d91a62ef9",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/proposal.json": "403667466cb3a867e27653047dfaa12445368d5796dc09e85ba0ec7028ab6fed",
+      ".wanderloots-llm-wiki/durable/review/cases/case_847150ff88cf027137a9/proposals/proposal_18fc9b7956f465e55032f966/validation.json": "af11aaabe21e3c327f3bd157fda64eddb82037daf58a87851c7ef0c7aea5cf15",
+      ".wanderloots-llm-wiki/durable/review/cases/index.jsonl": "2151c776891941df365c98c1eeef835e196f14a2168ef5ed5176e5411a2e9e2b",
+      ".wanderloots-llm-wiki/durable/review/decisions.jsonl": "143ce111afd7b2bf541679558949ad30ce4259d1b9114aa171d040649058c8b7",
+      "Schema/source-manifest.jsonl": "4076839d3cd4ee4e8d7f8351efd82b290a952b0800cded5640560f22d288ddec",
+      "Wiki/Concepts/index.md": "9a79ea32a8a7383473954d5b952aa4c42a26353a4e581bea19c3680c76860379",
+      "Wiki/Concepts/weak-diffie-hellman-and-state-level-decryption.md": "425fe9efb0eb2425dd74116ee3d9184cfc437c9b74d04a70e8e13946692157c0",
+      "Wiki/catalog.jsonl": "cc55bd23ec3502c12825570470aaabf9d122f35efede5e1533dc324b7e61f3a1",
+      "Wiki/log.md": "7df176e4602110b68ffca7f6336c36ea630192e73c097f68f21f491fc99ddbdb"
+    },
+    "resulting_commit": "3a76861e08efce4637f1ed985c188b01545fa9ae",
+    "run_id": "run_2ffda34e7d294102a7dae30431df14a7",
+    "transaction_id": "txn_9ca59d7410ca97bd7e2378ab"
+  },
+  "trigger": "rail",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "pass"
+}
