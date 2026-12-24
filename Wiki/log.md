@@ -41,3 +41,5 @@
 - 2026-12-18T01:10:47Z — Created handoff report reports/2026-12-18-session-report.md; index total 64 -> 65.
 
 - 2026-12-24T23:18:06Z — Raw source scan found actionable work (`continue`; DUPLICATE_SOURCE, SOURCE_NEW, SOURCE_UNCHANGED; receipt `receipt_4c50e10282d649bcb5bab767568273c9`)
+
+- 2026-12-24T23:27:20Z — Raw source scan found actionable work (`continue`; DUPLICATE_SOURCE, SOURCE_DRIFT, SOURCE_UNCHANGED; receipt `receipt_159c81692dbc44d1bb4d2beb8a6cb80f`)
