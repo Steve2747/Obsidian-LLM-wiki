@@ -1,0 +1,137 @@
+{
+  "affected_paths": [
+    ".wanderloots-llm-wiki/durable/source-index/index.jsonl",
+    "Wiki/log.md"
+  ],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": null,
+  "content_sha256": "3fd31df9b57fc253ed19c5ffa651708dd7ea0e33bf212aa941e7f0b7ca265d62",
+  "finished_at": "2026-12-24T23:27:20Z",
+  "git": {
+    "expected_parent": "d8bb62266a96b1a39513950f7fbb0c1e35cde0c2",
+    "paths": [
+      ".wanderloots-llm-wiki/durable/source-index/index.jsonl",
+      "Wiki/log.md"
+    ],
+    "resulting_commit": "fc87b4c4ae69c1af18829c63cdd9e10bf369c742",
+    "status": "committed"
+  },
+  "human_edit": null,
+  "invoker": {
+    "agent": "unknown",
+    "integration": "generic",
+    "model": "unknown",
+    "provider": "unknown"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "unknown",
+    "provider_status": "unknown",
+    "reason": "routine_operation",
+    "scope_hint": {
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": null,
+  "policy_version": "1.0.0",
+  "proposal_id": null,
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DUPLICATE_SOURCE",
+    "SOURCE_DRIFT",
+    "SOURCE_UNCHANGED"
+  ],
+  "reason_details": [
+    {
+      "code": "DUPLICATE_SOURCE",
+      "message": "The same source content is already known under another locator.",
+      "severity": "info"
+    },
+    {
+      "code": "SOURCE_DRIFT",
+      "message": "The stored Raw source changed after capture and needs review.",
+      "severity": "review"
+    },
+    {
+      "code": "SOURCE_UNCHANGED",
+      "message": "The source content is unchanged; no synthesis was needed.",
+      "severity": "info"
+    }
+  ],
+  "receipt_id": "receipt_159c81692dbc44d1bb4d2beb8a6cb80f",
+  "run_id": "run_233bbc9163b84ff8ab175782ae00bda7",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-24T23:27:20Z",
+  "transaction": {
+    "allowlisted_paths": [
+      ".wanderloots-llm-wiki/durable/source-index/index.jsonl",
+      "Wiki/log.md"
+    ],
+    "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_fbb301fc5f04237c8366b307",
+    "base_hashes": {
+      ".wanderloots-llm-wiki/durable/source-index/index.jsonl": "759304ffeb221a4eae7d729e6e1ddaf72e48877a01686b436d3c0b5ae34dd13d",
+      "Wiki/log.md": "435baa003c90b2fc3117a829c0041890ae85660852dc69f206edb843fb25504b"
+    },
+    "changes": [
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_fbb301fc5f04237c8366b307/0000.bin",
+        "base_sha256": "759304ffeb221a4eae7d729e6e1ddaf72e48877a01686b436d3c0b5ae34dd13d",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": ".wanderloots-llm-wiki/durable/source-index/index.jsonl",
+        "result_sha256": "05ece8826d0be184949eb328dc202486e2d786f226feaf99daed23d7d3017edc",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_233bbc9163b84ff8ab175782ae00bda7/0000.txt"
+      },
+      {
+        "applied": true,
+        "backup_ref": ".wanderloots-llm-wiki/runtime/pending-backups/txn_fbb301fc5f04237c8366b307/0001.bin",
+        "base_sha256": "435baa003c90b2fc3117a829c0041890ae85660852dc69f206edb843fb25504b",
+        "content_encoding": "utf-8",
+        "existed": true,
+        "mutation_pending": false,
+        "operation": "replace",
+        "path": "Wiki/log.md",
+        "result_sha256": "aeb2091903da20c7693676f910de9726e1d99d7c93340dc6c49321ab705cba03",
+        "stage_ref": ".wanderloots-llm-wiki/runtime/staging/run_233bbc9163b84ff8ab175782ae00bda7/0001.txt"
+      }
+    ],
+    "completed_side_effects": [
+      "backup:.wanderloots-llm-wiki/durable/source-index/index.jsonl",
+      "backup:Wiki/log.md",
+      "write:.wanderloots-llm-wiki/durable/source-index/index.jsonl",
+      "write:Wiki/log.md",
+      "commit:fc87b4c4ae69c1af18829c63cdd9e10bf369c742"
+    ],
+    "expected_parent": "d8bb62266a96b1a39513950f7fbb0c1e35cde0c2",
+    "phase": "finalized",
+    "recovery_action": null,
+    "result_hashes": {
+      ".wanderloots-llm-wiki/durable/source-index/index.jsonl": "05ece8826d0be184949eb328dc202486e2d786f226feaf99daed23d7d3017edc",
+      "Wiki/log.md": "aeb2091903da20c7693676f910de9726e1d99d7c93340dc6c49321ab705cba03"
+    },
+    "resulting_commit": "fc87b4c4ae69c1af18829c63cdd9e10bf369c742",
+    "run_id": "run_233bbc9163b84ff8ab175782ae00bda7",
+    "transaction_id": "txn_fbb301fc5f04237c8366b307"
+  },
+  "trigger": "manual",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "continue"
+}
