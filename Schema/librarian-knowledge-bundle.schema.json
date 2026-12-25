@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-knowledge-bundle-1.0.0.json",
+  "title": "Memory Knowledge Projection Export",
+  "type": "object",
+  "required": ["bundle_version", "provider", "instance", "scope", "captured_at", "complete", "projections"],
+  "properties": {
+    "bundle_version": {"const": "1.0.0"},
+    "provider": {"type": "string", "minLength": 1, "maxLength": 128},
+    "instance": {"type": "string", "minLength": 1, "maxLength": 128},
+    "scope": {"type": "string", "minLength": 1, "maxLength": 128},
+    "captured_at": {"type": "string", "format": "date-time"},
+    "complete": {"type": "boolean"},
+    "projections": {"type": "array", "maxItems": 1000, "items": {"$ref": "librarian-knowledge-projection.schema.json"}}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,79 @@
+{
+  "affected_paths": [],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": null,
+  "content_sha256": "59b7aa2e4e6be4c1385be763c536140dec0ac7dbf1e9304d59632e4540c1bdcf",
+  "finished_at": "2026-12-24T23:49:58Z",
+  "git": null,
+  "human_edit": null,
+  "invoker": {
+    "agent": "unknown",
+    "integration": "generic",
+    "model": "unknown",
+    "provider": "unknown"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "unknown",
+    "provider_status": "unknown",
+    "reason": "routine_operation",
+    "scope_hint": {
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": null,
+  "policy_version": "1.0.0",
+  "proposal_id": null,
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DUPLICATE_SOURCE",
+    "NOTHING_NEW",
+    "SOURCE_UNCHANGED"
+  ],
+  "reason_details": [
+    {
+      "code": "DUPLICATE_SOURCE",
+      "message": "The same source content is already known under another locator.",
+      "severity": "info"
+    },
+    {
+      "code": "NOTHING_NEW",
+      "message": "Nothing new was found; the librarian is up to date.",
+      "severity": "success"
+    },
+    {
+      "code": "SOURCE_UNCHANGED",
+      "message": "The source content is unchanged; no synthesis was needed.",
+      "severity": "info"
+    }
+  ],
+  "receipt_id": "receipt_81d4180992ff49929ac7b95667c65340",
+  "run_id": "run_2f1a59c8906f4883a701b8e567755671",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-24T23:49:58Z",
+  "transaction": {
+    "allowlisted_paths": [],
+    "base_hashes": {},
+    "completed_side_effects": [],
+    "phase": "finalized",
+    "transaction_id": "txn_dd18674167674093b61d41e8a031c733"
+  },
+  "trigger": "manual",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "pass"
+}

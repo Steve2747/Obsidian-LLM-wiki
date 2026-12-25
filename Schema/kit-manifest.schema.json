@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/kit-manifest-1.0.0.json",
+  "title": "LLM Wiki Kit Ownership Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "kit_version",
+    "source_commit",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "kit_version": {
+      "type": "string"
+    },
+    "source_commit": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "classification",
+          "merge_policy"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "classification": {
+            "enum": [
+              "kit_owned",
+              "user_owned",
+              "generated",
+              "generated_durable",
+              "transient",
+              "cache",
+              "backup"
+            ]
+          },
+          "merge_policy": {
+            "enum": [
+              "replace_if_pristine",
+              "preserve",
+              "regenerate",
+              "ignore"
+            ]
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "retired_assets": {
+      "type": "array",
+      "description": "Recognition of obsolete v1 code; these are not active or shipped assets.",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256",
+          "from_version"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "from_version": {
+            "const": "1.0.0"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": true
+}

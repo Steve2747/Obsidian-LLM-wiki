@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-upgrade-manifest-1.0.0.json",
+  "title": "Librarian Upgrade Manifest",
+  "type": "object",
+  "required": [
+    "upgrade_id",
+    "from_version",
+    "to_version",
+    "created_at",
+    "dry_run",
+    "operations"
+  ],
+  "properties": {
+    "upgrade_id": {"type": "string", "minLength": 12},
+    "from_version": {"type": "string"},
+    "to_version": {"type": "string"},
+    "created_at": {"type": "string", "format": "date-time"},
+    "dry_run": {"type": "boolean"},
+    "phase": {"type": "string"},
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "action", "classification"],
+        "properties": {
+          "path": {"type": "string"},
+          "action": {"enum": ["add", "replace", "preserve", "review", "skip", "restore", "remove_added"]},
+          "classification": {"enum": ["kit_owned", "user_owned", "generated", "generated_durable", "transient", "cache", "backup"]},
+          "prior_sha256": {"type": ["string", "null"]},
+          "result_sha256": {"type": ["string", "null"]},
+          "case_id": {"type": ["string", "null"]}
+        },
+        "additionalProperties": true
+      }
+    },
+    "receipt_id": {"type": ["string", "null"]},
+    "content_sha256": {"type": "string"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "product_id": "llm-wiki-v2",
+  "channel_id": "stable",
+  "bootstrap_version": "2.0.1",
+  "channel_url": "https://wanderloots.com/wrb-releases/public/channels/llm-wiki-v2/stable/channel.json",
+  "trusted_keys": {
+    "wanderloots-llm-wiki-v2-production-1": "JLrt-t-VTBjw35PBzGmISmACCncaZY7jhtRGBaTGgrw"
+  },
+  "production_ready": true,
+  "release_bridge_commit": "530387d31784cbc04abeb9fe1e0d4c449dbb58b0"
+}

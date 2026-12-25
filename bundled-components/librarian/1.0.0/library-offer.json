@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "offer_id": "wanderloots.offer.library",
+  "offer_version": "2.0.5",
+  "component_id": "wanderloots.hermes.librarian",
+  "component_version": "1.0.0",
+  "artifact": "artifacts/wanderloots.hermes.librarian-1.0.0.tar.gz",
+  "artifact_sha256": "09155776c8fdd174b8cf37d0c84d6f5948a3e8d81030a182157bd3b7125ff9cf",
+  "consumer_files": [
+    {
+      "source": "contracts/research-package/v1/research-package.schema.json",
+      "purpose": "Generated, pinned Library consumer schema projection"
+    },
+    {
+      "source": "fixtures/research-package/v1/valid.json",
+      "purpose": "Producer/consumer compatibility fixture"
+    },
+    {
+      "source": "artifacts/wanderloots.hermes.librarian-1.0.0.tar.gz",
+      "purpose": "Exact Librarian distribution artifact"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "collision_count": 0,
+  "content_sha256": "fd78bc65479fced1b13c7cca5d16988a8563564a9d091d66d2ffa43201b09a42",
+  "created_at": "2026-12-17T18:43:55Z",
+  "prompt_acknowledged_at": null,
+  "prompt_choice": null,
+  "prompt_status": "not_needed",
+  "status": "not_needed",
+  "upgrade_id": "upgrade_46d90d662f86e03ebb54eada"
+}

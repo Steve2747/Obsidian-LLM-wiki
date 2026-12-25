@@ -1,0 +1,1299 @@
+{
+  "schema_version": "1.0.0",
+  "kit_version": "2.0.3",
+  "source_commit": "d919a5ec5f614cfdcd5b084bf633dc75ac814b19",
+  "created_at": "2026-09-04T17:11:04.711853+00:00",
+  "finalized": true,
+  "entries": [
+    {
+      "path": ".gitignore",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "65cb2b023fe984f157d8d643a0dba904493040dca0174d4f00b563027ffae78a"
+    },
+    {
+      "path": ".wanderloots-llm-wiki/.gitignore",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "fdcd0183a4babd894e7cce83ec87bd24f385c424cc83571009ed07ab34722d9f"
+    },
+    {
+      "path": ".wanderloots-llm-wiki/bootstrap/README.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d46c1ada9c218634735ec9a14d0d0a3d9998bcd1d08f015f15678af080526888"
+    },
+    {
+      "path": ".wanderloots-llm-wiki/bootstrap/layout.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "b6778b524caf85e57ef5fa7a70de3332cf73c66ad25ee61b65109383273e03d1"
+    },
+    {
+      "path": ".hermes/plugins/agentic-librarian/plugin.yaml",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "9f3b248a826ea5a5b9cc48e430e93e7d19237c660be08df16db206af4e8922c6"
+    },
+    {
+      "path": ".hermes/plugins/agentic-librarian/__init__.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "67bbd02b2aa042acfa21bbbad60d6ec5600ab3505d86b45aa683d0d0e76a90fb"
+    },
+    {
+      "path": ".hermes/plugins/agentic-librarian/schemas.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "09ebb6e37ba6f7585d21679d4e6b2ba4385921d13606b76fcf13d5ae8c671055"
+    },
+    {
+      "path": ".hermes/plugins/agentic-librarian/tools.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "50010cab27ed3bdb31cd33d861af5a1e24acf6424a9ffaa1b1fe6a6db6ba3df6"
+    },
+    {
+      "path": ".hermes/plugins/agentic-librarian/README.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "7fece06d7165aec68b2bfb1acd2e201440311813b833459b75f26df1c1247de2"
+    },
+    {
+      "path": ".hermes/plugins/agentic-librarian/skills/agentic-librarian/SKILL.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "9102f43732bbddc3a3211475fd16b844d85c9e7a0bdecbbde29408197d746dc2"
+    },
+    {
+      "path": "AGENTS.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "23866214d5394b53a895cbc4a5c7b7de42409f0c53302fa940cc63555268575f"
+    },
+    {
+      "path": "Launch Decision Studio.command",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "ae6077ac23bde3928b9e9ffeb96db2297ac073c6286c57ef7828bf694a9ccc98"
+    },
+    {
+      "path": "automation/run_if_needed.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "bc8559162e6191b88c74b1c0b5099927779010b41e07b0a631d3267af462e383"
+    },
+    {
+      "path": "automation/hermes_cron.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "55f894a55b6d478adf602fa0254cd1ef8645e3972eb4766982eef0d7dfa06375"
+    },
+    {
+      "path": "README.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "3506007667449c63adee4a5e3ff4dbd474d8eafd7db5ef2097dcc3e49fa89e3a"
+    },
+    {
+      "path": "Start Here.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "1a0a19358661a6e772e5c12604079358dd307df46774511b7e08dab7068375d7"
+    },
+    {
+      "path": "Canvases/v2/LLM Wiki v2 Visual Guide.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d2e6a404076c13cc85ac7e1be3dd8447cee5648d752215d9b4a0754c5a8b1956"
+    },
+    {
+      "path": "Canvases/v2/LLM Wiki v2 - Architecture.canvas",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d63c60dd33e2a910c21ca2ee68e0058f7deaf4d71d53c756424263f4c0842df7"
+    },
+    {
+      "path": "Canvases/v2/LLM Wiki v2 - Librarian Run and Review.canvas",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "5e5c5cddb69adbe4106b29ba1e012c308210c61420d92dbd560199609b2b9563"
+    },
+    {
+      "path": "Canvases/v2/LLM Wiki v2 - Memory Learning Loop.canvas",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "9cca463959f7cb3adcd3fb2a252cd8e07eb52cde6a4bdf3e8164f19f5c8ae802"
+    },
+    {
+      "path": "Canvases/v2/LLM Wiki v2 - Ways to Run.canvas",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "8425563fc940916e03490c72427bef56c62cd3ee83f1b6372bf3ff852a37b9ff"
+    },
+    {
+      "path": ".obsidian/app.json",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": ".obsidian/appearance.json",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": ".obsidian/snippets/agentic-librarian-clean-file-explorer.css",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "f2e180ecb052d99edd948a5e098ce48372ad587fe7ec81e204a5c9203382a2e2"
+    },
+    {
+      "path": ".obsidian/templates.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "80b113f3afa902f456ff2f103bad141cabee906c4d8d4601337eed0c15c38a2d"
+    },
+    {
+      "path": "LLM Wiki Home.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "b341b8d4cdef5180a48431a715af0173b31be3dca6a1bd9a10223f16e55526d6"
+    },
+    {
+      "path": "LLM Wiki Library.base",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "b874a1149b0ed54446ff6bcdf66c2dfb4b6a1d776c192b8713ec7186550558e0"
+    },
+    {
+      "path": "LLM Wiki Settings.md",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "Librarian Profile.md",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "Raw/index.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "900f56693150a8d9e643fb967533ac88a01d01a4224468fd3037b2c5501f7a0a"
+    },
+    {
+      "path": "Review/index.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "c7fd78d28da34442ceee4f2b8ccfbbc20f327c42a82996aea4ffe681ccd980bb"
+    },
+    {
+      "path": "Wiki/index.md",
+      "classification": "generated",
+      "merge_policy": "regenerate",
+      "sha256": null
+    },
+    {
+      "path": "Wiki/catalog.jsonl",
+      "classification": "generated",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "Schema/source-manifest.jsonl",
+      "classification": "generated",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": ".agents/skills/llm-wiki-librarian/SKILL.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "9d126771d75f8120366df74a4bfad35f91fa226a88050981927f4fd91bf55030"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-librarian/agents/openai.yaml",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "9277d71a3bb14dfb922a218d8c464af8952256b5d7a512d425e6a2532c6c544c"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-librarian/references/legacy-recovery.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "1bc688b29605726ed61e0cc05b54d54e675edde1cddd2fc2d388c6175fe3c4a8"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-librarian/references/memory-and-learning.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "916e5dc5cc8f4d4bc1cbfb52c8e289b4e6412a224e8a4b71f248f1c7f4effe54"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-librarian/references/requested-revision.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "c2eaf3cbb18d24771f62f8634fb3a5c532292a50de9efb685b96f76cc64fdff9"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-librarian/references/research-package.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "e70aeaffe91d9f777032d6681231b66bfd8f8d261b28b50d90279ebf7ca59573"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-librarian/references/upgrade.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "110680d78225678627091a91fbc9950bed4fd1dfb561ff4674a2f3b8955c9569"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-garden/SKILL.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "2d80f448c9012064108ca93b65002f8e82d04679913da2bc2fe6f5a450d56be7"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-ingest/SKILL.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "183f6cbf5fdbaa435e92c303ee7cc29ed08432f71a55ffc47581555d086fcfef"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-maintain/SKILL.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "068ad3740436507d8c62788a552a28084f874f9b1b36702c82fd6a31fd663343"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-query/SKILL.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "c3bd2a55958b7f2e51e66b78787333a4caf9a78121cff23885002d0e38d5ede9"
+    },
+    {
+      "path": ".agents/skills/llm-wiki-lint/SKILL.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "52a3eaf1f53e8b14aa358d4f0e2c2456b0fc8bae400822a022473d5ed15d561d"
+    },
+    {
+      "path": "Schema/command-reference.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "81ca54fe443fc68693e88dc6fff14ec2fe5730b9f121dc468afff7295b628fd0"
+    },
+    {
+      "path": "Schema/frontmatter-schema.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "e5ec447abbd87096438e0540645f766318789c28dbab5d08e33fad956d6cc5ce"
+    },
+    {
+      "path": "Schema/lint-checklist.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "83e5886fecb6339cc4011f5fc1ce6439297c1bb73d0d382645850025f8efbe48"
+    },
+    {
+      "path": "Schema/naming-conventions.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "ed9dbac3fd839e1dc119566e032b12a84b1dac69542f9f39b69080184837305a"
+    },
+    {
+      "path": "Schema/workflow-examples.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "7b0c0a2a607de2c8630d657f511cdf19070f7ca8d97aa7ed2fe48e2671a26231"
+    },
+    {
+      "path": "Schema/librarian-policy.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "441c3a0cdcbde0db068a84f3e0fa719c6a5bef15bb5f1e4abac78f2abc405442"
+    },
+    {
+      "path": "Schema/librarian-upgrade-edges.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "0b9d2d382693e5a6a70b7167089cedbda373102ee72f2fb00469f67428018a86"
+    },
+    {
+      "path": "Schema/librarian-upgrade-edges.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "923ae648c327d239806cac22c4d2d617ab2a1903d8c8bdbb1f6f3ae1cf924bc7"
+    },
+    {
+      "path": "Schema/librarian-source.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "ee55531b0a4b3e17b80cacc109e9673b03a1055eb45375ea65d04c5e91843001"
+    },
+    {
+      "path": "Schema/librarian-proposal.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "9840a8ec27d6c6d0f87335eab21a55200172077f22186ec07fb1a9d0bc89a92d"
+    },
+    {
+      "path": "Schema/librarian-receipt.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "191cded1b14a36771eecad7422970f4d4a98615ad228d1f2c36f8b0a20fc19d0"
+    },
+    {
+      "path": "Schema/librarian-contradiction.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "aec8f036db0f3fb6d6e81bcb218e56b7431235a813918314050e30f91ea78e78"
+    },
+    {
+      "path": "Schema/librarian-decision.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "20264baddb932a25a39f2936e365ed5d459a46c647434e535ef44db13491a967"
+    },
+    {
+      "path": "Schema/librarian-replay.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "0df40994b4bf3d9d71954b6db30ff7eff05a49080ce1d2800a112e1ba235874f"
+    },
+    {
+      "path": "Schema/librarian-learning.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "577c4e9decf791771291e647f21b46fb2cc79b6e534a9ab6ad797271de310b6c"
+    },
+    {
+      "path": "Schema/librarian-learning-change.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "7166d0b537c1f270babd99d34451a3c6d959491e89259d74182842f6649247de"
+    },
+    {
+      "path": "Schema/librarian-episode.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "9a7a1f2343f8a4a3c2886f556f2aca73ac19bec2696b85ae8f56c4d7c2529da1"
+    },
+    {
+      "path": "Schema/librarian-memory-context.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "3d78e3086bc60e0afbd024e9f7b54939424454c55f5a151b96bb29561017377d"
+    },
+    {
+      "path": "Schema/librarian-memory-ack.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "16309d931b4ae7f21e27e34a2150d951cf84d97c6bd7eac69ca8c52b2434de80"
+    },
+    {
+      "path": "Schema/librarian-memory-readiness.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "326ba732dc301993787987949c5c9eae75c08f8a19c43dbb3cb316171de9bf9a"
+    },
+    {
+      "path": "Schema/librarian-knowledge-bundle.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "da8e1c03bc254c68f26b0328d504450405445325915b0163e5b2010218da918e"
+    },
+    {
+      "path": "Schema/librarian-knowledge-projection.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "a7f8ee56a0ee4393b594a082e9999a55ca5a95d9a94bc4214dbf69859a985693"
+    },
+    {
+      "path": "Schema/librarian-run.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "cfd6d2700da4a03f00d4997c7c90f9fa1ab9f393694b6f9e6fe7f64adf739716"
+    },
+    {
+      "path": "Schema/librarian-event.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "09da807d4166bc986e437dbd68b89ad0b3d21f86e08a46f8e5f17451af31ea6a"
+    },
+    {
+      "path": "Schema/librarian-action.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "f909c356721a92c8863a45bd01dd705dc8704273126ae548017cf8f1971a3c70"
+    },
+    {
+      "path": "Schema/librarian-review-case.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "f0f4ebcb1d0b2ecc3319d72807583e3edd69bef750000fb59f3d21c3fb723c45"
+    },
+    {
+      "path": "Schema/librarian-review-projection.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "8ef11dc0c1fde4b752bba21079e99c3a02ab579eab5d78cd7d95567f4d8eafc2"
+    },
+    {
+      "path": "Schema/librarian-molecular.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "1392f6acbea6c8390ade037fc576da2ae2a3c6398ca555b046d3c0eb5dd4da66"
+    },
+    {
+      "path": "Schema/librarian-human-edit.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "89bf9360ab0adcc2e1bbc5a6ce0fabefa24604060e945b095d90cda249a6b98e"
+    },
+    {
+      "path": "Schema/librarian-settings.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "44b63d5c4ba37726718174f5ef98fbbe25c9b6aada0de7617f9823bbcd9d85b7"
+    },
+    {
+      "path": "Schema/librarian-preflight.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "cacdb53f2fa3d5822791577212bdbfbf292162ce15a279e191f1d9ed71d65abc"
+    },
+    {
+      "path": "Schema/librarian-semantic-proposal.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "f06bd5ed6c3257741f4a4e141cc7e37c1f8b7e0fbe8e04be4389afa4625a6916"
+    },
+    {
+      "path": "Schema/librarian-research-package.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "bf1caa5d30c639255aaa44661ca9162f1b8fb833924524f8e0ea124b014e4984"
+    },
+    {
+      "path": "Schema/agent-expansions/adapter-result-1.0.0.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "146adeec72505bba6d2cfb42bd7093e30bccd49e8b6b33dd9742c3b06ac90569"
+    },
+    {
+      "path": "Schema/agent-expansions/component-release-1.0.0.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "b883ad3c7c2a60057f66e7be9420b2fa03d25f7f3556730e29889cb371266c82"
+    },
+    {
+      "path": "Schema/agent-expansions/installed-index-1.0.0.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "98461f4f4cc657cb1cc0229ec9b15c895a1a45dec011d96f641e1df377fe2eac"
+    },
+    {
+      "path": "Schema/kit-manifests/v2.0.2.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "2e74c310471c2d1ee72f0edb15a08b4838fcafb2adb5e75ef0518724023f3d3a"
+    },
+    {
+      "path": "Schema/librarian-component.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "b6410dafff19d08e0bd25c2eb3aa36d70b546930fca544c4dc5f324ef53df4fa"
+    },
+    {
+      "path": "Schema/librarian-evidence.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "e51c526d943273c31643389358937f8d3622d77df104b7dc12d841f667d9bc3d"
+    },
+    {
+      "path": "Schema/librarian-git-transaction.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "f7ad7e112d3befe34d9d685d12dbae4f31deffdca6969f8e7f50597539c9e7ce"
+    },
+    {
+      "path": "Schema/librarian-upgrade-manifest.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "0714e8e5ca854a476d7976e45736ed3e80537bb47428488ccfdc149066e3749e"
+    },
+    {
+      "path": "Schema/librarian-knowledge-systems.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "abd871ed07180823b3c8c700e768e3a7cbdd37755e26e6dce31a7f5011de8518"
+    },
+    {
+      "path": "Schema/librarian-expansion-pack.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "cc5986958b89b74016f7ff82946e370fd3676d0437790b1e4b3e2986c80760fd"
+    },
+    {
+      "path": "Schema/librarian-knowledge-registry.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "c263391b7a6fc27ae8be4d3dbc0c7c643faa50586c537a402cc562b7dc5c4115"
+    },
+    {
+      "path": "Schema/product-catalog.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "dc693369fdd2e5eca9bb1999421ce8df155644da867d24f584c3c47c58761857"
+    },
+    {
+      "path": "Schema/product-update.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "ce6456cc02234cbac396738e120e0e99e8fa25c94283169898b357090d8056d7"
+    },
+    {
+      "path": "bundled-components/librarian/1.0.0/README.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "99404f7c663a335007f7b697c271a3cdb408f783df9bd66d6b773c5c4f0af721"
+    },
+    {
+      "path": "bundled-components/librarian/1.0.0/SOURCE.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "3f922ac14c711b9ef9f0b024b5e34c9d931905d1f5324ea1fb9cb19fd0febfed"
+    },
+    {
+      "path": "bundled-components/librarian/1.0.0/library-offer.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "6f9718f235965df5c9c7b2c5cd1d5b8fb0058c3bd62c63b28ed4e65cbe06f063"
+    },
+    {
+      "path": "bundled-components/librarian/1.0.0/release.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "06e9338b39e170661dd1592e7d3b0b5de89530cc9d8db773d1bd12728a35d2c7"
+    },
+    {
+      "path": "bundled-components/librarian/1.0.0/wanderloots.hermes.librarian-1.0.0.tar.gz",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "09155776c8fdd174b8cf37d0c84d6f5948a3e8d81030a182157bd3b7125ff9cf"
+    },
+    {
+      "path": "Schema/kit-manifest.schema.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "3600ccf51363e7d452c01d632dacfb2ebd5e06876c2bd6dbbe59c86f12d54838"
+    },
+    {
+      "path": "Schema/kit-manifests/v1.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "51587c5a03c04d2c66977c1a121d681490081b158049c2a48a415a12837932c4"
+    },
+    {
+      "path": "Schema/kit-manifests/v2.0.0.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "ee8ad41f451a814628d1e439b1ab03dc3f4dd5147a041c162331427f92b83b69"
+    },
+    {
+      "path": "Schema/kit-manifests/v2.0.1.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "91511ac73695065cf70b2a4babdcd8471bdcfd31a37f2e937f2d7dbd2de97386"
+    },
+    {
+      "path": "Schema/kit-manifests/v2.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": null
+    },
+    {
+      "path": "Schema/librarian-reason-codes.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "8b0f2d53b18736e936914f903c1febefebe8ebdb5a4154e8e650edbbe10b4c0e"
+    },
+    {
+      "path": "Schema/okf-mapping.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "48fdd49901df23bdbfb91d2bff52547d761bb69d7d64ad7e13198684d07073e2"
+    },
+    {
+      "path": "docs/v2/integrations/docker.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "beaa88f645cf13d84d574de20867ca91a738ba7f221a0ec7b0c5e526309dd62f"
+    },
+    {
+      "path": "docs/v2/integrations/generic-agent.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d53bb848c89e45f9fb9d7f613c49ec786e5f20b14100fa97bd032064004ec3a7"
+    },
+    {
+      "path": "docs/v2/integrations/hermes.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "2b6029613c82299377f3064f0419551b1684d5e59c413ceedcc62243bd5727d9"
+    },
+    {
+      "path": "docs/v2/images/browser-rail-review.png",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "fe4d589256512f69ad7f13d948d2027be949dc3791a2644ba1376c74e6762f24"
+    },
+    {
+      "path": "docs/v2/customization.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "46a8af021accb72449c0ba31f1db3ac089a65b26e0346e7eb842aece5b2bd294"
+    },
+    {
+      "path": "docs/v2/memory-providers.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "872d1af8a099bb3eddced3fd63df1e406aef8c33240c1ab39e1a788c94911a05"
+    },
+    {
+      "path": "docs/v2/new-install.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "a6cfd3c2b231105ac434984588619a972eada2b148cf64723bfa3ecdeda2eda2"
+    },
+    {
+      "path": "docs/v2/librarian-setup.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "6cd7d7ede525f6db8ebd2339061dd974ee7ddf992d4364176888ea5405153e75"
+    },
+    {
+      "path": "docs/v2/review-companion.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "5214fdbff386c36da014c9cf5a59e8841592d871dac8c5eaad33c18fc7937c41"
+    },
+    {
+      "path": "docs/v2/research-packages.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "b6a45afed365350ce695295c7e806bd838cf5bab6318ce0662d1102c12d93177"
+    },
+    {
+      "path": "docs/v2/okf-compatibility.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "015be564a888204a6b9fbc9462c60b21df4f28876965ab6e7d5b91b85f4ef735"
+    },
+    {
+      "path": "docs/v2/support.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "a191b3cc47be214566f17024eded00c5db1652c0a4751bd570278b28201f3804"
+    },
+    {
+      "path": "docs/v2/upgrade-from-v1.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "e04a2773bf9da568eabf5058d22567ecef59d2c25f86fef65a818fa1fb2c0fc1"
+    },
+    {
+      "path": "docs/v2/update-agentic-librarian.md",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "2e2fb04e6111797f456114ac617ea09cf43b5a280b5efb040da103cf226f2ebb"
+    },
+    {
+      "path": "rail/index.html",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d2273b8fb0f18067d48e250188e3f2cd23bbf56f7d7a56aa260527197d585b7c"
+    },
+    {
+      "path": "rail/rail.css",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "c3bfc6045a4301cdd1b7bc16177ea9260754edcb0a9e88865afc31ee23c11679"
+    },
+    {
+      "path": "rail/rail.js",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "83bfd2fb92de59efac64681ce8c4d52c6b51fd300375ca5773b446705954291b"
+    },
+    {
+      "path": "scripts/librarian/__init__.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "db39391d87f723da76fd0c0c5fbe2694e6d499eb66a2f88bc8e9d80d1c1375cf"
+    },
+    {
+      "path": "scripts/librarian/adoption.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "8c08ff1b7bdc09855dd9641251f85dae7db145be69bb244408352101d9243d35"
+    },
+    {
+      "path": "scripts/librarian/apply.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "c9d18f87201dc682d0a5c86e6cdbaa61d3fd15c638413c35615e0e045882fdcd"
+    },
+    {
+      "path": "scripts/librarian/capabilities.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "c2a7905bba9d9a240af76869f21e7a6fb92d813ecdbd8c9ee9ddaba78bf4651b"
+    },
+    {
+      "path": "scripts/librarian/cli.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "32178bd6067a04dfb8697ff357be960e726d6127bc2bed20c4df35f70032dd16"
+    },
+    {
+      "path": "scripts/librarian/collection_profiles.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "6d81ffe77f82e93f387216f4b53153c945d4ba6a848a21e1eea20e165b8032db"
+    },
+    {
+      "path": "scripts/librarian/contracts.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "7b623bbb94c5967ca2a217ea8958d8ffa62866e3f8bcdc4b5b0f50434f4cb134"
+    },
+    {
+      "path": "scripts/librarian/context_selection.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "96931e0fe5ea7234612118eb27d9ad331a696c088819a390edd24e6e85488a7b"
+    },
+    {
+      "path": "scripts/librarian/creation_handoff.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d64fdb003c74b29d438883da601b72e5c87553fdfdd2c203476f55429a85774d"
+    },
+    {
+      "path": "scripts/librarian/decisions.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "e375aa63be0c98cf7ed2d79a063ee4b5b339ce8b8e0005f643700439756d54d3"
+    },
+    {
+      "path": "scripts/librarian/expansion_packs.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "982ca9983b11c662095c9957768d1170d93bf78b8545921951285dbade8194b7"
+    },
+    {
+      "path": "scripts/librarian/git_backend.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "467942142fdf55500c6d725d175d28b1abe612e18d9fd5865da047da888085e6"
+    },
+    {
+      "path": "scripts/librarian/frontmatter.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "f02830685fe45a195b89217127c5acd33cccf3facedf58f373a7660003d5e969"
+    },
+    {
+      "path": "scripts/librarian/gardening.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "fbf88a77b926841b1ae725c1e5581777fc7f38db192c39b85b588f9714f4a73c"
+    },
+    {
+      "path": "scripts/librarian/logs.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "615867fac2fcfa6a6dc74a6f7eaf1ad6710ed09f916aee887b8d9f5a2dab495c"
+    },
+    {
+      "path": "scripts/librarian/learning.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "df22c7aeb0bb92065c916e29bddf8b14ba9ed0fb3c21acf3d38be2c84d93d6d0"
+    },
+    {
+      "path": "scripts/librarian/knowledge_systems.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "e81604f98a35e4d4dd4a69a6008149d197f2ca7aec1279239ffe654b690538ec"
+    },
+    {
+      "path": "scripts/librarian/knowledge_index.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "177477111e3fd9789ab3115384825075364f5fd262104dae8310a1a3fd255eed"
+    },
+    {
+      "path": "scripts/librarian/knowledge_activity.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "95c68770191bff0e7ebaedf41cf2ffe0fa99c32b323665e28b337cfa7fe494b1"
+    },
+    {
+      "path": "scripts/librarian/knowledge_practice.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "144eb17a8875d7e994ffce9cc1aae4f5c7fe0fa3553a404b7add257734b4eeb0"
+    },
+    {
+      "path": "scripts/librarian/journeys.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "54d12de0ca4b0e63c3e7e001da2e24d0e4fc9d1652b461fa947e9ec9e8046340"
+    },
+    {
+      "path": "scripts/librarian/layout.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "0bdce1f8b2ade230994fa1e6c4dc61515a890579c0f124d6a7c1ab113f71fdbf"
+    },
+    {
+      "path": "scripts/librarian/memory.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "a8955ceb70054bc7b1d6e257b38109a893a7ca4639c830527dd1851322f833a7"
+    },
+    {
+      "path": "scripts/librarian/knowledge.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d119931c9cd2e6ff4687475a0196b331e9cdacde4c1661f76bc232e8aa322a7f"
+    },
+    {
+      "path": "scripts/librarian/memory_readiness.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "27178bf97e1147ce605f3ce33362598a3268465b2b26a94e0920ca69e01c5892"
+    },
+    {
+      "path": "scripts/librarian/molecular.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "78997496c3f1f2f6e58d3469212fb38b70a5d719dd0d30b13da5723c90646fc1"
+    },
+    {
+      "path": "scripts/librarian/okf.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "bf95e1b3d9befcba45c0cadb80945397b1c89a3fd260dab3cea37c5d63bf8d12"
+    },
+    {
+      "path": "scripts/librarian/obsidian_surface.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "1923ca673b8b9da8035ec775387d557f7cdaf4b8064a3b2c46d332e4a8946786"
+    },
+    {
+      "path": "scripts/librarian/paths.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "79a1f16a8a1fa18b0a90c18c457ee2b2e5308c18814112710d66b3e0aed8d1a0"
+    },
+    {
+      "path": "scripts/librarian/preflight.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "a2dc45879c71c0e6268d409fb2d33d03140a40c7c00fdb3c0f8bfcaea96b3f00"
+    },
+    {
+      "path": "scripts/librarian/product_update.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "81e969927249bd7e3b8c801c1170c5ff3aebfe6c9089c4614c7861c8a489d0dc"
+    },
+    {
+      "path": "scripts/librarian/update_runtime.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "65f07fe078b17dee58746b65484b05dfde4a6aa878566cd9feb2d8a2688cd5d7"
+    },
+    {
+      "path": "scripts/librarian/vault_snapshot.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "8628ad55f8c75596dc3d474dd9cdcbe36a7a4eb7836f6ea0dee9a26afb661f75"
+    },
+    {
+      "path": "scripts/librarian/librarian_component.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "507723a7eb6d6f0d7dd4ed9575b0f9f97b812674b1d9ced10271730a67cea35f"
+    },
+    {
+      "path": "scripts/librarian/profile.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "e029d3f73208df9c3e3bb636cbb97343da7c7a886983677d180ab85fb32f1ad0"
+    },
+    {
+      "path": "scripts/librarian/proposals.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "a34f5923c0608887f36956e8c997bc22bfcd67f53d8b681590baee6eb8a3b136"
+    },
+    {
+      "path": "scripts/librarian/research_evidence.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "2b13795075dae2f9e8e06ebe5b617448755c1e831bae7901dacfd413618afefa"
+    },
+    {
+      "path": "scripts/librarian/revisions.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "2956806a19e70c85e4827044d778cc0c9cd6be680535494b67c2d9ce9270dc4f"
+    },
+    {
+      "path": "scripts/librarian/rail.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "5c98b016b97ae131f044db78aa1e2bea45da6604e25d8fa7e45e576b8777dd85"
+    },
+    {
+      "path": "scripts/librarian/rail_server.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "5537fde53782b7b41556b8e9f7d6975c3cb18a7d7e3985afe2309e878c42fbd6"
+    },
+    {
+      "path": "scripts/librarian/review.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "daaab6f3da6b64ad33f92fb523be1acb4b6764d19c553145bec213851bb47b78"
+    },
+    {
+      "path": "scripts/librarian/review_projection.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "76504c8700d1c61d70b6b3c499d303d62f19988239dbff762021ed903141ee51"
+    },
+    {
+      "path": "scripts/librarian/runs.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "b04b065dc5592ae1cd01ae16900a42f51d3f9e153f4c53c5f4c4b39984abe1b7"
+    },
+    {
+      "path": "scripts/librarian/settings.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "6872e07bd9ba56945cfd71b6a8630a33056742df49143e9a5815e363f65484ce"
+    },
+    {
+      "path": "scripts/librarian/templates.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "9ff379d40c1bac20b4165b660fdfb544e51f844cf608f6c308b1d730bcd114dc"
+    },
+    {
+      "path": "scripts/librarian/sources.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "4c52b4d78346fa6f3894ebd20814385add7c1bd39161f656cbf51d9dc1586001"
+    },
+    {
+      "path": "scripts/librarian/status.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "f1a5cc35857ac556dda73c2d3c10fdb43e4450b9f562094a4927575e69b3739c"
+    },
+    {
+      "path": "scripts/librarian/storage.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "21a04814bd66cd085ac51fb1ef9b15bdde3ffd375863ac390ffe3651c8d425ce"
+    },
+    {
+      "path": "scripts/librarian/support.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "6fae0e17cff5ac7c77f9f3d5528ea325c166982a1f2e1e8b6302ed4eee436dbc"
+    },
+    {
+      "path": "scripts/librarian/transactions.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "ae389b971d65b94f4004cf5bec2af26077fcde0d8fdd1c6d32c992bb55720762"
+    },
+    {
+      "path": "scripts/librarian/verification.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "9f6bf91c8d95033d40fb67b06f60886653ebd36cced956110b380904bd16b378"
+    },
+    {
+      "path": "scripts/librarian/undo.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "50e08103bcfcd6610a7f1c75620b00b3dccb690102175bfded3487088f3fd71d"
+    },
+    {
+      "path": "scripts/librarian/upgrade.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "2d0ecf3a2258fc55b9b51ed68cb6908e69d55a6f028fbe893e1c9f02800f0679"
+    },
+    {
+      "path": "scripts/librarian/upgrade_resolution.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "4ffc5cc41fb97ff70b0629761bbfeedd4834f75cdd3eafd8c4bce5b436a36ceb"
+    },
+    {
+      "path": "scripts/wanderloots_expansions/QUALIFIED_SOURCE.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "2fa7875e2fbe33a48c543c5904779039de48049725b8c0f365d7677f43756fad"
+    },
+    {
+      "path": "scripts/wanderloots_expansions/__init__.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "6629e077d41dfd1517678cf7cf2205d5d0b0fd6cf8f0e80882f5802442e2493b"
+    },
+    {
+      "path": "scripts/wanderloots_expansions/adapters.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d0b9d9d2769bf0e6172871b3787ce0ed404632b4d99ed617c3a60b9c0699be5d"
+    },
+    {
+      "path": "scripts/wanderloots_expansions/api.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "f8f9743ad5c31a74a12d1dc0ef066369d801d756c1acd3a94f3c1f6f2a442074"
+    },
+    {
+      "path": "scripts/wanderloots_expansions/cli.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d11d4e8b3ba29f87ffdb229c8b6ef4f33a9fb010e5aa0e989363792008772b84"
+    },
+    {
+      "path": "scripts/wanderloots_expansions/digests.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "7f29293d67fdbaf0dc91cdc0823cee8129e13e4a21cd4b8fda6869b159109bc2"
+    },
+    {
+      "path": "scripts/wanderloots_expansions/index.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d16c5418bbaa20d06b39f0b45e0faa87adf1dcb557d3328770b5fff046c2a233"
+    },
+    {
+      "path": "scripts/wanderloots_expansions/kernel.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "b869219615e0586edb7f1050f72fb495ef441ab67e56540be7ba8608ee39539b"
+    },
+    {
+      "path": "scripts/wanderloots_expansions/materialize.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "6b1c5a8eae7d7792889af6493636af7382e89f78abf636efe68856fe2a76a54e"
+    },
+    {
+      "path": "scripts/wanderloots_expansions/models.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "c029df2b02250f68a8fe0de9f25088d91d27358118c851d6a1f68d8c29647d85"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/QUALIFIED_SOURCE.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d79a302f67c1779bebe7f04e679428cd9224e3f1674fb37a56e8e05360fe2889"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/requirements.txt",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "c53d6c559a50bb2913dfbf5dc53a8114090e682db5776ea3e561cf98a465c432"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/runtime-lock.json",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "e7f050ce6ea59227c82d37ed745f57f97b2dc14baa3b6c06a9073523d53af117"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/__init__.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "59cc90fd49b526238bee92cc3742479f674af6793d7ff6a39bb8a507a4102ecb"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/archive.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "9351fa3dd4ec50e0432fa83b04078a05320dc1b1820ecfb1a818905d173f1efd"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/canonical.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "8f01ad17c7afbd44feabb742e28047ba0b667499799bbabe357b445b231a4e81"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/channel.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "c4c1b8eaf3348adca325ab2297727a87f4c427490be5729d45e3dc4b8adb4f81"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/client.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "401a94ffeda8e084d1d4c5dd5a7abb60f5a22887b31b36c32305a4ba2406af5e"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/crypto.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "d0e81e5ca4bbefa7a3dabcbb335dcfbc19955f51fb174a5e943f37ece5ee9b89"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/errors.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "fdad6d31adf7aa32f99dd89e9765427039d1fba2e1128caf3dcd1b6261557d0f"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/models.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "fe5858c7d99527f0daac814fb3a8b48ccfce7a0d1434a764be7972afda581d60"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/transport.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "b67f11956aacd279157d7bc3ee6b6995ed87bc4c2c11ccfa72d3e39d0d510703"
+    },
+    {
+      "path": "scripts/wanderloots_release_bridge/validation.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "1e120d9459ba75ed5139ff0bbebd2f9d095ad85c93bac3a65da9f25cc85feeb8"
+    },
+    {
+      "path": "scripts/librarian_rail.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "48abbbd900a5ca9ad49f9e412463fa26a333278656a10d4ae9067cec8bc667fd"
+    },
+    {
+      "path": "scripts/upgrade_existing_llm_wiki.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "a41044c0831bc82df585449d773d2d4990f9069a237854d8cb1e7ef5a0e7466c"
+    },
+    {
+      "path": "scripts/librarian_tool.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "603362da35c1df4e31c93cfdd942aa0bebe684af0bb66cce8ffcc7a48b2825a2"
+    },
+    {
+      "path": "scripts/wiki_tool.py",
+      "classification": "kit_owned",
+      "merge_policy": "replace_if_pristine",
+      "sha256": "245a2e5412baf9ab18ae99625306d9b3a87c33e472b62f271bbbc5a99d373a8f"
+    },
+    {
+      "path": "_templates/concept-note.md",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "_templates/comparison-note.md",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "_templates/entity-note.md",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "_templates/guide-note.md",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "_templates/log-note.md",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "_templates/project-note.md",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "_templates/source-note.md",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "_templates/topic-note.md",
+      "classification": "user_owned",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "Review/Inbox",
+      "classification": "generated",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "Review/Working",
+      "classification": "generated",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": "Review/Resolved",
+      "classification": "generated",
+      "merge_policy": "regenerate",
+      "sha256": null
+    },
+    {
+      "path": ".wanderloots-llm-wiki/durable",
+      "classification": "generated_durable",
+      "merge_policy": "preserve",
+      "sha256": null
+    },
+    {
+      "path": ".wanderloots-llm-wiki/runtime",
+      "classification": "transient",
+      "merge_policy": "ignore",
+      "sha256": null
+    }
+  ]
+}

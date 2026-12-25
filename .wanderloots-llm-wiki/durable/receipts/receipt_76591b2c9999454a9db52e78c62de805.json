@@ -1,0 +1,79 @@
+{
+  "affected_paths": [],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": null,
+  "content_sha256": "9f34280c6d1ee215520dabf8f8a640827b7d9b48af9f2e89628e48eb71fd8f25",
+  "finished_at": "2026-12-24T23:13:46Z",
+  "git": null,
+  "human_edit": null,
+  "invoker": {
+    "agent": "unknown",
+    "integration": "generic",
+    "model": "unknown",
+    "provider": "unknown"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "unknown",
+    "provider_status": "unknown",
+    "reason": "routine_operation",
+    "scope_hint": {
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": null,
+  "policy_version": "1.0.0",
+  "proposal_id": null,
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "DUPLICATE_SOURCE",
+    "SOURCE_NEW",
+    "SOURCE_UNCHANGED"
+  ],
+  "reason_details": [
+    {
+      "code": "DUPLICATE_SOURCE",
+      "message": "The same source content is already known under another locator.",
+      "severity": "info"
+    },
+    {
+      "code": "SOURCE_NEW",
+      "message": "A new Raw source is ready for librarian synthesis.",
+      "severity": "info"
+    },
+    {
+      "code": "SOURCE_UNCHANGED",
+      "message": "The source content is unchanged; no synthesis was needed.",
+      "severity": "info"
+    }
+  ],
+  "receipt_id": "receipt_76591b2c9999454a9db52e78c62de805",
+  "run_id": "run_59a3ce2186ef42a89ae0226a3e1d3c47",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-24T23:13:46Z",
+  "transaction": {
+    "allowlisted_paths": [],
+    "base_hashes": {},
+    "completed_side_effects": [],
+    "phase": "finalized",
+    "transaction_id": "txn_7763002377f94cb9834d8d08696969b0"
+  },
+  "trigger": "manual",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "continue"
+}

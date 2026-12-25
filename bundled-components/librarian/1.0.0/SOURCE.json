@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0.0",
+  "source_repository": "wanderloots-agent-expansions",
+  "source_commit": "229310b3c87c623a0846e56c268b0ec4de34ff53",
+  "handoff_commit": "9635401dc5a5795c4aa3b88c12e679942988c894",
+  "component_id": "wanderloots.hermes.librarian",
+  "component_version": "1.0.0",
+  "artifact_sha256": "09155776c8fdd174b8cf37d0c84d6f5948a3e8d81030a182157bd3b7125ff9cf"
+}

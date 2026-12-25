@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-memory-ack-1.0.0.json",
+  "title": "Librarian Native Memory Acknowledgement",
+  "type": "object",
+  "required": [
+    "kit_version",
+    "schema_version",
+    "protocol_version",
+    "policy_version",
+    "episode_id",
+    "source_receipt_id",
+    "episode_content_sha256",
+    "status",
+    "acknowledged_at",
+    "ack_receipt_id",
+    "idempotency_key",
+    "content_sha256"
+  ],
+  "properties": {
+    "kit_version": {"type": "string"},
+    "schema_version": {"type": "string"},
+    "protocol_version": {"type": "string"},
+    "policy_version": {"type": "string"},
+    "episode_id": {"type": "string", "minLength": 12},
+    "source_receipt_id": {"type": "string", "minLength": 12},
+    "episode_content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "status": {
+      "enum": [
+        "requested",
+        "confirmed",
+        "failed",
+        "skipped_duplicate",
+        "unknown"
+      ]
+    },
+    "provider": {"type": ["string", "null"]},
+    "provider_ref": {"type": ["string", "null"]},
+    "acknowledged_at": {"type": "string", "format": "date-time"},
+    "ack_receipt_id": {"type": "string", "minLength": 12},
+    "idempotency_key": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "additionalProperties": true
+}

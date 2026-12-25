@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-event-1.0.0.json",
+  "title": "Librarian Event",
+  "type": "object",
+  "required": ["event_id", "run_id", "sequence", "state", "at", "reason_codes", "reason_details"],
+  "properties": {
+    "event_id": {"type": "string", "minLength": 12},
+    "run_id": {"type": "string", "minLength": 12},
+    "sequence": {"type": "integer", "minimum": 1},
+    "state": {
+      "enum": [
+        "discovered",
+        "proposing",
+        "proposed",
+        "validating",
+        "awaiting_review",
+        "applying",
+        "held",
+        "applied",
+        "rejected",
+        "deferred",
+        "failed"
+      ]
+    },
+    "at": {"type": "string", "format": "date-time"},
+    "reason_codes": {"type": "array", "items": {"type": "string"}},
+    "reason_details": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "severity", "message"],
+        "properties": {
+          "code": {"type": "string"},
+          "severity": {"type": "string"},
+          "message": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "message": {"type": "string"},
+    "payload": {"type": "object"},
+    "previous_event_sha256": {"type": ["string", "null"]},
+    "content_sha256": {"type": "string"}
+  },
+  "additionalProperties": true
+}

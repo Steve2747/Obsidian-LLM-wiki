@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-research-package-1.0.0.json",
+  "title": "Grounded Research Package",
+  "type": "object",
+  "required": ["schema_version", "package_version", "report", "review", "scope", "claims", "sources", "evidence", "completion"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "package_version": {"type": "string", "minLength": 1},
+    "report": {
+      "type": "object",
+      "required": ["report_id", "path"],
+      "properties": {
+        "report_id": {"type": "string", "minLength": 1},
+        "path": {"type": "string", "pattern": "^Raw/reports/.+\\.md$"},
+        "title": {"type": "string"},
+        "generated_by": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "review": {
+      "type": "object",
+      "required": ["mode"],
+      "properties": {
+        "mode": {"enum": ["same_agent", "subagent", "separate_agent", "separate_profile", "none"]},
+        "reviewer": {"type": ["string", "null"]},
+        "status": {"enum": ["not_requested", "pending", "completed"]},
+        "findings": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "scope": {"type": "object"},
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["claim_id", "statement", "claim_type", "confidence", "evidence_refs"],
+        "properties": {
+          "claim_id": {"type": "string", "minLength": 1},
+          "statement": {"type": "string", "minLength": 1},
+          "claim_type": {"enum": ["factual", "inference", "editorial"]},
+          "confidence": {"enum": ["low", "medium", "high"]},
+          "evidence_refs": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "qualifier": {"type": ["string", "null"]}
+        },
+        "allOf": [{"if": {"properties": {"claim_type": {"enum": ["factual", "inference"]}}, "required": ["claim_type"]}, "then": {"properties": {"evidence_refs": {"minItems": 1}}}}],
+        "additionalProperties": true
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["source_ref"],
+        "properties": {
+          "source_ref": {"type": "string", "pattern": "^Raw/"},
+          "title": {"type": "string"},
+          "locator": {"type": ["string", "null"]},
+          "source_type": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["evidence_id", "source_ref", "exact_excerpt", "relation", "used_by_claims", "verification_status"],
+        "properties": {
+          "evidence_id": {"type": "string", "minLength": 1},
+          "source_ref": {"type": "string", "pattern": "^Raw/"},
+          "exact_excerpt": {"type": "string", "minLength": 1, "maxLength": 2000},
+          "anchor": {"type": ["string", "null"]},
+          "relation": {"enum": ["supports", "qualifies", "contradicts"]},
+          "used_by_claims": {"type": "array", "minItems": 1, "items": {"type": "string"}, "uniqueItems": true},
+          "verification_status": {"const": "researcher_captured"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "completion": {
+      "type": "object",
+      "required": ["status", "unresolved_items"],
+      "properties": {
+        "status": {"enum": ["complete", "partial"]},
+        "unresolved_items": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}
+

@@ -1,0 +1,66 @@
+{
+  "affected_paths": [],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_847150ff88cf027137a9",
+  "content_sha256": "387298bca17c17030cfadba574ac6e0a28e66d8b1fd1b35c039ba2dc79763c87",
+  "finished_at": "2026-12-18T00:37:07Z",
+  "git": null,
+  "human_edit": null,
+  "invoker": {
+    "agent": "human-review",
+    "integration": "browser-rail",
+    "model": "none"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "unknown",
+    "provider_status": "unknown",
+    "reason": "routine_operation",
+    "scope_hint": {
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": null,
+  "policy_version": "1.0.0",
+  "proposal_id": null,
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "VALIDATION_FAILED"
+  ],
+  "reason_details": [
+    {
+      "code": "VALIDATION_FAILED",
+      "message": "The proposal did not satisfy the deterministic validation contract.",
+      "severity": "error"
+    }
+  ],
+  "receipt_id": "receipt_3c2e66c5bc3f4a4791db09ebfc925521",
+  "run_id": "run_0c0e3040113248c89beb5a22a4d307bd",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:37:05Z",
+  "transaction": {
+    "allowlisted_paths": [],
+    "base_hashes": {},
+    "completed_side_effects": [],
+    "phase": "finalized",
+    "transaction_id": "txn_c6617fa7d96e4b2c84e12122ca6cd7d2"
+  },
+  "trigger": "rail",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "failed"
+}

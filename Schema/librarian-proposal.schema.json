@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-proposal-1.0.0.json",
+  "title": "Librarian Proposal",
+  "type": "object",
+  "required": [
+    "kit_version",
+    "schema_version",
+    "protocol_version",
+    "policy_version",
+    "proposal_id",
+    "run_id",
+    "created_at",
+    "mode",
+    "review_domain",
+    "base_targets",
+    "changes",
+    "reason_codes"
+  ],
+  "properties": {
+    "kit_version": {"type": "string"},
+    "schema_version": {"type": "string"},
+    "protocol_version": {"type": "string"},
+    "policy_version": {"type": "string"},
+    "proposal_id": {"type": "string", "minLength": 12},
+    "run_id": {"type": "string", "minLength": 12},
+    "created_at": {"type": "string", "format": "date-time"},
+    "mode": {"enum": ["automatic", "review-first"]},
+    "review_domain": {"enum": ["wiki", "molecular_zettelkasten"]},
+    "goal": {"type": "string"},
+    "base_targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256"],
+        "properties": {
+          "path": {"type": "string"},
+          "sha256": {"type": ["string", "null"]}
+        },
+        "additionalProperties": true
+      }
+    },
+    "changes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["operation", "path"],
+        "properties": {
+          "operation": {"enum": ["create", "replace", "delete", "move"]},
+          "path": {"type": "string"},
+          "to": {"type": "string"},
+          "content": {"type": "string"},
+          "template_ref": {"type": "string", "pattern": "^_templates/"},
+          "content_sha256": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "reason_codes": {"type": "array", "items": {"type": "string"}},
+    "source_refs": {"type": "array", "items": {"type": "string"}},
+    "dependencies": {"type": "array", "items": {"type": "string"}},
+    "semantic_contract_version": {"type": "string"},
+    "epistemic": {"type": "object"},
+    "recall_cue": {"type": "object"},
+    "contradiction": {"type": "object"},
+    "overlap_candidates": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^Wiki/"}
+    },
+    "model_provider": {"type": ["string", "null"]},
+    "model_usage": {"type": ["object", "null"]},
+    "model_egress": {"type": ["object", "null"]},
+    "gardening": {
+      "type": ["object", "null"],
+      "properties": {
+        "request_id": {"type": "string"},
+        "target": {"type": "string", "pattern": "^Wiki/"},
+        "candidate_paths": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^Wiki/"}
+        },
+        "mode": {"enum": ["connect", "grow", "consolidate", "archive"]},
+        "batch_manifest_id": {"type": ["string", "null"]},
+        "batch_child_id": {"type": ["string", "null"]},
+        "batch_position": {"type": ["integer", "null"], "minimum": 1},
+        "batch_total": {"type": ["integer", "null"], "minimum": 1}
+      },
+      "additionalProperties": false
+    },
+    "agent": {"type": "object"},
+    "molecular": {"type": ["object", "null"]},
+    "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "additionalProperties": true
+}

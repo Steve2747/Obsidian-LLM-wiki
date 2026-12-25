@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "format": "Open Knowledge Format",
+  "okf_version": "0.2",
+  "direction": "export-only",
+  "include_raw_bodies_by_default": false,
+  "fields": {
+    "type": "type",
+    "title": "title",
+    "summary": "description",
+    "sources": "sources[].resource",
+    "generated": "generated",
+    "verified": "verified",
+    "status": "status",
+    "stale_after": "stale_after"
+  },
+  "extensions": {
+    "origin": "x-llm-wiki-origin",
+    "topics": "x-llm-wiki-topics",
+    "status_original": "x-llm-wiki-status",
+    "author": "x-llm-wiki-author"
+  },
+  "status_mapping": {
+    "seed": "draft",
+    "needs_review": "draft",
+    "active": "stable",
+    "canonical": "stable",
+    "stale": "deprecated"
+  }
+}

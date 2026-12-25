@@ -1,0 +1,233 @@
+filters:
+  and:
+    - file.ext == "md"
+    - or:
+        - file.inFolder("Raw")
+        - file.inFolder("Review")
+        - file.inFolder("Wiki")
+formulas:
+  layer: if(file.inFolder("Raw"), "🟤 Bronze · Raw", if(file.inFolder("Review"), "⚪ Silver · Review", "🟡 Gold · Wiki"))
+  needs_you: if(review_status == "awaiting_review" || review_status == "stale" || review_status == "failed", "Needs you", "")
+  why: if(priority == "critical", "Critical · ", if(priority == "high", "High · ", if(priority == "low", "Low · ", ""))) + if(case_type == "contradiction", "Contradiction", if(case_type == "upgrade_collision", "Upgrade choice", if(case_type == "learning_proposal", "Learning proposal", if(case_type == "molecular_atom", "Atom candidate", if(case_type == "molecular_molecule", "Molecule candidate", if(case_type == "molecular_alloy", "Alloy candidate", if(case_type == "molecular_connection", "Connection candidate", if(case_type == "molecular_orphan", "Connection needed", "Wiki proposal"))))))))
+properties:
+  formula.layer:
+    displayName: Layer
+  formula.needs_you:
+    displayName: Attention
+  formula.why:
+    displayName: Why
+  file.name:
+    displayName: Note
+  review_status:
+    displayName: Review status
+  case_type:
+    displayName: Case type
+  priority:
+    displayName: Priority
+  target:
+    displayName: Target
+  review_action:
+    displayName: Decision
+  review_feedback:
+    displayName: Feedback
+  origin:
+    displayName: Origin
+  file.ctime:
+    displayName: Created
+  file.mtime:
+    displayName: Last edited
+views:
+  - type: table
+    name: Raw
+    filters:
+      and:
+        - file.inFolder("Raw")
+        - file.basename != "index"
+    order:
+      - file.name
+      - origin
+      - file.mtime
+  - type: table
+    name: Review
+    filters:
+      and:
+        - file.inFolder("Review/Inbox")
+        - review_domain == "wiki"
+    order:
+      - file.name
+      - formula.why
+      - review_action
+      - file.mtime
+  - type: table
+    name: Wiki
+    filters:
+      and:
+        - file.inFolder("Wiki")
+        - file.basename != "index"
+        - file.basename != "log"
+        - '!file.inFolder("Wiki/Molecular-Zettelkasten")'
+        - '!file.inFolder("Wiki/Zettelkasten")'
+        - type != "Atom"
+        - type != "Molecule"
+        - type != "Alloy"
+    order:
+      - file.name
+      - origin
+      - status
+      - file.mtime
+  - type: table
+    name: Needs you
+    filters:
+      and:
+        - file.inFolder("Review/Inbox")
+        - review_domain == "wiki"
+        - or:
+            - review_status == "awaiting_review"
+            - review_status == "stale"
+            - review_status == "failed"
+    order:
+      - file.name
+      - formula.why
+      - review_action
+      - file.mtime
+  - type: table
+    name: Review audit
+    filters:
+      and:
+        - file.inFolder("Review/Inbox")
+        - review_domain == "wiki"
+    order:
+      - formula.layer
+      - file.name
+      - review_status
+      - case_type
+      - priority
+      - target
+      - review_action
+      - review_feedback
+      - reason_codes
+      - case_id
+  - type: table
+    name: Contradictions
+    filters:
+      and:
+        - file.inFolder("Review/Inbox")
+        - review_domain == "wiki"
+        - case_type == "contradiction"
+    order:
+      - file.name
+      - review_action
+      - priority
+      - file.mtime
+  - type: table
+    name: Migration
+    filters:
+      and:
+        - file.inFolder("Review/Inbox")
+        - review_domain == "wiki"
+        - case_type == "upgrade_collision"
+    order:
+      - target
+      - formula.why
+      - review_action
+      - file.mtime
+  - type: table
+    name: Deferred
+    filters:
+      and:
+        - file.inFolder("Review/Inbox")
+        - review_domain == "wiki"
+        - review_status == "deferred"
+    order:
+      - file.name
+      - case_type
+      - target
+      - file.mtime
+      - review_action
+  - type: table
+    name: Recently updated
+    filters:
+      and:
+        - file.inFolder("Wiki")
+        - file.basename != "index"
+        - file.basename != "log"
+        - '!file.inFolder("Wiki/Molecular-Zettelkasten")'
+        - '!file.inFolder("Wiki/Zettelkasten")'
+        - type != "Atom"
+        - type != "Molecule"
+        - type != "Alloy"
+    order:
+      - file.name
+      - origin
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 25
+  - type: table
+    name: Human origin
+    filters:
+      and:
+        - file.inFolder("Wiki")
+        - origin == "human"
+        - '!file.inFolder("Wiki/Molecular-Zettelkasten")'
+        - '!file.inFolder("Wiki/Zettelkasten")'
+        - type != "Atom"
+        - type != "Molecule"
+        - type != "Alloy"
+    order:
+      - file.name
+      - file.mtime
+      - status
+  - type: table
+    name: AI origin
+    filters:
+      and:
+        - file.inFolder("Wiki")
+        - origin == "ai"
+        - '!file.inFolder("Wiki/Molecular-Zettelkasten")'
+        - '!file.inFolder("Wiki/Zettelkasten")'
+        - type != "Atom"
+        - type != "Molecule"
+        - type != "Alloy"
+    order:
+      - file.name
+      - file.mtime
+      - status
+  - type: table
+    name: Mixed origin
+    filters:
+      and:
+        - file.inFolder("Wiki")
+        - origin == "mixed"
+        - '!file.inFolder("Wiki/Molecular-Zettelkasten")'
+        - '!file.inFolder("Wiki/Zettelkasten")'
+        - type != "Atom"
+        - type != "Molecule"
+        - type != "Alloy"
+    order:
+      - file.name
+      - file.mtime
+      - status
+  - type: table
+    name: External origin
+    filters:
+      and:
+        - file.inFolder("Raw") || file.inFolder("Wiki")
+        - origin == "external"
+    order:
+      - file.name
+      - file.folder
+      - file.mtime
+  - type: table
+    name: Learning candidates
+    filters:
+      and:
+        - file.inFolder("Review/Inbox")
+        - review_domain == "wiki"
+        - case_type == "learning_proposal"
+    order:
+      - file.name
+      - priority
+      - target
+      - review_status

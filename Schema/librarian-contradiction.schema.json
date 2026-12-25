@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-contradiction-1.0.0.json",
+  "title": "Librarian Contradiction Payload",
+  "type": "object",
+  "required": ["conflict_type", "claims", "affected_notes", "resolution_choices"],
+  "properties": {
+    "conflict_type": {
+      "enum": ["direct", "temporal_change", "scope_mismatch", "source_disagreement", "possible_false_positive"]
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["text", "source", "anchor", "source_sha256"],
+        "properties": {
+          "text": {"type": "string"},
+          "source": {"type": "string"},
+          "anchor": {"type": "string"},
+          "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "affected_notes": {"type": "array", "items": {"type": "string"}},
+    "likely_explanations": {"type": "array", "items": {"type": "string"}},
+    "recommended_resolution": {"type": "string"},
+    "resolution_choices": {"type": "array", "items": {"type": "string"}},
+    "resulting_proposal_id": {"type": ["string", "null"]}
+  },
+  "additionalProperties": true
+}

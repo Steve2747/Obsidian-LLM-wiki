@@ -1,0 +1,2265 @@
+{
+  "base_dir": "upgrade/v1-base",
+  "baseline": {
+    "unknown_paths_preserved": true,
+    "wiki": []
+  },
+  "collisions": [],
+  "content_sha256": "3b5e02e2bdf36da898c01b15019a2013d1cdbc00b7b52d0c538e3c28328b5d6e",
+  "created_at": "2026-12-17T18:43:55Z",
+  "dry_run": false,
+  "edge_id": "llm-wiki-1.0.0-to-2.1.1",
+  "from_manifest": "Schema/kit-manifests/v1.json",
+  "from_manifest_sha256": "275fa5465c7acd14d232e9c4cb8ae15eae9111bd546facc75994f3627a7c6429",
+  "from_version": "1.0.0",
+  "legacy_review_material": [],
+  "molecular_zettelkasten": {
+    "activation_required": false,
+    "discovered_roots": [],
+    "enabled_after_upgrade": false,
+    "notes_moved": false,
+    "notes_rewritten": false,
+    "recommended_root": "Wiki/Molecular-Zettelkasten",
+    "root_resolution": "new_install_default"
+  },
+  "operations": [
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/knowledge-adviser/SKILL.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "3d40705936bca4161cb233dd95d3cb44f31bbd6453da944e054e579a80fa163b"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-garden/SKILL.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "2d80f448c9012064108ca93b65002f8e82d04679913da2bc2fe6f5a450d56be7"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-ingest/SKILL.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "183f6cbf5fdbaa435e92c303ee7cc29ed08432f71a55ffc47581555d086fcfef"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-librarian/SKILL.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9d126771d75f8120366df74a4bfad35f91fa226a88050981927f4fd91bf55030"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-librarian/agents/openai.yaml",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9277d71a3bb14dfb922a218d8c464af8952256b5d7a512d425e6a2532c6c544c"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-librarian/references/legacy-recovery.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "1bc688b29605726ed61e0cc05b54d54e675edde1cddd2fc2d388c6175fe3c4a8"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-librarian/references/memory-and-learning.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "916e5dc5cc8f4d4bc1cbfb52c8e289b4e6412a224e8a4b71f248f1c7f4effe54"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-librarian/references/requested-revision.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c2eaf3cbb18d24771f62f8634fb3a5c532292a50de9efb685b96f76cc64fdff9"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-librarian/references/research-package.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "e70aeaffe91d9f777032d6681231b66bfd8f8d261b28b50d90279ebf7ca59573"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-librarian/references/upgrade.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "110680d78225678627091a91fbc9950bed4fd1dfb561ff4674a2f3b8955c9569"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-lint/SKILL.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "52a3eaf1f53e8b14aa358d4f0e2c2456b0fc8bae400822a022473d5ed15d561d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-maintain/SKILL.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "068ad3740436507d8c62788a552a28084f874f9b1b36702c82fd6a31fd663343"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".agents/skills/llm-wiki-query/SKILL.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c3bd2a55958b7f2e51e66b78787333a4caf9a78121cff23885002d0e38d5ede9"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".githooks/pre-commit",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "2bf7a56c1832618c5a6c43327efcd43d1aa20fb813429aac0305e500480e5794"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".gitignore",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ed068376c349e8d4060907213d06d50384804ba67e2b095de5eb18bc8c77e66c"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".hermes/plugins/agentic-librarian/README.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "7fece06d7165aec68b2bfb1acd2e201440311813b833459b75f26df1c1247de2"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".hermes/plugins/agentic-librarian/__init__.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "67bbd02b2aa042acfa21bbbad60d6ec5600ab3505d86b45aa683d0d0e76a90fb"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".hermes/plugins/agentic-librarian/plugin.yaml",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9f3b248a826ea5a5b9cc48e430e93e7d19237c660be08df16db206af4e8922c6"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".hermes/plugins/agentic-librarian/schemas.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "09ebb6e37ba6f7585d21679d4e6b2ba4385921d13606b76fcf13d5ae8c671055"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".hermes/plugins/agentic-librarian/skills/agentic-librarian/SKILL.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9102f43732bbddc3a3211475fd16b844d85c9e7a0bdecbbde29408197d746dc2"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".hermes/plugins/agentic-librarian/tools.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "50010cab27ed3bdb31cd33d861af5a1e24acf6424a9ffaa1b1fe6a6db6ba3df6"
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": ".obsidian/app.json",
+      "prior_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "reason": "existing user-owned path",
+      "result_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": ".obsidian/appearance.json",
+      "prior_sha256": "a5f9b276bc28dfabf018b0cb53044b65c5e099585af766a66d495919675822bd",
+      "reason": "existing user-owned path",
+      "result_sha256": "a5f9b276bc28dfabf018b0cb53044b65c5e099585af766a66d495919675822bd"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".obsidian/snippets/agentic-librarian-clean-file-explorer.css",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "f2e180ecb052d99edd948a5e098ce48372ad587fe7ec81e204a5c9203382a2e2"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".obsidian/templates.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "80b113f3afa902f456ff2f103bad141cabee906c4d8d4601337eed0c15c38a2d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".wanderloots-llm-wiki/.gitignore",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "fdcd0183a4babd894e7cce83ec87bd24f385c424cc83571009ed07ab34722d9f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".wanderloots-llm-wiki/bootstrap/README.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "d46c1ada9c218634735ec9a14d0d0a3d9998bcd1d08f015f15678af080526888"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": ".wanderloots-llm-wiki/bootstrap/layout.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b92ecb0033e0678d27af723a2ff5015554e0daec77aa4da724c1f9cc5263662e"
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated_durable",
+      "path": ".wanderloots-llm-wiki/durable",
+      "prior_sha256": null,
+      "reason": "canonical generated ledger state",
+      "result_sha256": null
+    },
+    {
+      "action": "skip",
+      "case_id": null,
+      "classification": "transient",
+      "path": ".wanderloots-llm-wiki/runtime",
+      "prior_sha256": null,
+      "reason": "runtime-owned or disposable path",
+      "result_sha256": null
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "AGENTS.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "23866214d5394b53a895cbc4a5c7b7de42409f0c53302fa940cc63555268575f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Canvases/v2/LLM Wiki v2 - Architecture.canvas",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "d63c60dd33e2a910c21ca2ee68e0058f7deaf4d71d53c756424263f4c0842df7"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Canvases/v2/LLM Wiki v2 - Librarian Run and Review.canvas",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "5e5c5cddb69adbe4106b29ba1e012c308210c61420d92dbd560199609b2b9563"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Canvases/v2/LLM Wiki v2 - Memory Learning Loop.canvas",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9cca463959f7cb3adcd3fb2a252cd8e07eb52cde6a4bdf3e8164f19f5c8ae802"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Canvases/v2/LLM Wiki v2 - Ways to Run.canvas",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "8425563fc940916e03490c72427bef56c62cd3ee83f1b6372bf3ff852a37b9ff"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Canvases/v2/LLM Wiki v2 Visual Guide.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "d2e6a404076c13cc85ac7e1be3dd8447cee5648d752215d9b4a0754c5a8b1956"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "LICENSE",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "aab84b0d0e477f1872268afeda30bd22fc00ac07104a6457dbc61b412f9cd8c4"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "LLM Wiki Help.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "e8918b28f5cd1fbfdddbe93e43759c9faea4d1b56a6730af7dd214bab7741200"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "LLM Wiki Home.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ac5b94fca3518e4bf65e72319caace9db1eda6fb1dd8b1b6366cc7744e19da3a"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "LLM Wiki Library.base",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c23059f596aa626e3fa44b8d0c285f51c8636b87bf7a241f3e41b8bd860d2c30"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": "LLM Wiki Settings.md",
+      "prior_sha256": null,
+      "reason": "new user-owned default; future upgrades preserve it",
+      "result_sha256": "41bafe6b697f83677ec2a3d1b3e3aecced3c00162ef1920792bba34572031029"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Launch Decision Studio.cmd",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "0a42a3e69ac7b3a9a4fae11f0accf908dcdb0c50a6f70eb20a152b254e0dc888"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Launch Decision Studio.command",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ae6077ac23bde3928b9e9ffeb96db2297ac073c6286c57ef7828bf694a9ccc98"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Launch Decision Studio.sh",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "70c3217f49b4217adf279d620f55bfdc5ec13e5c8b4ad48de5b4ce52b25180d1"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": "Librarian Profile.md",
+      "prior_sha256": null,
+      "reason": "new user-owned default; future upgrades preserve it",
+      "result_sha256": "b92fa9bbac080ef1afa6ba6b306fb444f55542177476efa7cf167ff5d93c639a"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "README.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "81a20b2f1c6fd9c7c4225d9ade982f4212edf9c6c783af423015d47ad04f4e7f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Raw/index.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "900f56693150a8d9e643fb967533ac88a01d01a4224468fd3037b2c5501f7a0a"
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Review/Inbox",
+      "prior_sha256": null,
+      "reason": "preserved generated or operational path",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Review/Resolved",
+      "prior_sha256": null,
+      "reason": "generated directory or absent projection",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Review/Working",
+      "prior_sha256": null,
+      "reason": "preserved generated or operational path",
+      "result_sha256": null
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Review/index.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c7fd78d28da34442ceee4f2b8ccfbbc20f327c42a82996aea4ffe681ccd980bb"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/agent-expansions/adapter-result-1.0.0.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "146adeec72505bba6d2cfb42bd7093e30bccd49e8b6b33dd9742c3b06ac90569"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/agent-expansions/component-release-1.0.0.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b883ad3c7c2a60057f66e7be9420b2fa03d25f7f3556730e29889cb371266c82"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/agent-expansions/installed-index-1.0.0.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "98461f4f4cc657cb1cc0229ec9b15c895a1a45dec011d96f641e1df377fe2eac"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/command-reference.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "8f77c4bd9c9af85a9c2ca85d32431e836638d5dae43900b6f6386029b3c696e5"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/frontmatter-schema.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "e5ec447abbd87096438e0540645f766318789c28dbab5d08e33fad956d6cc5ce"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifest.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "6cd737ccb862bc2ce1d64d55a450dfcb1bcf36da878eef4b625555bdfd87fe91"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifests/v1.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "51587c5a03c04d2c66977c1a121d681490081b158049c2a48a415a12837932c4"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifests/v2.0.0.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ee8ad41f451a814628d1e439b1ab03dc3f4dd5147a041c162331427f92b83b69"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifests/v2.0.1.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "91511ac73695065cf70b2a4babdcd8471bdcfd31a37f2e937f2d7dbd2de97386"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifests/v2.0.2.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "2e74c310471c2d1ee72f0edb15a08b4838fcafb2adb5e75ef0518724023f3d3a"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifests/v2.0.3.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "0e1654934292bb725a61df3f3a09b2bd727ae1d0d668784e0f16fef8df3e4a33"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifests/v2.0.4.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "27261556255d3e428fe994ed8d3f71d67ee383feabdc601989cf328004e56136"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifests/v2.0.5.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "fa81dff085a0642452ffd2a8bba29539fbbdfa23fb0afeedfec49bacf6070a2e"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifests/v2.1.0-fresh.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "fb8662ef8bc5d99cb3197d8ef7d985bcee2f5c0c9c5251a89bc7c2e0de8f5008"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifests/v2.1.0.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "4f327b5a174498cabb69e76e5f2e4192024ea7fe51e49d768d9d7d2bfb592692"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/kit-manifests/v2.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "a4cdff0edf53301168940f8611a0ce9cd42ad049c01bccacd5dbf6fd81106177"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-action.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "f909c356721a92c8863a45bd01dd705dc8704273126ae548017cf8f1971a3c70"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-component.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b6410dafff19d08e0bd25c2eb3aa36d70b546930fca544c4dc5f324ef53df4fa"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-contradiction.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "aec8f036db0f3fb6d6e81bcb218e56b7431235a813918314050e30f91ea78e78"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-decision.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "20264baddb932a25a39f2936e365ed5d459a46c647434e535ef44db13491a967"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-episode.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9a7a1f2343f8a4a3c2886f556f2aca73ac19bec2696b85ae8f56c4d7c2529da1"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-event.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "09da807d4166bc986e437dbd68b89ad0b3d21f86e08a46f8e5f17451af31ea6a"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-evidence.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "e51c526d943273c31643389358937f8d3622d77df104b7dc12d841f667d9bc3d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-expansion-pack.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "cc5986958b89b74016f7ff82946e370fd3676d0437790b1e4b3e2986c80760fd"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-git-transaction.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "f7ad7e112d3befe34d9d685d12dbae4f31deffdca6969f8e7f50597539c9e7ce"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-human-edit.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "89bf9360ab0adcc2e1bbc5a6ce0fabefa24604060e945b095d90cda249a6b98e"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-knowledge-bundle.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "da8e1c03bc254c68f26b0328d504450405445325915b0163e5b2010218da918e"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-knowledge-projection.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "a7f8ee56a0ee4393b594a082e9999a55ca5a95d9a94bc4214dbf69859a985693"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-knowledge-registry.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c263391b7a6fc27ae8be4d3dbc0c7c643faa50586c537a402cc562b7dc5c4115"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-knowledge-systems.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "082a285dc172c63bd3b00c8a6af899c0aad34ba3e7b9c625c5ed3d114d063464"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-learning-change.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "7166d0b537c1f270babd99d34451a3c6d959491e89259d74182842f6649247de"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-learning.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "577c4e9decf791771291e647f21b46fb2cc79b6e534a9ab6ad797271de310b6c"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-memory-ack.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "16309d931b4ae7f21e27e34a2150d951cf84d97c6bd7eac69ca8c52b2434de80"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-memory-context.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "3d78e3086bc60e0afbd024e9f7b54939424454c55f5a151b96bb29561017377d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-memory-readiness.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "326ba732dc301993787987949c5c9eae75c08f8a19c43dbb3cb316171de9bf9a"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-molecular.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "1392f6acbea6c8390ade037fc576da2ae2a3c6398ca555b046d3c0eb5dd4da66"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-policy.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b6f20237974409ad4fff6877019ffa5c3a4265a8f029bd023259e302f644a85f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-preflight.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "cacdb53f2fa3d5822791577212bdbfbf292162ce15a279e191f1d9ed71d65abc"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-proposal.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9840a8ec27d6c6d0f87335eab21a55200172077f22186ec07fb1a9d0bc89a92d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-reason-codes.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c3dd881abee6440261e5aa95b2d19a80fcbc11f3725ed6aa2ab9f9cbee1b6761"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-receipt.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "191cded1b14a36771eecad7422970f4d4a98615ad228d1f2c36f8b0a20fc19d0"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-replay.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "0df40994b4bf3d9d71954b6db30ff7eff05a49080ce1d2800a112e1ba235874f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-research-package.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "bf1caa5d30c639255aaa44661ca9162f1b8fb833924524f8e0ea124b014e4984"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-review-case.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "f0f4ebcb1d0b2ecc3319d72807583e3edd69bef750000fb59f3d21c3fb723c45"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-review-projection.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "8ef11dc0c1fde4b752bba21079e99c3a02ab579eab5d78cd7d95567f4d8eafc2"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-run.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "cfd6d2700da4a03f00d4997c7c90f9fa1ab9f393694b6f9e6fe7f64adf739716"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-semantic-proposal.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "f06bd5ed6c3257741f4a4e141cc7e37c1f8b7e0fbe8e04be4389afa4625a6916"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-settings.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "69cfa6c05b2915765ac4f421d696a8ebbe28141548224200e46423b9ddf26605"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-source.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ee55531b0a4b3e17b80cacc109e9673b03a1055eb45375ea65d04c5e91843001"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-upgrade-edges.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ef89e9acbcaf938e79f7f6d28ffa939441889a78b12f1c8d2ea28f56777f773b"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-upgrade-edges.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "923ae648c327d239806cac22c4d2d617ab2a1903d8c8bdbb1f6f3ae1cf924bc7"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/librarian-upgrade-manifest.schema.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "0714e8e5ca854a476d7976e45736ed3e80537bb47428488ccfdc149066e3749e"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/lint-checklist.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "83e5886fecb6339cc4011f5fc1ce6439297c1bb73d0d382645850025f8efbe48"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/naming-conventions.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ed9dbac3fd839e1dc119566e032b12a84b1dac69542f9f39b69080184837305a"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/okf-mapping.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "48fdd49901df23bdbfb91d2bff52547d761bb69d7d64ad7e13198684d07073e2"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/product-catalog.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "cfbd380ae0c110a64a226e860f51c7373e469e90ac3f81bc17a02cd42a38395e"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/product-update.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ce6456cc02234cbac396738e120e0e99e8fa25c94283169898b357090d8056d7"
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Schema/source-manifest.jsonl",
+      "prior_sha256": null,
+      "reason": "preserved generated or operational path",
+      "result_sha256": null
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Schema/workflow-examples.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "7b0c0a2a607de2c8630d657f511cdf19070f7ca8d97aa7ed2fe48e2671a26231"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "Start Here.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "7bc5b80a34e2e673c4f7dfd44d4500c8571c7d17dda01ea73ec9bfa54964453e"
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Wiki/Concepts/index.md",
+      "prior_sha256": null,
+      "reason": "preserved generated or operational path",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Wiki/Entities/index.md",
+      "prior_sha256": null,
+      "reason": "preserved generated or operational path",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Wiki/Logs/index.md",
+      "prior_sha256": null,
+      "reason": "preserved generated or operational path",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Wiki/Projects/index.md",
+      "prior_sha256": null,
+      "reason": "preserved generated or operational path",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Wiki/Topics/index.md",
+      "prior_sha256": null,
+      "reason": "preserved generated or operational path",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Wiki/catalog.jsonl",
+      "prior_sha256": null,
+      "reason": "preserved generated or operational path",
+      "result_sha256": null
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "generated",
+      "path": "Wiki/index.md",
+      "prior_sha256": null,
+      "reason": "new generated surface in the shipped update",
+      "result_sha256": "2ce464756b6a187a4738407178690a156454cff8721b6a000edb00fa96997d22"
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "generated_durable",
+      "path": "Wiki/log.md",
+      "prior_sha256": null,
+      "reason": "canonical generated ledger state",
+      "result_sha256": null
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": "_templates/comparison-note.md",
+      "prior_sha256": null,
+      "reason": "new user-owned default; future upgrades preserve it",
+      "result_sha256": "9f8d3245112c7a0829b5b494ca388877567d593255996641961f1f037bda396e"
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": "_templates/concept-note.md",
+      "prior_sha256": null,
+      "reason": "user-owned deletion preserved automatically",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": "_templates/entity-note.md",
+      "prior_sha256": null,
+      "reason": "user-owned deletion preserved automatically",
+      "result_sha256": null
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": "_templates/guide-note.md",
+      "prior_sha256": null,
+      "reason": "new user-owned default; future upgrades preserve it",
+      "result_sha256": "08ad33cbf52acfe25ba02a2087d382710f676efb9bba38183f97848fe6d8e341"
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": "_templates/log-note.md",
+      "prior_sha256": null,
+      "reason": "user-owned deletion preserved automatically",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": "_templates/project-note.md",
+      "prior_sha256": null,
+      "reason": "user-owned deletion preserved automatically",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": "_templates/source-note.md",
+      "prior_sha256": null,
+      "reason": "user-owned deletion preserved automatically",
+      "result_sha256": null
+    },
+    {
+      "action": "preserve",
+      "case_id": null,
+      "classification": "user_owned",
+      "path": "_templates/topic-note.md",
+      "prior_sha256": null,
+      "reason": "user-owned deletion preserved automatically",
+      "result_sha256": null
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "automation/hermes_cron.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "7f58718fe8cfb7d29d32ecbeb9691461eae8b8740263f4b50736e29e24b4c5e1"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "automation/run_if_needed.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "aa0526bbec30b8b1b78b3f6e4c8d660fbb97b0faa3eaf8bac78d4ad4c58dc818"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "bundled-components/librarian/1.0.0/README.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b68d50c28495d78d03f99a995090515b16d2e96f723876c1f8b77ae4ae9ad979"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "bundled-components/librarian/1.0.0/SOURCE.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "3f922ac14c711b9ef9f0b024b5e34c9d931905d1f5324ea1fb9cb19fd0febfed"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "bundled-components/librarian/1.0.0/library-offer.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "e9c6bc33dd2a5a6c87b109573f7747c98ce28f684f061b1e6282fb0fe4979b3d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "bundled-components/librarian/1.0.0/release.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "06e9338b39e170661dd1592e7d3b0b5de89530cc9d8db773d1bd12728a35d2c7"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "bundled-components/librarian/1.0.0/wanderloots.hermes.librarian-1.0.0.tar.gz",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "09155776c8fdd174b8cf37d0c84d6f5948a3e8d81030a182157bd3b7125ff9cf"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/browser-rail.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9ee801d45557c70b909e571a0b7b83462cbdaddc01d88a146cd4f13c85b27a50"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/customization.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "dd2a0506bdc0024d2718b200de36a36f79da0d7b62ad39b3eb6bf8d9a3988914"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/images/browser-rail-review.png",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "fe4d589256512f69ad7f13d948d2027be949dc3791a2644ba1376c74e6762f24"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/integrations/docker.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9d4c0393434929d1089446323a2b1281d190285a653841ec31a92ebf287556a8"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/integrations/generic-agent.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "d53bb848c89e45f9fb9d7f613c49ec786e5f20b14100fa97bd032064004ec3a7"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/integrations/hermes.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b62d7d13c4b3152176e18b7eb8db92ff3d13c709d77c4767af0884c43197e385"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/librarian-setup.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "5b4019cf42eec0da4db12a8cf6432b1cb87d48550084fc512fcce937bc678c3f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/library-garden-connection.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "729bb084375224b337288b29dea3805caa15b7e8b81b40bc62c9d12915c849ce"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/library-location-connection.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ff9fedbc4615d950fda915e5d378778ad9be671ee6af0219c4051c5a22621800"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/memory-providers.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "872d1af8a099bb3eddced3fd63df1e406aef8c33240c1ab39e1a788c94911a05"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/new-install.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "34e6af244213997d3ef7bdd8b6f8eaf25b94ef1237804cfc9c16f8a5d8557d3a"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/okf-compatibility.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "015be564a888204a6b9fbc9462c60b21df4f28876965ab6e7d5b91b85f4ef735"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/research-packages.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "e5bece3ad9ede7aab9e483ab438e7ada1283d01c69c6f6cb4d237bed54826f22"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/review-companion.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "6d7281ceffa7a17bcbd713809b70f270a51d0878aaf938a3396ab98a74b13e62"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/support.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "a191b3cc47be214566f17024eded00c5db1652c0a4751bd570278b28201f3804"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/update-agentic-librarian.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "fe144a47c898ca22cfb16fc6eb51e0f0cbf5e2265249be9fc5f44df6902948fc"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "docs/v2/upgrade-from-v1.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "a3a5b5ae2cb0844ebaee09c5e19f38d85ac5497a45ec35c9073b2c64f9d1538d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "llms-core-kit.md",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "93762cba0c22b01ef5fe1e1269c516bb62d06effddc2eac5a00357ecb4074be4"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "rail/index.html",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b459e91ef9d65ea4e2546ca57806c42c819b0e629b0fcdd40c93f578cbe61044"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "rail/rail.css",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "dd66cefcba85d88b7e0a6d91605f0de6c9845b5fd2a348ebdcc4b7962574735a"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "rail/rail.js",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "0e69917e6d555166f3b9ad764f393990cbef1916c15db0046b94b1ec163943e5"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/garden_component.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "1a74d6c1911c48ca0f2a6fce3a2c4094b044312cbf33014d911a119b708f2c0d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/install_hooks.sh",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ac98649436b1d37a1cdc097a883480657a6056c4a67386cb8ba233338e5e132e"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/__init__.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "81b8da5e133ada29ec89466805d037d236e054f3fc89293fbad6727c09c4ed21"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/adoption.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "8c08ff1b7bdc09855dd9641251f85dae7db145be69bb244408352101d9243d35"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/adviser.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "1a98e55ff9408450403762aab7ff20024851c66aadb88f491eb58d9979fe097a"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/apply.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "a50d5d50e4838fa4a1a4840d700880ffe278b2478fb83c9bdc31e1262b6f1e18"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/capabilities.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "a0ed1d71f909767fe82342ac8202d83cff6c04e33319dc722b7acf0b13b83239"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/cli.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "76fc0de8ed070cd6aa53bd48d6414e9a9d8ecd58048df40eea92ff18b0be636d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/collection_profiles.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "6d81ffe77f82e93f387216f4b53153c945d4ba6a848a21e1eea20e165b8032db"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/context_selection.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "96931e0fe5ea7234612118eb27d9ad331a696c088819a390edd24e6e85488a7b"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/contracts.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "4d88a92a7ef2f4f55cda6ca301d9171218da37a78e905b5e157587400d0ad5ab"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/creation_handoff.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "d93ef199225ee1715e6e0e14d72bbadfe4d31da572d7065a4d0bb7e4d80b5cb1"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/decisions.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b007c66d1eb45e8f95fe6fef674646d9607c5036d3f6ff8371ab5c64edbb749c"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/expansion_packs.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "982ca9983b11c662095c9957768d1170d93bf78b8545921951285dbade8194b7"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/fresh_attachment.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b41365ff03877bfbc056c7d45c0bd5b7b0df8986b4d9620fceb5a5372a02e6c3"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/frontmatter.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "f02830685fe45a195b89217127c5acd33cccf3facedf58f373a7660003d5e969"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/frontmatter_equivalence.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "bee977f95ffd024e4e03db9e97750edf218509583b468c86c1018f56920cec73"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/gardening.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "fbf88a77b926841b1ae725c1e5581777fc7f38db192c39b85b588f9714f4a73c"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/git_backend.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "1c1945855709d0f35c259b3bf1d5028cd4ce66f09d4b787590914b7a87d9f4fe"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/isolation.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "189f3844c32011b4ceb94195319e0dffcfa23a2894e139fe9983ed7566ea9198"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/journeys.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "54d12de0ca4b0e63c3e7e001da2e24d0e4fc9d1652b461fa947e9ec9e8046340"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/knowledge.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "d119931c9cd2e6ff4687475a0196b331e9cdacde4c1661f76bc232e8aa322a7f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/knowledge_activity.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "95c68770191bff0e7ebaedf41cf2ffe0fa99c32b323665e28b337cfa7fe494b1"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/knowledge_index.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "72578b1d4522534f6141c7884068472dddda378817dc98d6b675b3cb94df8cc3"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/knowledge_practice.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "144eb17a8875d7e994ffce9cc1aae4f5c7fe0fa3553a404b7add257734b4eeb0"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/knowledge_systems.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "377c2027dccc98685f5dce59bc6588cdaa92d316de20cc6cc50425a5331ff4fe"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/layout.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "0bdce1f8b2ade230994fa1e6c4dc61515a890579c0f124d6a7c1ab113f71fdbf"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/learning.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "df22c7aeb0bb92065c916e29bddf8b14ba9ed0fb3c21acf3d38be2c84d93d6d0"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/librarian_component.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "3f25dc4418c7cf472c275a4349a12b6b37b8e8411b75bc964a6ef468043d15a4"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/locations.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "0cb724a2ed03c13b393fdfff24a3d058aa21f13542ecbe9d4434385c915b2939"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/logs.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "8017812a15b376c09d5fdb1be94cc8b315bf110f5f1817f0e5aa309996b8e70c"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/memory.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "a8955ceb70054bc7b1d6e257b38109a893a7ca4639c830527dd1851322f833a7"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/memory_readiness.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "27178bf97e1147ce605f3ce33362598a3268465b2b26a94e0920ca69e01c5892"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/molecular.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "78997496c3f1f2f6e58d3469212fb38b70a5d719dd0d30b13da5723c90646fc1"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/obsidian_surface.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "20076c2367ce51d5e73d74d9e43de3a4bfff568eed40c954ac32c4998f24ba01"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/okf.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "bf95e1b3d9befcba45c0cadb80945397b1c89a3fd260dab3cea37c5d63bf8d12"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/organization.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "d885bc4cfa558afed5a610e230c4210e8284ee004cd1759001b7d99441b67cc3"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/organization_git.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c6536e5a18cb244941b4d57f7b9389593fb0a761edb9e06b92a4f6eb588b8bcb"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/paths.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "6321b140fa3b49e1565b67a0335b586f1c2b5c57b799b77371e66ca27dc23748"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/preflight.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "cd61dc2fff4be3070342a409e613a8af43be7fe63a28503f2ae9757c3d0a79c4"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/product_update.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "f4dc3b2d14814ea696ba3c4cc0877ce3b019832e6667ef54280c45200827cee9"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/profile.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "e029d3f73208df9c3e3bb636cbb97343da7c7a886983677d180ab85fb32f1ad0"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/proposals.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "62bb4fb4092651cfe68e1d0c73a7354c842bb0c2cc9c821c4a1faf3ecea0186b"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/rail.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "eb8848f1bfb73e488d1691bffb5b21e28cc3ed7c11699f1f1e663b59028e3b1b"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/rail_server.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "621ff323e342d39645832b099f89508ccd5bb7de3d5413576f889fb143260e0f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/research_evidence.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "2b13795075dae2f9e8e06ebe5b617448755c1e831bae7901dacfd413618afefa"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/review.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "2f41f5bcc4d2311b39dcdc2b6bb6b10d6b5a4ee294b8b5693d9c50a57b4a3d5d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/review_checkpoint.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b5eb228d70ed3a2a276b2a52e8d8cf7a8373056d708bbd00ac00c2f0418a6b76"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/review_projection.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "fbd33985fb2245bee3f7de85139500567d1fa883cb7978254d44cfdda48ffaaf"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/revisions.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "2956806a19e70c85e4827044d778cc0c9cd6be680535494b67c2d9ce9270dc4f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/runs.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "db2d340507bd9933f8cdd453428803dd6f0b3c68a63eea060a8935f4232b779c"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/semantic_recovery.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "98b8931067e2e7de7086b5e457ce64ab27fd6f75ce07d79bb27d14a3a56c420d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/settings.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "ba669981c51efab0b0276bd3a723030486dd3609057da8b881bbf77ceb12660b"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/sources.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "4c52b4d78346fa6f3894ebd20814385add7c1bd39161f656cbf51d9dc1586001"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/status.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "f1a5cc35857ac556dda73c2d3c10fdb43e4450b9f562094a4927575e69b3739c"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/storage.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "5c45b60b655acbdda363a2f3520d016babb2e43b45f3e2c69e85825591e3743d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/support.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "6fae0e17cff5ac7c77f9f3d5528ea325c166982a1f2e1e8b6302ed4eee436dbc"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/templates.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9ff379d40c1bac20b4165b660fdfb544e51f844cf608f6c308b1d730bcd114dc"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/transactions.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "44ba06ffedb0d0459dbe56aefaca914fedf81e9930378180a3391afc1bba8cde"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/undo.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "50e08103bcfcd6610a7f1c75620b00b3dccb690102175bfded3487088f3fd71d"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/update_runtime.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b596f1637051e4317f64f8f3559003ea48c5be0caae05612b010db5e46174336"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/upgrade.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "853b87172eb7b23b702a5c5ef819af70f0ad96c07c1a1e00fdf9ef04539bc96a"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/upgrade_resolution.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "32cb8432173a91e4fb4fab773994a4a7af1438cc2654e3df6d974f59307694f7"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/vault_snapshot.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "8628ad55f8c75596dc3d474dd9cdcbe36a7a4eb7836f6ea0dee9a26afb661f75"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian/verification.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9f6bf91c8d95033d40fb67b06f60886653ebd36cced956110b380904bd16b378"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian_rail.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "3ff4777c1e4e36842b2f2ec59d2e7acc8fbb565e9a676bd5b43c80ad092c368f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/librarian_tool.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "603362da35c1df4e31c93cfdd942aa0bebe684af0bb66cce8ffcc7a48b2825a2"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/upgrade_existing_llm_wiki.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "60743ab3262378c71c284a20e7c5f2942ae3b8ac356eb9505e5233b166ca1fd9"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/QUALIFIED_SOURCE.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "2fa7875e2fbe33a48c543c5904779039de48049725b8c0f365d7677f43756fad"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/__init__.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "6629e077d41dfd1517678cf7cf2205d5d0b0fd6cf8f0e80882f5802442e2493b"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/adapters.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "199376365fa655d8cab251537c2a4614ae487a73f1eae97bc6079d17d1640425"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/api.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "366901ed7a6eeaae3f0f057d5da156b3002a9f0d987abea2e1a32338c87592c4"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/cli.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "d11d4e8b3ba29f87ffdb229c8b6ef4f33a9fb010e5aa0e989363792008772b84"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/digests.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "7f29293d67fdbaf0dc91cdc0823cee8129e13e4a21cd4b8fda6869b159109bc2"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/index.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c2916de3c6a92bbf1ea90cf03492350a3240a67e50e9572e86a5ba01a5dea46c"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/kernel.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "32582856c60968efb4f358e6c007b989baa60e3effc42dab57f61d099ffc6b75"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/materialize.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "6b1c5a8eae7d7792889af6493636af7382e89f78abf636efe68856fe2a76a54e"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/models.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c029df2b02250f68a8fe0de9f25088d91d27358118c851d6a1f68d8c29647d85"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_expansions/profile_connection.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "608df01a156c53ee6a5e8c2a8bc221ea7f51f1ba6b7e9779fb1173f3831b6cee"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/QUALIFIED_SOURCE.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "d79a302f67c1779bebe7f04e679428cd9224e3f1674fb37a56e8e05360fe2889"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/__init__.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "59cc90fd49b526238bee92cc3742479f674af6793d7ff6a39bb8a507a4102ecb"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/archive.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "9351fa3dd4ec50e0432fa83b04078a05320dc1b1820ecfb1a818905d173f1efd"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/canonical.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "8f01ad17c7afbd44feabb742e28047ba0b667499799bbabe357b445b231a4e81"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/channel.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c4c1b8eaf3348adca325ab2297727a87f4c427490be5729d45e3dc4b8adb4f81"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/client.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "401a94ffeda8e084d1d4c5dd5a7abb60f5a22887b31b36c32305a4ba2406af5e"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/crypto.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "d0e81e5ca4bbefa7a3dabcbb335dcfbc19955f51fb174a5e943f37ece5ee9b89"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/errors.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "fdad6d31adf7aa32f99dd89e9765427039d1fba2e1128caf3dcd1b6261557d0f"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/models.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "fe5858c7d99527f0daac814fb3a8b48ccfce7a0d1434a764be7972afda581d60"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/requirements.txt",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "c53d6c559a50bb2913dfbf5dc53a8114090e682db5776ea3e561cf98a465c432"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/runtime-lock.json",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "e7f050ce6ea59227c82d37ed745f57f97b2dc14baa3b6c06a9073523d53af117"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/transport.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "b67f11956aacd279157d7bc3ee6b6995ed87bc4c2c11ccfa72d3e39d0d510703"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wanderloots_release_bridge/validation.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "1e120d9459ba75ed5139ff0bbebd2f9d095ad85c93bac3a65da9f25cc85feeb8"
+    },
+    {
+      "action": "add",
+      "case_id": null,
+      "classification": "kit_owned",
+      "path": "scripts/wiki_tool.py",
+      "prior_sha256": null,
+      "reason": "new path in the shipped update",
+      "result_sha256": "5f54407fce9270cc89af76b59de82bfdd46b1500405de8086eabc5ee31044c5d"
+    }
+  ],
+  "phase": "applied",
+  "receipt_id": "receipt_3d00b675b6ca49e780ace1d747e93afa",
+  "to_manifest": "Schema/kit-manifests/v2.json",
+  "to_manifest_sha256": "22ceb90686c2b566a45233ec7cef8de76bf82cc54ce6cda4e2bb27a3491e6ea2",
+  "to_version": "2.1.1",
+  "upgrade_id": "upgrade_46d90d662f86e03ebb54eada"
+}

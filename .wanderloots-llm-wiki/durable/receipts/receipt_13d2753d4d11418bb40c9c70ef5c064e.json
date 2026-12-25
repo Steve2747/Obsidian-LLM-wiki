@@ -1,0 +1,66 @@
+{
+  "affected_paths": [],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_e6f48bf07dc89c3e4a67",
+  "content_sha256": "f862affcff5590d1e6f46a680efc9ddbbb8e7a45af313663205ad8817ed5228c",
+  "finished_at": "2026-12-18T00:39:15Z",
+  "git": null,
+  "human_edit": null,
+  "invoker": {
+    "agent": "human-review",
+    "integration": "browser-rail",
+    "model": "none"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "unknown",
+    "provider_status": "unknown",
+    "reason": "routine_operation",
+    "scope_hint": {
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": null,
+  "policy_version": "1.0.0",
+  "proposal_id": null,
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "GIT_STATE_UNSAFE"
+  ],
+  "reason_details": [
+    {
+      "code": "GIT_STATE_UNSAFE",
+      "message": "The requested Git checkpoint could not be isolated safely.",
+      "severity": "review"
+    }
+  ],
+  "receipt_id": "receipt_13d2753d4d11418bb40c9c70ef5c064e",
+  "run_id": "run_a65b3feed8c049cc92fa337d8758951a",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:39:14Z",
+  "transaction": {
+    "allowlisted_paths": [],
+    "base_hashes": {},
+    "completed_side_effects": [],
+    "phase": "finalized",
+    "transaction_id": "txn_14ab30072e3a4ee7921736b97fdcefa9"
+  },
+  "trigger": "rail",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "held"
+}

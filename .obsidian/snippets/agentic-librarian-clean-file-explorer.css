@@ -1,0 +1,59 @@
+/*
+ * Agentic Librarian v2 keeps its runtime as ordinary portable files, while
+ * the Obsidian File Explorer stays focused on the member's knowledge work.
+ * This changes presentation only: Finder/File Explorer and agents can still
+ * access every folder, and disabling this snippet restores the full tree.
+ */
+
+.workspace-leaf-content[data-type="file-explorer"]
+  :is(.nav-folder, .tree-item.nav-folder):is(
+    [data-path="automation"],
+    [data-path="bundled-components"],
+    [data-path="rail"],
+    [data-path="scripts"],
+    [data-path="upgrade"],
+    [data-path="Schema/kit-manifests"]
+  ),
+.workspace-leaf-content[data-type="file-explorer"]
+  :is(.nav-folder, .tree-item.nav-folder):has(
+    > :is(.nav-folder-title, .tree-item-self):is(
+      [data-path="automation"],
+      [data-path="bundled-components"],
+      [data-path="rail"],
+      [data-path="scripts"],
+      [data-path="upgrade"],
+      [data-path="Schema/kit-manifests"]
+    )
+  ),
+.workspace-leaf-content[data-type="file-explorer"]
+  :is(.nav-file, .tree-item.nav-file):is(
+    [data-path="AGENTS.md"],
+    [data-path="Launch Decision Studio.command"],
+    [data-path="LICENSE"],
+    [data-path="README.md"],
+    [data-path="Upgrade Existing LLM Wiki.cmd"],
+    [data-path="Upgrade Existing LLM Wiki.command"],
+    [data-path="llms-core-kit.md"],
+    [data-path="upgrade-existing-llm-wiki.sh"]
+  ),
+.workspace-leaf-content[data-type="file-explorer"]
+  :is(.nav-file, .tree-item.nav-file):has(
+    > :is(.nav-file-title, .tree-item-self):is(
+      [data-path="AGENTS.md"],
+      [data-path="Launch Decision Studio.command"],
+      [data-path="LICENSE"],
+      [data-path="README.md"],
+      [data-path="Upgrade Existing LLM Wiki.cmd"],
+      [data-path="Upgrade Existing LLM Wiki.command"],
+      [data-path="llms-core-kit.md"],
+      [data-path="upgrade-existing-llm-wiki.sh"]
+    )
+  ),
+.workspace-leaf-content[data-type="file-explorer"]
+  :is(.nav-file, .tree-item.nav-file)[data-path^="Schema/"][data-path$=".json"],
+.workspace-leaf-content[data-type="file-explorer"]
+  :is(.nav-file, .tree-item.nav-file):has(
+    > :is(.nav-file-title, .tree-item-self)[data-path^="Schema/"][data-path$=".json"]
+  ) {
+  display: none !important;
+}

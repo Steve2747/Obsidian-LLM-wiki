@@ -1,0 +1,180 @@
+{
+  "nodes": [
+    {
+      "id": "e500000000000001",
+      "type": "group",
+      "x": -100,
+      "y": -100,
+      "width": 1900,
+      "height": 1130,
+      "color": "5",
+      "label": "One Core, Several Ways to Run"
+    },
+    {
+      "id": "e500000000000002",
+      "type": "text",
+      "x": 420,
+      "y": -60,
+      "width": 850,
+      "height": 110,
+      "color": "5",
+      "text": "# Choose an interface—not a different architecture\n\nEvery host uses the same skill, proposal contract, Review, receipts, and recovery."
+    },
+    {
+      "id": "e500000000000003",
+      "type": "text",
+      "x": 620,
+      "y": 360,
+      "width": 500,
+      "height": 270,
+      "color": "6",
+      "text": "# Vault-local deterministic core\n\nPython standard library + Markdown\n\n- preflight\n- validation and policy\n- one Review engine\n- recoverable transactions\n- receipts and indexes\n\nObsidian CLI is not required."
+    },
+    {
+      "id": "e500000000000004",
+      "type": "text",
+      "x": -40,
+      "y": 100,
+      "width": 360,
+      "height": 230,
+      "color": "#C0C0C0",
+      "text": "# Obsidian-first\n\nHome + Library Base + Settings + Markdown Review.\n\nGarden and Workbench show one context; a shared handoff opens a minimal scaffold so the person writes the connection or synthesis."
+    },
+    {
+      "id": "e500000000000005",
+      "type": "text",
+      "x": 440,
+      "y": 90,
+      "width": 350,
+      "height": 230,
+      "color": "4",
+      "text": "# Any capable agent\n\nRead the repo-local librarian skill, prepare one bounded proposal, and call the canonical commands."
+    },
+    {
+      "id": "e500000000000006",
+      "type": "text",
+      "x": 930,
+      "y": 90,
+      "width": 350,
+      "height": 230,
+      "color": "5",
+      "text": "# Hermes\n\nOptional thin plugin improves discovery.\n\nHermes still uses the vault skill and its selected native memory provider."
+    },
+    {
+      "id": "e500000000000007",
+      "type": "text",
+      "x": 1420,
+      "y": 100,
+      "width": 330,
+      "height": 230,
+      "color": "3",
+      "text": "# Automation\n\n`run_if_needed.py` performs a zero-model preflight and starts the chosen agent only when work exists. It is not an autonomous gardener."
+    },
+    {
+      "id": "e500000000000008",
+      "type": "text",
+      "x": 80,
+      "y": 700,
+      "width": 360,
+      "height": 220,
+      "color": "2",
+      "text": "# Docker or headless\n\nMount the vault and use the filesystem backend.\n\nNo Obsidian process, CLI, plugin, Git, or memory provider is required."
+    },
+    {
+      "id": "e500000000000009",
+      "type": "text",
+      "x": 690,
+      "y": 760,
+      "width": 360,
+      "height": 180,
+      "color": "5",
+      "text": "# Optional browser rail\n\nA calm projection of Library decisions, Garden paths, and Workbench context.\n\nIt owns no database and does not replace Obsidian."
+    },
+    {
+      "id": "e50000000000000a",
+      "type": "text",
+      "x": 1320,
+      "y": 700,
+      "width": 380,
+      "height": 230,
+      "color": "6",
+      "text": "# Optional memory\n\nThe host performs native recall and retention.\n\nThe kit supplies readiness state and eligible receipt-backed episodes only."
+    },
+    {
+      "id": "e50000000000000b",
+      "type": "text",
+      "x": 1210,
+      "y": 420,
+      "width": 500,
+      "height": 150,
+      "color": "1",
+      "text": "# Same safety boundary\n\nNo host may directly overwrite Wiki, bypass Review, invent provider acknowledgement, or treat memory as source evidence."
+    }
+  ],
+  "edges": [
+    {
+      "id": "e5e0000000000001",
+      "fromNode": "e500000000000004",
+      "fromSide": "right",
+      "toNode": "e500000000000003",
+      "toSide": "left",
+      "label": "uses"
+    },
+    {
+      "id": "e5e0000000000002",
+      "fromNode": "e500000000000005",
+      "fromSide": "bottom",
+      "toNode": "e500000000000003",
+      "toSide": "top",
+      "label": "uses"
+    },
+    {
+      "id": "e5e0000000000003",
+      "fromNode": "e500000000000006",
+      "fromSide": "bottom",
+      "toNode": "e500000000000003",
+      "toSide": "top",
+      "label": "wraps"
+    },
+    {
+      "id": "e5e0000000000004",
+      "fromNode": "e500000000000007",
+      "fromSide": "left",
+      "toNode": "e500000000000003",
+      "toSide": "right",
+      "label": "gates"
+    },
+    {
+      "id": "e5e0000000000005",
+      "fromNode": "e500000000000008",
+      "fromSide": "right",
+      "toNode": "e500000000000003",
+      "toSide": "left",
+      "label": "runs"
+    },
+    {
+      "id": "e5e0000000000006",
+      "fromNode": "e500000000000009",
+      "fromSide": "top",
+      "toNode": "e500000000000003",
+      "toSide": "bottom",
+      "label": "projects"
+    },
+    {
+      "id": "e5e0000000000007",
+      "fromNode": "e50000000000000a",
+      "fromSide": "left",
+      "toNode": "e500000000000003",
+      "toSide": "right",
+      "label": "advises"
+    },
+    {
+      "id": "e5e0000000000008",
+      "fromNode": "e50000000000000b",
+      "fromSide": "left",
+      "toNode": "e500000000000003",
+      "toSide": "right",
+      "label": "constrains"
+    }
+  ]
+}

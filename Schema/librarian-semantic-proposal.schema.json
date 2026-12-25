@@ -1,0 +1,535 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-semantic-proposal-1.0.0.json",
+  "title": "Bounded Librarian Semantic Proposal",
+  "type": "object",
+  "required": [
+    "semantic_contract_version",
+    "preflight_id",
+    "input_fingerprint",
+    "contract_id",
+    "assignment_id",
+    "epistemic_outcome",
+    "context_decisions",
+    "scope_limits",
+    "uncertainties",
+    "rationale"
+  ],
+  "properties": {
+    "semantic_contract_version": {"const": "2.0.0"},
+    "preflight_id": {"type": "string", "pattern": "^preflight_[a-f0-9]{24}$"},
+    "input_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "contract_id": {"type": "string", "pattern": "^contract_[a-f0-9]{24}$"},
+    "assignment_id": {"type": "string", "pattern": "^assignment_[a-f0-9]{20}$"},
+    "goal": {"type": "string"},
+    "rationale": {
+      "type": "string",
+      "minLength": 1,
+      "description": "A concise explanation of the collection-level semantic decision."
+    },
+    "epistemic_outcome": {
+      "enum": [
+        "supported",
+        "supported_with_scope",
+        "needs_review",
+        "abstain"
+      ],
+      "description": "A calibrated evidence outcome. Confidence never overrides deterministic evidence, policy, or Review routing."
+    },
+    "confidence": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Optional audit metadata only; never controls promotion."
+    },
+    "agent_host": {"type": "string", "minLength": 1, "maxLength": 128},
+    "agent_integration": {"type": "string", "minLength": 1, "maxLength": 128},
+    "model": {"type": "string"},
+    "model_provider": {"type": ["string", "null"]},
+    "usage": {
+      "type": "object",
+      "properties": {
+        "input_tokens": {"type": "integer", "minimum": 0},
+        "output_tokens": {"type": "integer", "minimum": 0},
+        "cached_tokens": {"type": "integer", "minimum": 0},
+        "total_tokens": {"type": "integer", "minimum": 0},
+        "model_calls": {"type": "integer", "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "consulted_context_paths": {
+      "type": "array",
+      "items": {"type": "string"},
+      "uniqueItems": true
+    },
+    "context_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "decision", "rationale"],
+        "properties": {
+          "path": {"type": "string"},
+          "decision": {"enum": ["used", "relate", "declined"]},
+          "rationale": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "scope_limits": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "uncertainties": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/uncertainty"}
+    },
+    "model_egress_attestation": {
+      "type": "object",
+      "required": ["sent_paths"],
+      "properties": {
+        "sent_paths": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true,
+          "description": "Exact context paths the host explicitly attests were transmitted to the model. Omit this object when the host cannot attest actual transmission."
+        }
+      },
+      "additionalProperties": false
+    },
+    "note": {
+      "type": "object",
+      "required": ["title", "summary", "details_markdown"],
+      "properties": {
+        "title": {"type": "string", "minLength": 1},
+        "summary": {"type": "string", "minLength": 1},
+        "details_markdown": {"type": "string", "minLength": 1},
+        "related_paths": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        },
+        "topics": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        },
+        "aliases": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        },
+        "tags": {
+          "type": "array",
+          "items": {"const": "concept"},
+          "uniqueItems": true,
+          "maxItems": 1
+        },
+        "status": {"enum": ["seed", "active"]}
+      },
+      "additionalProperties": false
+    },
+    "pages": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "action",
+          "note_type",
+          "title",
+          "rationale",
+          "evidence_anchors"
+        ],
+        "properties": {
+          "action": {
+            "enum": ["create", "update"],
+            "description": "Create a new reusable Wiki page, or update one of the explicitly allowed existing paths."
+          },
+          "note_type": {
+            "enum": ["concept", "entity", "topic", "comparison", "project", "guide"],
+            "description": "Choose the durable role that matches the page's purpose: concept explains an idea or mechanism; entity describes a person, organization, tool, or other named thing; topic organizes at least three genuinely related pages supported across at least two sources; comparison evaluates meaningful differences and trade-offs; project records an initiative's purpose, state, and decisions; guide explains a reusable process and how to verify it."
+          },
+          "knowledge_shape": {
+            "enum": ["mechanism", "principle", "mental_model", "workflow", "method", "playbook", "pattern", "anti_pattern", "decision_framework", "taxonomy"],
+            "description": "Optional reader-facing shape inside the stable physical page types. Shapes guide prose and headings but never create new folders or authority rules."
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "description": "One line, human-readable, and concept-first rather than copied from a source filename."
+          },
+          "existing_path": {
+            "type": "string",
+            "description": "Required only for update; it must be one of the assignment's bounded update candidates."
+          },
+          "summary": {
+            "type": "string",
+            "description": "A concise page summary. For create, substantive content belongs in sections. When the summary clearly names a declared relationship, use the same restrained natural inline wikilink rule."
+          },
+          "sections": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["heading", "markdown"],
+              "properties": {
+                "heading": {"type": "string", "minLength": 1},
+                "markdown": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Write source-grounded prose. When a declared existing, topic, or same-batch relationship is clearly named, use a natural inline wikilink on that phrase. A page with declared relationships needs at least one substantive inline link, but never link a broad shared word or unrelated mention merely to satisfy structure. Inline Wiki links outside related_paths, related_page_titles, or topics are invalid. Do not submit Related or Sources sections; the deterministic librarian renders them."
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "section_updates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["heading", "markdown"],
+              "properties": {
+                "heading": {"type": "string", "minLength": 1},
+                "markdown": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Write source-grounded prose. When a declared existing, topic, or same-batch relationship is clearly named, use a natural inline wikilink on that phrase. A page with declared relationships needs at least one substantive inline link, but never link a broad shared word or unrelated mention merely to satisfy structure. Inline Wiki links outside related_paths, related_page_titles, or topics are invalid. Do not submit Related or Sources sections; the deterministic librarian renders them."
+                },
+                "mode": {
+                  "type": "string",
+                  "enum": ["append", "replace"],
+                  "description": "Omit or use append to preserve current prose. Use replace only for an intentional section rewrite and provide replacement_reason."
+                },
+                "replacement_reason": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Required with mode replace. Explain why retaining the prior section text would be misleading, incorrect, or needlessly duplicative."
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "update_scope": {
+            "type": "string",
+            "enum": ["targeted", "full_rewrite"],
+            "description": "Optional update intent. Omit or use targeted for bounded section changes. Use full_rewrite only when every useful substantive section genuinely needs replacement."
+          },
+          "full_rewrite_reason": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Required when update_scope is full_rewrite; explain why preserving the existing substantive sections would be misleading or incomplete."
+          },
+          "research_sections": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["heading", "claim_refs"],
+              "properties": {
+                "heading": {"type": "string", "minLength": 1},
+                "claim_refs": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {"type": "string"},
+                  "uniqueItems": true
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "research_section_updates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["heading", "claim_refs"],
+              "properties": {
+                "heading": {"type": "string", "minLength": 1},
+                "claim_refs": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {"type": "string"},
+                  "uniqueItems": true
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "related_paths": {
+            "type": "array",
+            "items": {"type": "string"},
+            "uniqueItems": true,
+            "description": "Existing Wiki paths from the bounded assignment only."
+          },
+          "related_page_titles": {
+            "type": "array",
+            "items": {"type": "string", "minLength": 1},
+            "uniqueItems": true,
+            "description": "Optional exact titles of other pages in this same batch that are genuinely related."
+          },
+          "topics": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "aliases": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "status": {"enum": ["seed", "active", "archived"]},
+          "page_role": {"enum": ["knowledge", "source_summary"]},
+          "rationale": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Why this page is independently useful and how it fits the existing Wiki."
+          },
+          "uncertainty": {
+            "type": "string",
+            "description": "Material limits or uncertainty. An empty string is valid when none is material."
+          },
+          "evidence_anchors": {
+            "type": "array",
+            "minItems": 0,
+            "items": {
+              "type": "object",
+              "required": ["source_ref", "anchor"],
+              "properties": {
+                "source_ref": {
+                  "type": "string",
+                  "description": "Exact Raw source path from the assignment."
+                },
+                "anchor": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "A short exact excerpt copied from that source which directly supports the page."
+                },
+                "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+                "evidence_id": {"type": "string"},
+                "claim_id": {"type": "string"},
+                "verification_status": {"type": "string"}
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "knowledge_candidates": {
+      "type": "array",
+      "maxItems": 60,
+      "description": "A machine-readable coverage ledger for significant knowledge only. Include a concept or entity when it is central to one source or recurs across sources; include a relationship, topic, or synthesis candidate only when it materially improves the reusable Wiki. Do not list passing mentions.",
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "candidate_type",
+          "significance",
+          "evidence_source_refs",
+          "disposition",
+          "rationale"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "A concise human-readable name for the significant candidate."
+          },
+          "candidate_type": {
+            "enum": ["concept", "entity", "topic", "relationship", "synthesis"],
+            "description": "Concept, entity, and topic candidates may become foundational pages. Relationships normally become prose and links. Synthesis candidates may become comparisons, projects, or guides."
+          },
+          "knowledge_shape": {
+            "enum": ["mechanism", "principle", "mental_model", "workflow", "method", "playbook", "pattern", "anti_pattern", "decision_framework", "taxonomy"],
+            "deprecated": true,
+            "description": "Backward-compatible legacy field. New submissions put durable knowledge_shape on the proposed page only so the coverage ledger does not duplicate page semantics."
+          },
+          "entity_kind": {
+            "enum": ["agent", "person", "organization", "project", "product", "tool", "model", "standard", "dataset", "place", "event", "work", "other", "unknown"],
+            "description": "Required for entity candidates only. Classify the named thing conservatively; use unknown when explicit source metadata gives incompatible kinds."
+          },
+          "aliases": {
+            "type": "array",
+            "maxItems": 8,
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 1},
+            "description": "Optional source-supported alternate names for the same candidate. Never invent aliases."
+          },
+          "attribution_roles": {
+            "type": "array",
+            "maxItems": 6,
+            "uniqueItems": true,
+            "items": {
+              "enum": ["author", "creator", "publisher", "channel", "maintainer", "organization"]
+            },
+            "description": "Explicit source-supplied roles for an attributed entity. Omit when the entity was found only in source content."
+          },
+          "significance": {
+            "enum": ["central_to_source", "recurring_across_sources"]
+          },
+          "evidence_source_refs": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 1}
+          },
+          "disposition": {
+            "enum": ["proposed_page", "covered_by_page", "deferred"],
+            "description": "Use covered_by_page only when the mapped page treats the candidate substantively; otherwise propose a warranted page or defer it explicitly."
+          },
+          "page_title": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Required for proposed_page or covered_by_page and must exactly name a page in this response. Omit for deferred."
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Why this candidate is significant and why its disposition preserves useful Wiki coverage without creating a thin page."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source_coverage": {
+      "type": "array",
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "required": ["source_ref", "status", "rationale"],
+        "properties": {
+          "source_ref": {"type": "string", "minLength": 1},
+          "status": {
+            "enum": [
+              "supports_page",
+              "duplicate",
+              "deferred",
+              "out_of_scope"
+            ]
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1,
+            "description": "A short source-specific reason for this status."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "contradiction": {
+      "type": "object",
+      "required": ["conflict_type", "claims", "affected_notes"],
+      "properties": {
+        "conflict_type": {
+          "enum": [
+            "direct",
+            "temporal_change",
+            "scope_mismatch",
+            "source_disagreement",
+            "possible_false_positive"
+          ]
+        },
+        "claims": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["text", "source", "anchor"],
+            "properties": {
+              "text": {"type": "string", "minLength": 1},
+              "source": {"type": "string", "minLength": 1},
+              "anchor": {"type": "string", "minLength": 12}
+            },
+            "additionalProperties": false
+          }
+        },
+        "affected_notes": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        },
+        "likely_explanations": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "disposition": {"enum": ["propose_pages", "no_page"]},
+    "content": {"type": "string", "minLength": 1}
+  },
+  "oneOf": [
+    {
+      "required": ["note"],
+      "not": {"required": ["content"]}
+    },
+    {
+      "required": ["content"],
+      "not": {"required": ["note"]}
+    },
+    {
+      "required": ["pages", "disposition"],
+      "not": {
+        "anyOf": [
+          {"required": ["note"]},
+          {"required": ["content"]}
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "resolution": {
+      "type": "object",
+      "required": ["action", "resolved", "rationale", "context_paths"],
+      "properties": {
+        "action": {
+          "enum": [
+            "use_allowed_context",
+            "request_source",
+            "request_human_decision",
+            "cannot_resolve"
+          ]
+        },
+        "resolved": {"type": "boolean"},
+        "rationale": {"type": "string", "minLength": 1},
+        "context_paths": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "uncertainty": {
+      "type": "object",
+      "required": [
+        "category",
+        "statement",
+        "material",
+        "source_refs",
+        "affected_paths",
+        "resolution"
+      ],
+      "properties": {
+        "category": {
+          "enum": [
+            "evidence_gap",
+            "ambiguity",
+            "temporal",
+            "scope",
+            "terminology",
+            "source_quality",
+            "other"
+          ]
+        },
+        "statement": {"type": "string", "minLength": 1},
+        "material": {"type": "boolean"},
+        "source_refs": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        },
+        "affected_paths": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        },
+        "resolution": {"$ref": "#/$defs/resolution"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

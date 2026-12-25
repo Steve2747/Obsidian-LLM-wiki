@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-receipt-1.0.0.json",
+  "title": "Librarian Receipt",
+  "type": "object",
+  "required": [
+    "kit_version",
+    "schema_version",
+    "protocol_version",
+    "policy_version",
+    "receipt_id",
+    "run_id",
+    "started_at",
+    "finished_at",
+    "verdict",
+    "reason_codes",
+    "reason_details",
+    "transaction",
+    "memory_eligibility"
+  ],
+  "properties": {
+    "kit_version": {"type": "string"},
+    "schema_version": {"type": "string"},
+    "protocol_version": {"type": "string"},
+    "policy_version": {"type": "string"},
+    "receipt_id": {"type": "string", "minLength": 12},
+    "run_id": {"type": "string", "minLength": 12},
+    "started_at": {"type": "string", "format": "date-time"},
+    "finished_at": {"type": "string", "format": "date-time"},
+    "trigger": {"enum": ["interactive", "rail", "scheduled", "background", "manual", "script"]},
+    "automation_id": {"type": ["string", "null"]},
+    "backend": {"enum": ["filesystem", "obsidian-cli"]},
+    "invoker": {
+      "type": "object",
+      "required": ["integration", "agent", "model"],
+      "properties": {
+        "integration": {"type": "string"},
+        "agent": {"type": "string"},
+        "model": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "verdict": {"enum": ["pass", "continue", "held", "failed"]},
+    "reason_codes": {"type": "array", "items": {"type": "string"}},
+    "reason_details": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "severity", "message"],
+        "properties": {
+          "code": {"type": "string"},
+          "severity": {"type": "string"},
+          "message": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "affected_paths": {"type": "array", "items": {"type": "string"}},
+    "proposal_id": {"type": ["string", "null"]},
+    "case_id": {"type": ["string", "null"]},
+    "transaction": {"type": "object"},
+    "memory_context": {"type": ["object", "null"]},
+    "memory_eligibility": {"type": "object"},
+    "git": {"type": ["object", "null"]},
+    "operation": {"type": ["object", "null"]},
+    "model_egress": {"type": ["object", "null"]},
+    "usage": {
+      "type": ["object", "null"],
+      "properties": {
+        "input_tokens": {"type": "integer", "minimum": 0},
+        "output_tokens": {"type": "integer", "minimum": 0},
+        "cached_tokens": {"type": "integer", "minimum": 0},
+        "total_tokens": {"type": "integer", "minimum": 0},
+        "model_calls": {"type": "integer", "minimum": 0}
+      },
+      "additionalProperties": true
+    },
+    "human_edit": {
+      "anyOf": [
+        {"$ref": "librarian-human-edit.schema.json"},
+        {"type": "null"}
+      ]
+    },
+    "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "additionalProperties": true
+}

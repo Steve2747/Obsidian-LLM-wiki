@@ -1,0 +1,170 @@
+{
+  "nodes": [
+    {
+      "id": "a100000000000001",
+      "type": "group",
+      "x": -100,
+      "y": -100,
+      "width": 1760,
+      "height": 1040,
+      "color": "5",
+      "label": "LLM Wiki v2 — Architecture"
+    },
+    {
+      "id": "a100000000000002",
+      "type": "text",
+      "x": 350,
+      "y": -60,
+      "width": 760,
+      "height": 110,
+      "color": "5",
+      "text": "# LLM Wiki v2\n\nA durable knowledge system with one deterministic Agentic Librarian."
+    },
+    {
+      "id": "a100000000000003",
+      "type": "text",
+      "x": -40,
+      "y": 130,
+      "width": 350,
+      "height": 250,
+      "color": "#CD7F32",
+      "text": "# Raw · Bronze\n\nCaptured source material.\n\n- preserve original context\n- record provenance and content hash\n- change detection starts here"
+    },
+    {
+      "id": "a100000000000004",
+      "type": "text",
+      "x": 610,
+      "y": 130,
+      "width": 350,
+      "height": 250,
+      "color": "#C0C0C0",
+      "text": "# Review · Silver\n\nJudgment that should not be automatic.\n\n- approve\n- modify\n- reject\n- defer\n- resolve contradictions"
+    },
+    {
+      "id": "a100000000000005",
+      "type": "text",
+      "x": 1260,
+      "y": 130,
+      "width": 350,
+      "height": 250,
+      "color": "#D4AF37",
+      "text": "# Wiki · Gold\n\nApproved, reusable knowledge.\n\n- focused notes\n- source traceability\n- catalog and indexes\n- human and agent query layer"
+    },
+    {
+      "id": "a100000000000006",
+      "type": "text",
+      "x": 250,
+      "y": 510,
+      "width": 430,
+      "height": 230,
+      "color": "6",
+      "text": "# Policy and skills\n\nSettings express preferences and shared access/model-egress truth.\n\nSchemas, the repo-local skill, and validation rules define authority.\n\nAn agent proposes; it does not bypass this boundary."
+    },
+    {
+      "id": "a100000000000007",
+      "type": "text",
+      "x": 760,
+      "y": 500,
+      "width": 430,
+      "height": 250,
+      "color": "5",
+      "text": "# Agentic Librarian\n\n1. Preflight bounded work\n2. Evaluate eligible opportunities conservatively\n3. Validate hashes, evidence, and policy\n4. Open independently reviewable work\n5. Apply through a recoverable transaction"
+    },
+    {
+      "id": "a100000000000008",
+      "type": "text",
+      "x": 1260,
+      "y": 530,
+      "width": 350,
+      "height": 210,
+      "color": "4",
+      "text": "# Receipts and activity\n\nEvery terminal outcome receives an immutable receipt.\n\n`Wiki/log.md` remains the compact human-visible history."
+    },
+    {
+      "id": "a100000000000009",
+      "type": "text",
+      "x": -40,
+      "y": 560,
+      "width": 250,
+      "height": 160,
+      "color": "3",
+      "text": "# Safe shortcut\n\nA qualifying proposal may move Raw → Wiki without requiring Review."
+    },
+    {
+      "id": "a10000000000000a",
+      "type": "text",
+      "x": 410,
+      "y": 810,
+      "width": 780,
+      "height": 90,
+      "color": "4",
+      "text": "**One source of truth:** Markdown knowledge + durable receipts. Obsidian linked insights and the browser rail are views, not competing databases."
+    }
+  ],
+  "edges": [
+    {
+      "id": "a1e0000000000001",
+      "fromNode": "a100000000000003",
+      "fromSide": "right",
+      "toNode": "a100000000000007",
+      "toSide": "left",
+      "label": "detected by"
+    },
+    {
+      "id": "a1e0000000000002",
+      "fromNode": "a100000000000006",
+      "fromSide": "right",
+      "toNode": "a100000000000007",
+      "toSide": "left",
+      "label": "constrains"
+    },
+    {
+      "id": "a1e0000000000003",
+      "fromNode": "a100000000000007",
+      "fromSide": "top",
+      "toNode": "a100000000000004",
+      "toSide": "bottom",
+      "label": "holds judgment"
+    },
+    {
+      "id": "a1e0000000000004",
+      "fromNode": "a100000000000004",
+      "fromSide": "right",
+      "toNode": "a100000000000005",
+      "toSide": "left",
+      "label": "approved"
+    },
+    {
+      "id": "a1e0000000000005",
+      "fromNode": "a100000000000007",
+      "fromSide": "right",
+      "toNode": "a100000000000005",
+      "toSide": "bottom",
+      "label": "safe auto-promotion"
+    },
+    {
+      "id": "a1e0000000000006",
+      "fromNode": "a100000000000007",
+      "fromSide": "right",
+      "toNode": "a100000000000008",
+      "toSide": "left",
+      "label": "records"
+    },
+    {
+      "id": "a1e0000000000007",
+      "fromNode": "a100000000000009",
+      "fromSide": "right",
+      "toNode": "a100000000000007",
+      "toSide": "left",
+      "label": "qualifying path"
+    },
+    {
+      "id": "a1e0000000000008",
+      "fromNode": "a100000000000004",
+      "fromSide": "bottom",
+      "toNode": "a100000000000007",
+      "toSide": "top",
+      "label": "feedback"
+    }
+  ]
+}

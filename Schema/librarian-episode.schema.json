@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-episode-1.0.0.json",
+  "title": "Portable Librarian Episode",
+  "type": "object",
+  "required": [
+    "episode_id",
+    "receipt_id",
+    "run_id",
+    "trigger",
+    "goal",
+    "outcome",
+    "memory_eligibility",
+    "privacy",
+    "content_sha256"
+  ],
+  "properties": {
+    "episode_id": {"type": "string", "minLength": 12},
+    "receipt_id": {"type": "string", "minLength": 12},
+    "run_id": {"type": "string", "minLength": 12},
+    "session_refs": {"type": "array", "items": {"type": "string"}},
+    "automation_id": {"type": ["string", "null"]},
+    "trigger": {"enum": ["interactive", "rail", "scheduled", "background", "manual", "script"]},
+    "goal": {"type": "string"},
+    "scope": {"type": "object"},
+    "versions": {"type": "object"},
+    "source_refs": {"type": "array", "items": {"type": "object"}},
+    "target_refs": {"type": "array", "items": {"type": "object"}},
+    "outcome": {"type": "object"},
+    "human_decision": {"type": ["object", "null"]},
+    "human_edit": {
+      "anyOf": [
+        {"$ref": "librarian-human-edit.schema.json"},
+        {"type": "null"}
+      ]
+    },
+    "recalled_memory": {"type": "array", "items": {"type": "object"}},
+    "recall_cue": {"type": "object"},
+    "calibration_lesson": {
+      "anyOf": [
+        {"$ref": "#/$defs/calibration_lesson"},
+        {"type": "null"}
+      ]
+    },
+    "recall_assessment": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/recall_assessment"}
+    },
+    "memory_eligibility": {"type": "object"},
+    "provider_acknowledgement": {"type": ["object", "null"]},
+    "privacy": {"type": "object"},
+    "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "$defs": {
+    "calibration_lesson": {
+      "type": "object",
+      "required": [
+        "calibration_label",
+        "lesson",
+        "applies_when",
+        "avoid_when",
+        "confirmed_by",
+        "lesson_sha256",
+        "evidence_sha256"
+      ],
+      "properties": {
+        "calibration_label": {
+          "enum": [
+            "confirmed_supported",
+            "confirmed_scoped",
+            "correct_review",
+            "correct_abstention",
+            "resolved_from_evidence",
+            "false_alarm",
+            "missed_conflict",
+            "unsupported_promotion"
+          ]
+        },
+        "lesson": {"type": "string", "minLength": 1},
+        "applies_when": {"type": "object"},
+        "avoid_when": {"type": "array", "items": {"type": "string"}},
+        "confirmed_by": {"type": "object"},
+        "expires_at": {"type": ["string", "null"]},
+        "supersedes": {"type": "array", "items": {"type": "string"}},
+        "lesson_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "evidence_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      },
+      "additionalProperties": true
+    },
+    "recall_assessment": {
+      "type": "object",
+      "required": [
+        "reference",
+        "claimed_influence",
+        "reviewed_effect",
+        "confirmed_by",
+        "result_receipt"
+      ],
+      "properties": {
+        "reference": {"type": ["string", "null"]},
+        "claimed_influence": {"enum": ["used", "ignored", "blocked"]},
+        "reviewed_effect": {
+          "enum": ["aligned", "contradicted", "no_observable_effect", "unreviewed"]
+        },
+        "confirmed_by": {"type": ["string", "null"]},
+        "result_receipt": {"type": "string"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": true
+}

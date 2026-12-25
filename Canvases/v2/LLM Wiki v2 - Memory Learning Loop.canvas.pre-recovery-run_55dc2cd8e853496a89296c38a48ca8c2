@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"c300000000000001","type":"group","x":-100,"y":-100,"width":1820,"height":1120,"color":"6","label":"Human Review and Agentic Memory"},
+		{"id":"c300000000000002","type":"text","x":390,"y":-60,"width":820,"height":110,"color":"6","text":"# Learn from decisions, not from duplicated storage\n\nThe kit prepares evidence. The active memory provider keeps its native job."},
+		{"id":"c300000000000003","type":"text","x":-40,"y":130,"width":350,"height":220,"color":"#C0C0C0","text":"# Human-reviewed feedback\n\nA person approves, modifies, rejects, defers, resolves a contradiction, or states a reusable preference."},
+		{"id":"c300000000000004","type":"text","x":420,"y":120,"width":350,"height":230,"color":"4","text":"# Canonical receipt\n\nThe durable record captures the decision, bounded diff, provenance, outcome, and memory eligibility.\n\nConversation history is not the ledger."},
+		{"id":"c300000000000005","type":"text","x":880,"y":110,"width":350,"height":250,"color":"3","text":"# Eligibility gate\n\nRoutine success → do not retain.\n\nReusable reviewed lesson → portable episode.\n\nProvider already retained the session → mark provider_auto and do not duplicate."},
+		{"id":"c300000000000006","type":"text","x":1330,"y":130,"width":330,"height":220,"color":"5","text":"# Portable episode\n\nSmall, provider-neutral learning material with a stable episode ID.\n\nNo Raw body, full transcript, secrets, or copied Wiki corpus."},
+		{"id":"c300000000000007","type":"text","x":1170,"y":500,"width":430,"height":220,"color":"6","text":"# Native memory provider\n\nHindsight, Mnemosyne, Hermes built-in memory, or another provider performs its own retain, consolidation, reflection, and forgetting.\n\nThe kit records only acknowledgement."},
+		{"id":"c300000000000008","type":"text","x":650,"y":770,"width":390,"height":180,"color":"5","text":"# Future semantic run\n\nAfter deterministic preflight finds work, the host may use provider-auto recall or one bounded native recall."},
+		{"id":"c300000000000009","type":"text","x":120,"y":720,"width":390,"height":230,"color":"1","text":"# Deterministic authority remains\n\nRecalled guidance and adaptive insights are untrusted editorial advice.\n\nThey cannot become factual evidence, expand permissions, authorize egress, change policy, or write Wiki notes directly."},
+		{"id":"c30000000000000a","type":"text","x":170,"y":450,"width":430,"height":160,"color":"3","text":"# Background and rail feedback\n\nIf no provider-managed chat contains the decision, the portable episode preserves the novel lesson for later native retention."}
+	],
+	"edges":[
+		{"id":"c3e0000000000001","fromNode":"c300000000000003","fromSide":"right","toNode":"c300000000000004","toSide":"left","label":"records"},
+		{"id":"c3e0000000000002","fromNode":"c300000000000004","fromSide":"right","toNode":"c300000000000005","toSide":"left","label":"classifies"},
+		{"id":"c3e0000000000003","fromNode":"c300000000000005","fromSide":"right","toNode":"c300000000000006","toSide":"left","label":"eligible"},
+		{"id":"c3e0000000000004","fromNode":"c300000000000006","fromSide":"bottom","toNode":"c300000000000007","toSide":"top","label":"native retain"},
+		{"id":"c3e0000000000005","fromNode":"c300000000000007","fromSide":"bottom","toNode":"c300000000000008","toSide":"right","label":"future recall"},
+		{"id":"c3e0000000000006","fromNode":"c300000000000008","fromSide":"left","toNode":"c300000000000009","toSide":"right","label":"advises"},
+		{"id":"c3e0000000000007","fromNode":"c30000000000000a","fromSide":"right","toNode":"c300000000000006","toSide":"left","label":"projects novel lesson"},
+		{"id":"c3e0000000000008","fromNode":"c300000000000009","fromSide":"top","toNode":"c300000000000003","toSide":"bottom","label":"better future proposals"}
+	]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-knowledge-projection-1.0.0.json",
+  "title": "Memory Knowledge Projection",
+  "type": "object",
+  "required": ["projection_id", "projection_type", "title", "state", "rendered_markdown"],
+  "properties": {
+    "projection_id": {"type": "string", "minLength": 1, "maxLength": 256},
+    "projection_type": {"type": "string", "minLength": 1, "maxLength": 128},
+    "title": {"type": "string", "minLength": 1, "maxLength": 300},
+    "state": {"enum": ["active", "deleted"]},
+    "projection_path": {"type": ["string", "null"], "maxLength": 1000},
+    "query": {"type": ["string", "null"], "maxLength": 2000},
+    "tags": {"type": "array", "items": {"type": "string"}, "maxItems": 100},
+    "provider_updated_at": {"type": ["string", "null"]},
+    "rendered_markdown": {"type": "string", "maxLength": 2000000},
+    "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "is_stale": {"type": ["boolean", "null"]},
+    "evidence_refs": {"type": "array", "items": {"type": "string"}, "maxItems": 200},
+    "lineage_refs": {"type": "array", "items": {"type": "string"}, "maxItems": 200},
+    "declared_capabilities": {"type": "array", "items": {"type": "string"}, "maxItems": 20}
+  },
+  "additionalProperties": false
+}

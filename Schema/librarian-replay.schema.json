@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-replay-1.0.0.json",
+  "title": "Librarian Decision Replay Fixture",
+  "type": "object",
+  "required": [
+    "kit_version",
+    "schema_version",
+    "protocol_version",
+    "replay_id",
+    "decision_id",
+    "case_id",
+    "case_revision",
+    "created_at",
+    "action",
+    "scope",
+    "expected",
+    "privacy",
+    "content_sha256"
+  ],
+  "properties": {
+    "kit_version": {"type": "string"},
+    "schema_version": {"type": "string"},
+    "protocol_version": {"type": "string"},
+    "replay_id": {"type": "string", "minLength": 12},
+    "decision_id": {"type": "string", "minLength": 12},
+    "case_id": {"type": "string", "minLength": 12},
+    "case_revision": {"type": "integer", "minimum": 1},
+    "created_at": {"type": "string", "format": "date-time"},
+    "action": {"enum": ["approve", "modify", "reject", "defer"]},
+    "feedback": {"type": ["string", "null"]},
+    "rationale": {"type": ["string", "null"]},
+    "scope": {"enum": ["current", "topic", "source_type", "vault", "global"]},
+    "applies_to": {"type": "object"},
+    "source_receipts": {"type": "array", "items": {"type": "string"}},
+    "proposal_ref": {"type": ["string", "null"]},
+    "proposal_sha256": {
+      "type": ["string", "null"],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "expected": {"type": "object"},
+    "privacy": {"type": "object"},
+    "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "additionalProperties": true
+}

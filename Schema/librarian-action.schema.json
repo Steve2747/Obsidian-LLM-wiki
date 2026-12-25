@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-action-1.0.0.json",
+  "title": "Librarian Action",
+  "type": "object",
+  "required": ["action_id", "action", "actor", "at", "idempotency_key"],
+  "properties": {
+    "action_id": {"type": "string", "minLength": 12},
+    "action": {
+      "enum": [
+        "scan",
+        "propose",
+        "validate",
+        "apply",
+        "approve",
+        "modify",
+        "reject",
+        "defer",
+        "undo",
+        "upgrade",
+        "recover",
+        "memory_acknowledge"
+      ]
+    },
+    "actor": {"type": "string"},
+    "at": {"type": "string", "format": "date-time"},
+    "run_id": {"type": ["string", "null"]},
+    "case_id": {"type": ["string", "null"]},
+    "case_revision": {"type": ["integer", "null"], "minimum": 1},
+    "idempotency_key": {"type": "string"},
+    "payload": {"type": "object"}
+  },
+  "additionalProperties": true
+}

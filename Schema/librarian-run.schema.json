@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-run-1.0.0.json",
+  "title": "Librarian Run Contract",
+  "type": "object",
+  "required": [
+    "kit_version",
+    "schema_version",
+    "protocol_version",
+    "policy_version",
+    "run_id",
+    "goal",
+    "mode",
+    "trigger",
+    "started_at",
+    "backend",
+    "scope",
+    "revisions",
+    "limits",
+    "review_conditions",
+    "failure_conditions"
+  ],
+  "properties": {
+    "kit_version": {"type": "string"},
+    "schema_version": {"type": "string"},
+    "protocol_version": {"type": "string"},
+    "policy_version": {"type": "string"},
+    "run_id": {"type": "string", "minLength": 12},
+    "goal": {"type": "string"},
+    "mode": {"enum": ["automatic", "review-first"]},
+    "trigger": {"enum": ["interactive", "rail", "scheduled", "background", "manual", "script"]},
+    "automation_id": {"type": ["string", "null"]},
+    "started_at": {"type": "string", "format": "date-time"},
+    "backend": {"enum": ["filesystem", "obsidian-cli"]},
+    "invoker": {
+      "type": "object",
+      "required": ["integration", "agent", "model"],
+      "properties": {
+        "integration": {"type": "string"},
+        "agent": {"type": "string"},
+        "model": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "scope": {
+      "type": "object",
+      "required": ["eligible_inputs", "explicit_exclusions"],
+      "properties": {
+        "eligible_inputs": {"type": "array", "items": {"type": "string"}},
+        "explicit_exclusions": {"type": "array", "items": {"type": "string"}},
+        "targets": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "revisions": {
+      "type": "object",
+      "required": ["policy", "schema", "source_index_sha256", "targets"],
+      "properties": {
+        "policy": {"type": "string"},
+        "schema": {"type": "string"},
+        "source_index_sha256": {"type": ["string", "null"]},
+        "targets": {"type": "object"}
+      },
+      "additionalProperties": true
+    },
+    "limits": {"type": "object"},
+    "review_conditions": {"type": "array", "items": {"type": "string"}},
+    "failure_conditions": {"type": "array", "items": {"type": "string"}},
+    "host_context": {"type": "object"},
+    "model_egress": {"type": ["object", "null"]},
+    "memory_context": {"type": ["object", "null"]},
+    "expected_git_parent": {"type": ["string", "null"]},
+    "idempotency_key": {"type": "string"}
+  },
+  "additionalProperties": true
+}

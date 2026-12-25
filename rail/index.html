@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic Librarian</title>
+  <link rel="stylesheet" href="/rail.css?v=2.1.1">
+</head>
+<body data-rail-view="studio">
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <p id="app-name" class="eyebrow">Agentic Librarian</p>
+        <h1>Knowledge Workspace</h1>
+        <p id="mode-line" class="subtle">Connecting to the local receipt stream…</p>
+      </div>
+      <div class="topbar-actions">
+        <nav id="rail-view-tabs" class="rail-view-tabs" aria-label="Rail view">
+          <button class="rail-view-tab active" data-rail-view="studio" type="button" aria-pressed="true">Studio</button>
+          <button class="rail-view-tab" data-rail-view="companion" type="button" aria-pressed="false">Companion</button>
+          <button class="rail-view-tab" data-rail-view="expansions" type="button" aria-pressed="false">Expansions</button>
+          <button class="rail-view-tab" data-rail-view="dashboard" type="button" aria-pressed="false">Dashboard</button>
+        </nav>
+        <button id="guide-toggle" class="icon-button header-info" type="button" aria-label="How this system works">i</button>
+        <button id="theme-toggle" class="icon-button header-theme" type="button" aria-label="Use light theme" title="Use light theme">☀</button>
+        <a id="feedback-link" class="icon-button header-feedback" href="https://wanderloots.com/feedback" target="_blank" rel="noopener noreferrer" aria-label="Send product feedback" title="Send product feedback">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.5 5.5h13v9h-7.4L7 18.2v-3.7H5.5z"/></svg>
+        </a>
+        <button id="settings-toggle" class="compact-toggle" type="button" aria-controls="settings-drawer" aria-expanded="false">Settings</button>
+        <div id="connection-pill" class="live-pill" data-status="connecting"><span class="pulse" aria-hidden="true"></span><span id="live-label">Connecting</span></div>
+      </div>
+    </header>
+
+    <nav id="product-tabs" class="product-tabs" aria-label="Knowledge system exploration">
+      <button id="wiki-tab" class="product-tab active" data-domain="wiki" type="button" aria-pressed="true">LLM Wiki</button>
+      <button id="garden-tab" class="product-tab" data-domain="garden" type="button" aria-pressed="false" hidden>Garden</button>
+      <button id="molecular-tab" class="product-tab" data-domain="molecular_zettelkasten" type="button" aria-pressed="false" hidden>Workbench</button>
+    </nav>
+
+    <section id="revision-attribution" class="calm-nudge attribution-nudge" aria-labelledby="revision-attribution-title" hidden>
+      <div class="calm-nudge-copy">
+        <p class="eyebrow">ONE QUICK CHECK</p>
+        <h2 id="revision-attribution-title">Who changed this note?</h2>
+        <p><strong id="revision-attribution-path"></strong><span id="revision-attribution-more" class="subtle"></span></p>
+      </div>
+      <div class="calm-nudge-actions attribution-actions" aria-label="Confirm who made this revision">
+        <button type="button" data-revision-actor="human">Me</button>
+        <button type="button" data-revision-actor="ai">AI tool</button>
+        <button type="button" data-revision-actor="mixed">Both</button>
+        <button type="button" data-revision-actor="unknown">Not sure</button>
+      </div>
+      <p id="revision-attribution-status" class="action-status" aria-live="polite"></p>
+    </section>
+
+    <section id="journey-guide" class="calm-nudge journey-nudge" aria-labelledby="journey-guide-title" hidden>
+      <div class="calm-nudge-copy">
+        <p id="journey-guide-eyebrow" class="eyebrow">FIRST STEPS</p>
+        <h2 id="journey-guide-title">Begin with one small move</h2>
+        <p id="journey-guide-body"></p>
+        <p id="journey-guide-progress" class="subtle"></p>
+      </div>
+      <div class="calm-nudge-actions">
+        <button id="journey-guide-dismiss" class="ghost" type="button">Hide guide</button>
+        <button id="journey-guide-next" class="primary" type="button">Show me how</button>
+      </div>
+      <p id="journey-guide-status" class="action-status" aria-live="polite"></p>
+    </section>
+
+    <section id="review-dimensions" class="review-dimensions" aria-label="Review dimensions">
+      <label>Content
+        <select id="content-filter">
+          <option value="all">All content</option>
+          <option value="concept">Concepts</option>
+          <option value="entity">Entities</option>
+          <option value="topic">Topics</option>
+          <option value="synthesis">Synthesis</option>
+        </select>
+      </label>
+      <label>Change
+        <select id="operation-filter">
+          <option value="all">Create and update</option>
+          <option value="create">Create</option>
+          <option value="update">Update</option>
+        </select>
+      </label>
+      <label>Review lane
+        <select id="lane-filter">
+          <option value="all">All lanes</option>
+          <option value="standard">Standard</option>
+          <option value="contextual">Contextual</option>
+          <option value="exception">Exception</option>
+        </select>
+      </label>
+    </section>
+
+    <section id="wiki-overview" class="medallion-grid" aria-label="Knowledge layers">
+      <article class="layer bronze">
+        <div class="layer-icon" aria-hidden="true">R</div>
+        <div><span class="layer-name">Raw</span><span class="medallion">Bronze</span></div>
+        <strong id="raw-count">0</strong>
+      </article>
+      <article class="layer silver">
+        <div class="layer-icon" aria-hidden="true">✓</div>
+        <div><span class="layer-name">Review</span><span class="medallion">Silver</span></div>
+        <strong id="review-count">0</strong>
+      </article>
+      <article class="layer gold">
+        <div class="layer-icon" aria-hidden="true">W</div>
+        <div><span class="layer-name">Wiki</span><span class="medallion">Gold</span></div>
+        <strong id="wiki-count">0</strong>
+      </article>
+    </section>
+
+    <section id="garden-overview" class="explore-overview practice-overview" hidden>
+      <div class="practice-heading">
+        <div>
+          <p class="eyebrow">YOUR HUMAN-OWNED GARDEN</p>
+          <h2>Grow from one Home</h2>
+          <p>Return to one entrance, follow one path, and write in Obsidian. The Librarian only helps you notice where attention may be useful.</p>
+        </div>
+      </div>
+      <div class="practice-focus-grid">
+        <article class="practice-focus-card garden-home-card">
+          <p class="eyebrow">GARDEN HOME</p>
+          <h3 id="garden-home-title">Choose your Garden Home</h3>
+          <p id="garden-home-status" class="subtle">A Home note keeps a growing garden navigable.</p>
+          <a id="garden-home-open" class="artifact-button quiet-action" href="#" hidden>Open Home in Obsidian</a>
+        </article>
+        <article class="practice-focus-card next-practice-card">
+          <p class="eyebrow">ONE NEXT MOVE</p>
+          <h3 id="garden-next-label">Choose your Garden Home</h3>
+          <p id="garden-next-note" class="practice-note-title">Start with a single note.</p>
+          <a id="garden-continue" class="primary-practice-action" href="#" hidden>Continue in Obsidian</a>
+        </article>
+      </div>
+      <details id="garden-advisor" class="practice-disclosure">
+        <summary>Explore another connection</summary>
+        <div class="disclosure-body">
+          <div class="explore-heading compact-heading">
+            <div><p>Choose a lens when you want help noticing—not an instruction to connect everything.</p></div>
+            <button id="garden-explore-reload" class="artifact-button" type="button">Refresh</button>
+          </div>
+          <p id="garden-explore-status" class="subtle" aria-live="polite">Open Garden to load current suggestions.</p>
+          <nav class="explore-filters" aria-label="Garden exploration lens">
+            <button class="active" data-explore-system="garden" data-explore-focus="connect" type="button" aria-pressed="true">Connect</button>
+            <button data-explore-system="garden" data-explore-focus="question" type="button" aria-pressed="false">Question</button>
+            <button data-explore-system="garden" data-explore-focus="develop" type="button" aria-pressed="false">Develop</button>
+          </nav>
+          <div id="garden-opportunities" class="opportunity-list"></div>
+          <button id="garden-explore-more" class="artifact-button explore-more" type="button" aria-controls="garden-opportunities" hidden>Show more suggestions</button>
+        </div>
+      </details>
+      <details class="practice-disclosure garden-state-disclosure">
+        <summary>Garden state</summary>
+        <div id="garden-state" class="practice-state" aria-live="polite"></div>
+      </details>
+    </section>
+
+    <section id="molecular-overview" class="molecular-overview practice-overview" hidden>
+      <div class="practice-heading">
+        <div>
+          <p class="eyebrow">MOLECULAR WORKBENCH</p>
+          <h2>Make sense in your own words</h2>
+          <p>Bring a small amount of material to the bench. The Librarian asks one question; you make the meaning in Obsidian.</p>
+        </div>
+      </div>
+      <section class="workbench-focus" aria-labelledby="workbench-question">
+        <div>
+          <p class="eyebrow">SELECTED MATERIAL</p>
+          <div id="workbench-materials" class="workbench-materials"></div>
+        </div>
+        <div class="workbench-question-block">
+          <p class="eyebrow">ONE QUESTION</p>
+          <h3 id="workbench-question">What can you state here in your own words?</h3>
+          <button id="workbench-create" class="primary-practice-action" type="button" disabled>Choose a creation destination</button>
+          <p id="workbench-handoff-status" class="subtle" aria-live="polite"></p>
+        </div>
+      </section>
+      <details id="molecular-advisor" class="practice-disclosure">
+        <summary>Ask the connector advisor</summary>
+        <div class="disclosure-body">
+          <div class="explore-heading compact-heading">
+            <div><p>Compare current evidence-bound suggestions. The Librarian never writes your synthesis.</p></div>
+            <button id="molecular-explore-reload" class="artifact-button" type="button">Refresh</button>
+          </div>
+          <p id="molecular-explore-status" class="subtle" aria-live="polite">Open Workbench to load current suggestions.</p>
+          <nav class="explore-filters" aria-label="Molecular exploration lens">
+            <button data-explore-system="molecular" data-explore-focus="connect" type="button" aria-pressed="false">Connect</button>
+            <button data-explore-system="molecular" data-explore-focus="question" type="button" aria-pressed="false">Question</button>
+            <button class="active" data-explore-system="molecular" data-explore-focus="develop" type="button" aria-pressed="true">Develop</button>
+          </nav>
+          <div id="molecular-opportunities" class="opportunity-list"></div>
+          <button id="molecular-explore-more" class="artifact-button explore-more" type="button" aria-controls="molecular-opportunities" hidden>Show more suggestions</button>
+        </div>
+      </details>
+      <details id="molecular-map-disclosure" class="practice-disclosure molecular-map-disclosure">
+        <summary>Workbench state and relationship map</summary>
+        <div class="disclosure-body">
+          <div class="learning-flow" aria-label="Molecular Zettelkasten learning flow">
+            <span><strong>Sources</strong><small>Capture</small></span><b aria-hidden="true">→</b>
+            <span><strong>Atoms</strong><small>Distill</small></span><b aria-hidden="true">→</b>
+            <span><strong>Molecules</strong><small>Understand</small></span><b aria-hidden="true">→</b>
+            <span><strong>Alloys</strong><small>Express</small></span>
+          </div>
+          <div class="molecular-counts">
+            <article><span class="node-symbol atom-symbol">A</span><div><strong id="atom-count">0</strong><small>Atoms</small></div></article>
+            <article><span class="node-symbol molecule-symbol">M</span><div><strong id="molecule-count">0</strong><small>Molecules</small></div></article>
+            <article><span class="node-symbol alloy-symbol">◆</span><div><strong id="alloy-count">0</strong><small>Alloys</small></div></article>
+            <article><span class="node-symbol orphan-symbol">⌁</span><div><strong id="orphan-count">0</strong><small>Need connection</small></div></article>
+          </div>
+          <div class="map-heading">
+            <div><p class="eyebrow">MY MAP</p><h2>Explicit knowledge relationships</h2></div>
+            <div class="map-filters">
+              <label>Origin <select id="map-origin"><option value="all">All</option><option value="human">Human</option><option value="ai">AI</option><option value="mixed">Mixed</option><option value="external">External</option></select></label>
+              <label>Type <select id="map-type"><option value="all">All</option><option value="Atom">Atom</option><option value="Molecule">Molecule</option><option value="Alloy">Alloy</option></select></label>
+            </div>
+          </div>
+          <div class="map-layout">
+            <div class="map-canvas">
+              <svg id="molecular-map" viewBox="0 0 760 360" role="img" aria-labelledby="map-title map-description">
+                <title id="map-title">Molecular Workbench neighborhood</title>
+                <desc id="map-description">Explicit lineage and related-note links. Select a node to focus on its local neighborhood.</desc>
+              </svg>
+              <p id="map-empty" class="map-empty" hidden>No notes match these filters yet.</p>
+            </div>
+            <aside id="map-detail" class="map-detail">
+              <p class="eyebrow">SELECTED NOTE</p>
+              <h3 id="map-detail-title">Choose a node</h3>
+              <p id="map-detail-statement">The map defaults to a bounded neighborhood, not an unreadable whole-vault graph.</p>
+              <div id="map-detail-facts" class="detail-facts"></div>
+              <div id="map-detail-links" class="map-detail-links"></div>
+              <button id="map-open-note" class="artifact-button" type="button" hidden>Preview note</button>
+              <pre id="map-note-preview" class="artifact-preview" hidden></pre>
+            </aside>
+          </div>
+          <details class="map-list-fallback">
+            <summary>Accessible note list</summary>
+            <div id="molecular-node-list" class="molecular-node-list"></div>
+          </details>
+        </div>
+      </details>
+    </section>
+
+    <section id="run-strip" class="run-strip" aria-live="polite">
+      <span class="run-dot" aria-hidden="true"></span>
+      <div><strong id="run-state">Up to date</strong><span id="run-detail">No active librarian run</span></div>
+      <span id="memory-state" class="memory-state">Memory off</span>
+      <span id="receipt-count" class="receipt-count">0 receipts</span>
+    </section>
+
+    <section id="companion-card" class="companion-card decision-studio" aria-live="polite">
+      <div class="companion-topline">
+        <div>
+          <p id="review-surface-label" class="eyebrow">DECISION STUDIO</p>
+          <span id="compact-review-context" class="subtle">Checking the durable inbox…</span>
+        </div>
+        <div class="companion-header-actions">
+          <button id="companion-inbox-toggle" class="artifact-button" type="button" aria-expanded="false" aria-controls="companion-inbox">Inbox · <span id="compact-review-count">0</span></button>
+          <nav class="companion-sequence" aria-label="Move through filtered reviews">
+            <button id="companion-previous" class="artifact-button" type="button" disabled>‹ Previous</button>
+            <span id="companion-position" class="status-badge" aria-live="polite">0 of 0</span>
+            <button id="companion-next" class="artifact-button" type="button" disabled>Next ›</button>
+          </nav>
+        </div>
+      </div>
+      <aside id="companion-inbox" class="companion-inbox" hidden aria-label="Review inbox">
+        <div class="companion-inbox-heading">
+          <div><p class="eyebrow">ONE CANONICAL INBOX</p><h2>Choose a review</h2></div>
+          <button id="companion-inbox-close" class="icon-button" type="button" aria-label="Close inbox">×</button>
+        </div>
+        <div id="companion-inbox-list" class="companion-inbox-list"></div>
+      </aside>
+      <div id="companion-empty" class="companion-empty">
+        <h2 id="companion-empty-title">Inbox not verified</h2>
+        <p id="companion-empty-description">Waiting for an authenticated connection before checking your reviews.</p>
+      </div>
+      <div id="companion-review" hidden>
+        <div class="adaptive-header">
+          <div>
+            <p id="companion-attention" class="companion-attention"></p>
+            <div class="companion-title-row">
+              <h2 id="companion-title"></h2>
+              <div id="companion-metadata" class="metadata-chips" aria-label="Note topics and tags"></div>
+            </div>
+          </div>
+          <div class="context-actions">
+            <button id="companion-context" class="artifact-button" type="button">Context</button>
+            <a id="companion-open-note" class="artifact-button" href="#" hidden>Open note</a>
+            <button id="companion-why" class="artifact-button" type="button">Why review?</button>
+          </div>
+        </div>
+        <p id="companion-question" class="companion-question"></p>
+        <p id="companion-summary" class="companion-summary"></p>
+        <div id="companion-guard" class="interaction-guard" hidden></div>
+        <section class="adaptive-review-surface" aria-label="Proposed change">
+          <div class="surface-heading">
+            <h3 id="companion-change-heading">What changes</h3>
+            <div id="companion-view-modes" class="view-modes">
+              <button class="active" data-view="side" type="button">Side by side</button>
+              <button data-view="track" type="button">Track changes</button>
+            </div>
+          </div>
+          <p id="companion-change-rationale" class="change-rationale"></p>
+          <div id="companion-change-view" class="companion-change-view"></div>
+        </section>
+        <section class="decision-panel" aria-label="Decision">
+          <h3>Choose what happens next</h3>
+          <div id="companion-decision-options" class="decision-options"></div>
+          <p id="companion-consequence" class="decision-consequence">Select one action to see exactly what it will do.</p>
+          <label id="companion-feedback-label" class="companion-feedback-label" for="companion-feedback">Optional feedback</label>
+          <textarea id="companion-feedback" rows="3" placeholder="Optional: explain your choice or request a change…"></textarea>
+          <button id="companion-confirm" class="confirm-action" type="button" disabled>Confirm decision</button>
+          <p id="companion-action-status" class="action-status"></p>
+        </section>
+        <div class="trust-actions">
+          <button data-popover="trust" class="artifact-button" type="button">Why can I trust this?</button>
+          <button data-popover="sources" class="artifact-button" type="button">Sources</button>
+          <button data-popover="technical" class="artifact-button" type="button">Technical record</button>
+        </div>
+        <button id="companion-details" class="companion-details" type="button">Open Dashboard</button>
+      </div>
+      <p id="companion-status" class="action-status"></p>
+    </section>
+
+    <div id="companion-popover-backdrop" class="companion-popover-backdrop" hidden></div>
+    <section id="companion-popover" class="companion-popover" role="dialog" aria-modal="true" aria-labelledby="companion-popover-title" hidden>
+      <div class="popover-heading">
+        <h2 id="companion-popover-title">Review context</h2>
+        <button id="companion-popover-close" class="icon-button" type="button" aria-label="Close">×</button>
+      </div>
+      <div id="companion-popover-content"></div>
+    </section>
+
+    <section id="expansions-workspace" class="expansions-workspace" aria-labelledby="expansions-title">
+      <div class="expansions-heading">
+        <div>
+          <p class="eyebrow">YOUR AGENT ROSTER</p>
+          <h2 id="expansions-title">Choose who helps with this Library</h2>
+          <p class="subtle">Profiles are installed by Hermes. The Library shows exact compatibility, authority and recovery information before anything changes.</p>
+        </div>
+        <button id="expansions-refresh" class="artifact-button" type="button">Refresh roster</button>
+      </div>
+      <p id="expansions-status" class="action-status" aria-live="polite">Loading available profiles…</p>
+      <p id="expansion-readiness" class="subtle" aria-live="polite"></p>
+      <button id="expansion-first-source" class="artifact-button" type="button" hidden>Open the small first-source walkthrough</button>
+      <div id="expansion-roster" class="expansion-roster" aria-live="polite"></div>
+      <details class="technical-details">
+        <summary>Setup diagnostic</summary>
+        <button id="copy-expansion-diagnostic" class="artifact-button" type="button">Copy setup diagnostic</button>
+        <pre id="expansion-diagnostic" class="artifact-preview" tabindex="0"></pre>
+        <p class="subtle">Selected runtime and bounded setup errors only. Original failure and cleanup are kept separate; this is not a profile, environment or source-content export.</p>
+      </details>
+      <section id="expansion-detail" class="expansion-detail" aria-labelledby="expansion-detail-title" hidden>
+        <div class="expansion-detail-heading">
+          <div>
+            <p id="expansion-detail-role" class="eyebrow"></p>
+            <h3 id="expansion-detail-title"></h3>
+          </div>
+          <button id="expansion-detail-close" class="icon-button" type="button" aria-label="Close profile details">×</button>
+        </div>
+        <p id="expansion-detail-summary" class="subtle"></p>
+        <div id="expansion-library-location" class="interaction-guard" hidden>
+          <strong>Confirm your Library location</strong>
+          <p>Outer Library / Obsidian vault: <span id="expansion-outer-library"></span></p>
+          <p>Inner LLM Wiki root: <span id="expansion-inner-library"></span></p>
+          <label>Connection <select id="expansion-binding-mode"><option value="connect">Use this LLM Wiki for the selected Librarian</option><option value="preserve">Keep its existing connection</option></select></label>
+          <label><input id="expansion-replace-connection" type="checkbox"> Explicitly replace a different existing Library connection</label>
+          <label><input id="expansion-location-confirmed" type="checkbox"> These are the locations I want to keep</label>
+          <p>Only the selected Librarian profile changes. After connecting, restart that profile. Model/provider and Docker access are checked separately.</p>
+          <button id="expansion-repreview" class="artifact-button" type="button">Refresh location preview</button>
+          <button id="expansion-move-first" class="artifact-button" type="button">Move or rename first</button>
+        </div>
+        <div id="expansion-detail-changes" class="expansion-change-list"></div>
+        <div id="expansion-detail-recovery" class="interaction-guard"></div>
+        <div class="expansion-consent">
+          <p id="expansion-consent-copy">Preview an action to see exactly what Hermes will do.</p>
+          <button id="expansion-confirm" class="confirm-action" type="button" disabled>Confirm</button>
+        </div>
+        <p id="expansion-action-status" class="action-status" aria-live="polite"></p>
+      </section>
+    </section>
+
+    <section class="workspace dashboard-workspace" aria-label="Operational dashboard">
+      <section id="dashboard-intelligence" class="dashboard-intelligence" aria-labelledby="dashboard-title">
+        <div class="dashboard-heading">
+          <div>
+            <p class="eyebrow">GLOBAL OPERATING VIEW</p>
+            <h2 id="dashboard-title">Knowledge system health</h2>
+            <p id="dashboard-summary" class="subtle">Reading the canonical manifest, catalog, review lifecycle, receipts, and knowledge graph…</p>
+          </div>
+          <button id="dashboard-refresh" class="artifact-button" type="button">Refresh analytics</button>
+        </div>
+        <div id="dashboard-metrics" class="dashboard-metrics" aria-label="Key system metrics"></div>
+        <div class="dashboard-insight-grid">
+          <section class="dashboard-panel" aria-labelledby="dashboard-health-title">
+            <div class="dashboard-panel-heading"><span class="dashboard-panel-icon" aria-hidden="true">✓</span><div><h3 id="dashboard-health-title">System health</h3><p>Checks that affect trust and continuity</p></div></div>
+            <div id="dashboard-health" class="dashboard-health"></div>
+          </section>
+          <section class="dashboard-panel" aria-labelledby="dashboard-activity-title">
+            <div class="dashboard-panel-heading"><span class="dashboard-panel-icon" aria-hidden="true">↻</span><div><h3 id="dashboard-activity-title">Recent activity</h3><p>Latest receipt-backed operations</p></div></div>
+            <div id="dashboard-activity" class="dashboard-activity"></div>
+          </section>
+        </div>
+      </section>
+      <details id="dashboard-advanced" class="dashboard-audit-disclosure">
+        <summary>Open advanced review audit</summary>
+        <p>The detailed queue exposes every case, validation record, artifact, memory choice, and receipt. Everyday decisions are easier in Studio or Companion.</p>
+        <div class="dashboard-audit-grid">
+      <div class="inbox-panel">
+        <div class="section-heading">
+          <div><p id="queue-eyebrow" class="eyebrow">DURABLE INBOX</p><h2 id="queue-title">Review queue</h2></div>
+          <button id="refresh" class="icon-button" aria-label="Refresh inbox">↻</button>
+        </div>
+        <div class="queue-summary">
+          <span><strong id="waiting-count">0</strong> waiting</span>
+          <span><strong id="deferred-count">0</strong> deferred</span>
+          <span><strong id="stale-count">0</strong> stale</span>
+          <span><strong id="oldest-age">—</strong> oldest</span>
+        </div>
+        <nav id="filters" class="filters wiki-case-filters" aria-label="Global decision filters">
+          <button class="filter active" data-filter="needs">Needs you</button>
+          <button class="filter" data-filter="contradiction">Contradictions</button>
+          <button class="filter" data-filter="evidence">New evidence</button>
+          <button class="filter" data-filter="upgrade">Upgrade collisions</button>
+          <button class="filter" data-filter="stale">Stale</button>
+          <button class="filter" data-filter="deferred">Deferred</button>
+          <button class="filter" data-filter="failed">Failed</button>
+          <button class="filter" data-filter="resolved">Recently resolved</button>
+          <button class="filter" data-filter="all">All</button>
+        </nav>
+        <nav id="molecular-case-filters" class="filters" aria-label="Molecular decision filters" hidden>
+          <button class="filter active" data-filter="needs">Needs you</button>
+          <button class="filter" data-filter="atom">Atoms</button>
+          <button class="filter" data-filter="molecule">Molecules</button>
+          <button class="filter" data-filter="alloy">Alloys</button>
+          <button class="filter" data-filter="connection">Connections</button>
+          <button class="filter" data-filter="resolved">Recently resolved</button>
+          <button class="filter" data-filter="all">All</button>
+        </nav>
+        <div id="backlog-warning" class="warning" hidden>Review is at its soft limit. Repeated low-value work will coalesce.</div>
+        <div id="case-list" class="case-list" aria-live="polite"></div>
+        <details class="recent-runs">
+          <summary>Recent checkpoints</summary>
+          <div id="recent-run-list" class="recent-run-list"></div>
+        </details>
+        <details id="guidance-panel" class="guidance-panel" hidden>
+          <summary>Reusable librarian guidance</summary>
+          <div id="guidance-list" class="guidance-list"></div>
+        </details>
+      </div>
+
+      <aside id="detail-panel" class="detail-panel" aria-label="Selected review case">
+        <div id="empty-detail" class="empty-detail">
+          <div class="empty-glyph" aria-hidden="true">⌁</div>
+          <h2>Select a review case</h2>
+          <p>See the exact proposed change, its evidence, and why the librarian paused.</p>
+        </div>
+        <div id="case-detail" hidden>
+          <div class="detail-topline">
+            <span id="detail-type" class="case-type">Proposal</span>
+            <span id="detail-status" class="status-badge">Waiting</span>
+          </div>
+          <h2 id="detail-target"></h2>
+          <p id="detail-meta" class="subtle"></p>
+          <div id="detail-facts" class="detail-facts"></div>
+          <div id="detail-attention" class="warning"></div>
+          <details id="detail-reason-details">
+            <summary>All review signals</summary>
+            <div id="detail-reasons" class="reason-stack"></div>
+          </details>
+          <div id="overlap-view" class="warning" hidden></div>
+          <div id="interaction-guard" class="interaction-guard" hidden></div>
+          <div id="contradiction-view" class="contradiction-view" hidden></div>
+          <div id="review-choices" class="review-choices" hidden></div>
+
+          <details id="proposal-details" open>
+            <summary>Proposed change</summary>
+            <p class="review-guarantee">Approval applies the exact reviewed proposal—not the short summary.</p>
+            <div class="proposal-actions">
+              <button id="proposal-preview-button" class="artifact-button" type="button">Read full proposal</button>
+              <a id="proposal-obsidian-link" class="artifact-button" href="#" hidden>Open in Obsidian</a>
+            </div>
+            <pre id="proposal-preview" class="artifact-preview proposal-preview" hidden></pre>
+            <details id="diff-details" class="technical-diff">
+              <summary>Technical diff</summary>
+              <div id="diff-list"></div>
+            </details>
+          </details>
+          <details>
+            <summary>Evidence and provenance</summary>
+            <div id="evidence-list" class="evidence-list"></div>
+          </details>
+          <details>
+            <summary>Validation checks</summary>
+            <div id="validation-view" class="validation-view"></div>
+          </details>
+          <details id="artifact-details">
+            <summary>Open source and artifacts</summary>
+            <div id="artifact-links" class="artifact-links"></div>
+            <pre id="artifact-preview" class="artifact-preview" hidden></pre>
+          </details>
+          <div id="memory-detail" class="memory-detail" hidden></div>
+          <details id="technical-details" class="technical-details">
+            <summary>Technical details</summary>
+            <button id="copy-technical" class="artifact-button" type="button">Copy audit JSON</button>
+            <pre id="technical-json" class="artifact-preview" tabindex="0"></pre>
+          </details>
+
+          <label id="feedback-label" class="feedback-label" for="feedback">Feedback for the librarian</label>
+          <textarea id="feedback" rows="3" placeholder="Optional: explain your decision or request a change…"></textarea>
+          <div id="contradiction-resolution-row" class="scope-row" hidden>
+            <label for="contradiction-resolution">Resolution</label>
+            <select id="contradiction-resolution"></select>
+          </div>
+          <div class="scope-row">
+            <label for="scope">Use feedback</label>
+            <select id="scope">
+              <option value="current">This time only</option>
+              <option value="topic">Remember for this topic</option>
+              <option value="source_type">Remember for this source type</option>
+              <option value="vault">Remember for this vault</option>
+            </select>
+          </div>
+          <p id="feedback-impact" class="feedback-impact">This feedback affects only the current decision.</p>
+          <label id="skip-memory-row" class="check-row" hidden>
+            <input id="skip-memory" type="checkbox">
+            Skip optional memory for this decision
+          </label>
+          <div id="advanced-actions" class="actions">
+            <button id="approve-action" data-action="approve" class="primary">Approve</button>
+            <button id="modify-action" data-action="modify" class="secondary">Request update</button>
+            <button id="use-v2-action" data-action="use_v2" class="secondary" hidden>Use v2</button>
+            <button id="keep-mine-action" data-action="keep_mine" class="danger" hidden>Keep mine</button>
+            <button data-action="defer" class="ghost">Defer</button>
+            <button id="reject-action" data-action="reject" class="danger">Reject</button>
+          </div>
+          <p id="action-status" class="action-status" aria-live="polite"></p>
+        </div>
+      </aside>
+        </div>
+      </details>
+    </section>
+  </main>
+  <div id="migration-backdrop" class="migration-backdrop" hidden></div>
+  <section id="migration-prompt" class="migration-prompt" role="dialog" aria-modal="true" aria-labelledby="migration-title" hidden>
+    <p class="eyebrow">ONE-TIME MIGRATION REVIEW</p>
+    <h2 id="migration-title">Your customizations were preserved</h2>
+    <p id="migration-summary">Some files need a decision before their v2 versions can be adopted.</p>
+    <div class="migration-actions">
+      <button id="migration-review-now" class="primary" type="button">Review now</button>
+      <button id="migration-later" class="ghost" type="button">Later</button>
+      <button id="migration-rollback" class="danger" type="button">Roll back upgrade</button>
+    </div>
+    <p id="migration-status" class="action-status" aria-live="polite"></p>
+  </section>
+  <dialog id="consolidation-dialog" aria-labelledby="consolidation-title" aria-describedby="consolidation-intro">
+    <p class="eyebrow" id="consolidation-step">LIBRARY SETUP</p>
+    <h2 id="consolidation-title" tabindex="-1">Give your Library its own folder</h2>
+    <p id="consolidation-intro" class="start-here-lead"></p>
+    <section id="consolidation-prompt">
+      <div class="start-here-card">
+        <p class="start-here-label">YOUR CURRENT LIBRARY</p>
+        <p class="start-here-path" id="consolidation-prompt-current"></p>
+        <p class="start-here-detail">This optional move is separate from the software update. Configure access and permissions separately in Settings.</p>
+      </div>
+      <div class="consolidation-actions">
+        <button class="start-here-primary" type="button" data-consolidation-choice="review">Review consolidation</button>
+        <button class="start-here-quiet" type="button" data-consolidation-choice="keep">Keep current folders</button>
+        <button class="start-here-quiet" type="button" data-consolidation-choice="later">Later</button>
+      </div>
+    </section>
+    <section id="consolidation-review" hidden>
+      <div class="start-here-card">
+        <p class="start-here-label">YOUR LIBRARY LOCATION</p>
+        <dl class="start-here-map"><dt>Outer Obsidian vault</dt><dd id="consolidation-current"></dd><dt>New LLM Wiki folder</dt><dd id="consolidation-destination-path"></dd></dl>
+        <label>Library folder name <input id="consolidation-destination" type="text" value="LLM Wiki" autocomplete="off"></label>
+      </div>
+      <div class="start-here-card">
+        <p><strong>Moves into <span id="consolidation-folder-name">LLM Wiki</span></strong><br>Raw source files, Review proposals, compiled Wiki, and supporting settings, templates and tools selected by the plan.</p>
+        <ul id="consolidation-groups" class="start-here-detail" hidden></ul>
+        <p><strong>Stays where it is</strong><br>The outer vault itself, its Obsidian settings, and notes and collections outside the selected move.</p>
+        <p id="consolidation-plan-notes" class="start-here-detail">Preview the exact files, any in-place settings changes, and any conflicts. Access policies are configured separately.</p>
+      </div>
+      <label class="onboarding-confirm"><input id="consolidation-quiesced" type="checkbox"> I closed other writers, paused sync and confirmed the files are available locally.</label>
+      <p id="consolidation-confirmation" class="start-here-detail" hidden></p>
+      <div class="consolidation-actions">
+        <button id="consolidation-preview" class="start-here-primary" type="button">Preview consolidation</button>
+        <button id="consolidation-apply" class="start-here-primary" type="button" hidden>Apply reviewed move</button>
+        <button id="consolidation-close" class="start-here-quiet" type="button">Close review</button>
+      </div>
+      <details id="consolidation-technical" class="start-here-details" hidden><summary>Exact files and technical details</summary><pre id="consolidation-plan"></pre></details>
+    </section>
+    <section id="consolidation-success" hidden>
+      <div class="start-here-card">
+        <p class="start-here-label">YOUR NEW LIBRARY FOLDER</p>
+        <p class="start-here-path" id="consolidation-new-root"></p>
+        <p id="consolidation-reconnect"></p>
+        <p class="start-here-detail">Keep using the same outer vault in Obsidian. If you use a Librarian profile, review its connection in Settings → Components.</p>
+      </div>
+      <button id="consolidation-done" class="start-here-primary" type="button">Done</button>
+    </section>
+    <p id="consolidation-status" role="status" aria-live="polite"></p>
+  </dialog>
+  <div id="update-backdrop" class="update-backdrop" hidden></div>
+  <section id="update-dialog" class="update-dialog" role="dialog" aria-modal="true" aria-labelledby="update-title" aria-describedby="update-summary" hidden>
+    <div class="update-dialog-heading">
+      <div>
+        <p class="eyebrow">SOFTWARE UPDATE</p>
+        <h2 id="update-title">Agentic Librarian</h2>
+      </div>
+      <button id="update-close" class="icon-button" type="button" aria-label="Close software update">×</button>
+    </div>
+    <p id="update-summary" class="subtle">Loading local update state…</p>
+    <p id="update-status" class="action-status" aria-live="polite"></p>
+    <details id="update-retired-tools" hidden>
+      <summary>Legacy tool archive</summary>
+      <p id="update-retired-tools-summary"></p>
+      <ul id="update-retired-tools-files"></ul>
+    </details>
+    <a id="update-authorization-link" class="artifact-button" href="#" target="_blank" rel="noopener noreferrer" hidden>Open Patreon authorization</a>
+    <div id="update-local-package" class="update-local-package" hidden>
+      <p class="subtle">Already received the signed update ZIP, for example through YouTube membership?</p>
+      <label class="artifact-button" for="update-local-file">Choose signed ZIP</label>
+      <input id="update-local-file" type="file" accept=".zip,application/zip" hidden>
+      <span id="update-local-name" class="subtle">No file selected</span>
+    </div>
+    <div id="update-snapshot-options" class="update-snapshot-options" hidden>
+      <label>
+        <input id="update-create-snapshot" type="checkbox" checked>
+        <span>Create a restorable vault snapshot first <strong>Recommended</strong></span>
+      </label>
+      <p id="update-snapshot-directory" class="subtle"></p>
+    </div>
+    <div id="update-restore-options" class="update-restore-options" hidden>
+      <label for="update-restore-snapshot">Restore a previous vault snapshot to a new copy</label>
+      <select id="update-restore-snapshot"></select>
+      <p class="subtle">Your current vault will not be overwritten.</p>
+    </div>
+    <div class="update-actions" aria-label="Product update actions">
+      <button class="primary" type="button" data-update-action="check">Check for updates</button>
+      <button class="primary" type="button" data-update-action="authorize">Continue with Patreon</button>
+      <button class="primary" type="button" data-update-action="stage">Continue with Patreon</button>
+      <button class="ghost" type="button" data-update-action="cancel">Cancel authorization</button>
+      <button class="primary" type="button" data-update-action="preview">Preview</button>
+      <button id="update-review" class="primary" type="button" hidden>Open Review</button>
+      <button class="primary" type="button" data-update-action="install">Install update</button>
+      <button class="danger" type="button" data-update-action="rollback">Roll back</button>
+      <button class="ghost" type="button" data-update-action="restore">Restore to new vault copy</button>
+      <button class="primary" type="button" data-update-action="resume">Resume updates</button>
+    </div>
+  </section>
+  <div id="knowledge-peek-backdrop" class="knowledge-peek-backdrop" hidden></div>
+  <aside id="knowledge-peek" class="knowledge-peek" aria-labelledby="knowledge-peek-title" role="complementary" data-knowledge-system="wiki" hidden>
+    <div class="knowledge-peek-heading">
+      <div>
+        <p id="knowledge-peek-kind" class="eyebrow">WIKI NOTE</p>
+        <h2 id="knowledge-peek-title">Knowledge Peek</h2>
+      </div>
+      <button id="knowledge-peek-close" class="icon-button" type="button" aria-label="Close Knowledge Peek">×</button>
+    </div>
+    <p id="knowledge-peek-status" class="subtle" aria-live="polite"></p>
+    <div class="knowledge-peek-actions">
+      <button id="knowledge-peek-review" class="artifact-button" type="button" hidden>Review proposal</button>
+      <a id="knowledge-peek-obsidian" class="artifact-button" href="#" hidden>Open in Obsidian</a>
+      <a id="knowledge-peek-original" class="artifact-button" href="#" target="_blank" rel="noreferrer" hidden>Open original source</a>
+    </div>
+    <section id="knowledge-peek-evidence" class="knowledge-peek-evidence" aria-labelledby="knowledge-peek-evidence-title" hidden>
+      <p class="eyebrow">USED IN THIS REVIEW</p>
+      <h3 id="knowledge-peek-evidence-title">Evidence from this source</h3>
+      <div id="knowledge-peek-evidence-list" class="knowledge-peek-evidence-list"></div>
+    </section>
+    <p id="knowledge-peek-content-label" class="eyebrow knowledge-peek-content-label" hidden>FULL CAPTURE</p>
+    <article id="knowledge-peek-content" class="knowledge-peek-content"></article>
+  </aside>
+  <div id="settings-backdrop" class="settings-backdrop" hidden></div>
+  <aside id="settings-drawer" class="settings-drawer" aria-labelledby="settings-title" aria-modal="true" role="dialog" hidden>
+    <div class="settings-heading">
+      <div>
+        <p class="eyebrow">ONE CONFIGURATION SOURCE</p>
+        <h2 id="settings-title">Librarian settings</h2>
+      </div>
+      <div class="settings-heading-actions">
+        <button id="settings-update" class="icon-button settings-update" type="button" aria-label="Software updates" aria-haspopup="dialog" aria-controls="update-dialog" title="Software updates">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9A8.5 8.5 0 0 1 19.2 5.7"/><path d="m19 2.5 2 3.7-4.1 1"/><path d="M20 15A8.5 8.5 0 0 1 4.8 18.3"/><path d="m5 21.5-2-3.7 4.1-1"/></svg>
+          <span id="update-indicator" class="update-indicator" aria-hidden="true" hidden></span>
+        </button>
+        <button id="settings-close" class="icon-button" type="button" aria-label="Close settings">×</button>
+      </div>
+    </div>
+    <p class="subtle">Other settings are saved with Apply settings. Components preview their files and show a separate setup action.</p>
+    <form id="settings-form">
+      <p id="settings-compatibility" class="settings-compatibility" hidden></p>
+      <nav class="settings-tabs" role="tablist" aria-label="Settings sections">
+        <button class="settings-tab active" data-settings-tab="general" type="button" role="tab" aria-selected="true">General</button>
+        <button class="settings-tab" data-settings-tab="appearance" type="button" role="tab" aria-selected="false">Appearance</button>
+        <button class="settings-tab" data-settings-tab="colours" type="button" role="tab" aria-selected="false">Colours</button>
+        <button class="settings-tab" data-settings-tab="components" type="button" role="tab" aria-selected="false">Components</button>
+        <button class="settings-tab" data-settings-tab="advanced" type="button" role="tab" aria-selected="false">Advanced</button>
+        <button class="settings-tab" data-settings-tab="boundaries" type="button" role="tab" aria-selected="false">AI Boundaries</button>
+        <button class="settings-tab" data-settings-tab="guide" type="button" role="tab" aria-selected="false">Guide</button>
+      </nav>
+      <section class="settings-panel active" data-settings-panel="general" role="tabpanel">
+        <div class="settings-panel-heading"><h3>Everyday behavior</h3><p>Choose how this vault reviews and records knowledge.</p></div>
+        <div class="settings-fields">
+          <label>App name <input data-setting="rail_app_name" type="text" maxlength="64"><span data-effective-for="rail_app_name"></span></label>
+          <label>Promotion mode <select data-setting="promotion_mode"></select><span data-effective-for="promotion_mode"></span></label>
+          <label>Review surface <select data-setting="review_surface"></select><span data-effective-for="review_surface"></span></label>
+          <label>Automation <select data-setting="automation_preference"></select><span data-effective-for="automation_preference"></span></label>
+          <label>Git checkpoints <select data-setting="git_checkpoints"></select><span data-effective-for="git_checkpoints"></span></label>
+          <label>Memory participation <select data-setting="memory_mode"></select><span data-effective-for="memory_mode"></span></label>
+          <label>LLM Wiki <select data-setting="wiki_system"></select><span data-effective-for="wiki_system"></span></label>
+          <label>Agent access <select data-setting="agent_access_mode"></select><span id="agent-access-status"></span><span>Library only requests a restricted runtime. Setup and verification are required; this setting alone provides no sandbox.</span></label>
+          <div><button type="button" id="isolation-preview">Preview Library-only preflight</button> <button type="button" id="isolation-run" disabled>Run reviewed preflight</button><pre id="isolation-plan"></pre><p>Verification applies to this zero-model maintenance run. Semantic agent sessions require their own restricted launcher.</p></div>
+          <label>Garden <select data-setting="garden_system"></select><span data-effective-for="garden_system"></span></label>
+          <label>Molecular Zettelkasten <select data-setting="molecular_zettelkasten"></select><span data-effective-for="molecular_zettelkasten"></span></label>
+        </div>
+        <div id="provider-summary" class="provider-summary">Memory provider is detected by your agent or host; this kit never selects it.</div>
+      </section>
+      <section class="settings-panel" data-settings-panel="appearance" role="tabpanel" hidden>
+        <div class="settings-panel-heading"><h3>Reading and accessibility</h3><p>Change presentation without changing the proposal or decision.</p></div>
+        <div class="settings-fields">
+          <label>Default view <select data-setting="rail_default_view"></select><span data-effective-for="rail_default_view"></span></label>
+          <label>Theme <select data-setting="rail_theme"></select><span data-effective-for="rail_theme"></span></label>
+          <label>Font <select data-setting="rail_font"></select><span data-effective-for="rail_font"></span></label>
+          <label>Workspace width <select data-setting="rail_width"></select><span data-effective-for="rail_width"></span></label>
+          <label>Text size <select data-setting="rail_text_size"></select><span data-effective-for="rail_text_size"></span></label>
+          <label>Information density <select data-setting="rail_density"></select><span data-effective-for="rail_density"></span></label>
+          <label>Contrast <select data-setting="rail_contrast"></select><span data-effective-for="rail_contrast"></span></label>
+          <label>Motion <select data-setting="rail_motion"></select><span data-effective-for="rail_motion"></span></label>
+          <label>Transparency <select data-setting="rail_transparency"></select><span data-effective-for="rail_transparency"></span></label>
+          <label>Default comparison <select data-setting="rail_diff_view"></select><span data-effective-for="rail_diff_view"></span></label>
+          <label>Open Obsidian note in <select data-setting="obsidian_open_mode"></select><span data-effective-for="obsidian_open_mode"></span></label>
+        </div>
+      </section>
+      <section class="settings-panel" data-settings-panel="colours" role="tabpanel" hidden>
+        <div class="settings-panel-heading"><h3>Provenance and decisions</h3><p>Colour is always paired with a text label; presets remain accessible.</p></div>
+        <div id="settings-colour-preview" class="settings-colour-preview" aria-label="Colour preview">
+          <div class="settings-preview-row"><span data-preview="ai">AI origin</span><span data-preview="human">Human origin</span><span data-preview="mixed">Mixed origin</span></div>
+          <div class="settings-preview-row"><span data-preview="approve">Approve</span><span data-preview="revise">Revise</span><span data-preview="defer">Defer</span><span data-preview="reject">Reject</span></div>
+        </div>
+        <div class="settings-fields settings-colour-fields">
+          <label>Provenance display <select data-setting="rail_provenance_style"></select><span data-effective-for="rail_provenance_style"></span></label>
+          <label>Action palette <select data-setting="rail_action_palette"></select><span data-effective-for="rail_action_palette"></span></label>
+          <label class="colour-control"><span><strong>AI provenance</strong><small data-effective-for="rail_ai_color"></small></span><input data-setting="rail_ai_color" type="color" aria-label="AI provenance colour"><i data-control-preview="ai" aria-hidden="true"></i></label>
+          <label class="colour-control"><span><strong>Human provenance</strong><small data-effective-for="rail_human_color"></small></span><input data-setting="rail_human_color" type="color" aria-label="Human provenance colour"><i data-control-preview="human" aria-hidden="true"></i></label>
+          <div class="colour-control derived-colour"><span><strong>Mixed provenance</strong><small>Derived automatically: 50% human + 50% AI</small></span><input data-setting="rail_mixed_color" type="hidden"><i data-control-preview="mixed" aria-hidden="true"></i></div>
+          <label class="colour-control"><span><strong>Approve</strong><small data-effective-for="rail_approve_color"></small></span><input data-setting="rail_approve_color" type="color" aria-label="Approve colour"><i data-control-preview="approve" aria-hidden="true"></i></label>
+          <label class="colour-control"><span><strong>Revise</strong><small data-effective-for="rail_revise_color"></small></span><input data-setting="rail_revise_color" type="color" aria-label="Revise colour"><i data-control-preview="revise" aria-hidden="true"></i></label>
+          <label class="colour-control"><span><strong>Defer</strong><small data-effective-for="rail_defer_color"></small></span><input data-setting="rail_defer_color" type="color" aria-label="Defer colour"><i data-control-preview="defer" aria-hidden="true"></i></label>
+          <label class="colour-control"><span><strong>Reject</strong><small data-effective-for="rail_reject_color"></small></span><input data-setting="rail_reject_color" type="color" aria-label="Reject colour"><i data-control-preview="reject" aria-hidden="true"></i></label>
+        </div>
+      </section>
+      <section class="settings-panel" data-settings-panel="components" role="tabpanel" hidden>
+        <div class="settings-panel-heading"><h3>Components and files</h3><p>Choose optional components and review structural changes independently of knowledge Review.</p></div>
+        <details class="settings-onboarding-card" id="garden-component-setup">
+          <summary>Garden <span id="garden-setup-summary"></span></summary>
+          <div class="settings-onboarding-body">
+            <p id="garden-setup-description">Connect your existing Garden Home without changing notes, or skip setup.</p>
+            <p id="garden-setup-status" class="subtle" aria-live="polite">Your choice is remembered. Enable advice separately in General; existing notes and protections stay in place.</p>
+            <a id="garden-setup-open-home" class="artifact-button quiet-action" hidden>Open Garden Home in Obsidian</a>
+            <label>Choice <select id="garden-setup-choice"><option value="unset">Choose when ready</option><option id="garden-setup-create" value="create" disabled hidden>Create</option><option value="connect">Connect existing</option><option value="skip">Skip</option></select></label>
+            <div id="garden-setup-fields"><label>Folder <input id="garden-setup-location" value="Human/Garden"></label>
+            <label>Home note <input id="garden-setup-home" value="Human/Garden/Home.md"></label><label class="onboarding-confirm" id="garden-setup-quiesced-label"><input id="garden-setup-quiesced" type="checkbox"> Writers are closed, sync is paused on every device and files are hydrated</label></div>
+
+            <button class="artifact-button" id="garden-setup-preview" type="button">Preview setup</button> <button class="artifact-button" id="garden-setup-apply" type="button" disabled>Apply reviewed setup</button>
+
+            <details><summary>Files and access changes</summary><pre id="garden-setup-plan"></pre></details>
+          </div>
+        </details>
+        <details class="settings-onboarding-card" id="molecular-component-setup">
+          <summary>Molecular Zettelkasten <span id="molecular-setup-summary"></span></summary>
+          <div class="settings-onboarding-body">
+            <p>Optional setup for an existing human-owned collection. The future MZ starter is not installed here; connecting does not open or rewrite notes.</p>
+            <p id="molecular-setup-status" class="subtle" aria-live="polite">Your choice is remembered. Enable advice separately in General; existing notes and protections stay in place.</p>
+
+            <label>Choice <select id="molecular-setup-choice"><option value="unset">Choose when ready</option><option value="create" disabled>Create (unavailable)</option><option value="connect">Connect existing</option><option value="skip">Skip</option></select></label>
+            <div id="molecular-setup-fields"><label>Folder <input id="molecular-setup-location" value="Human/MZ"></label>
+            </div>
+            <button class="artifact-button" id="molecular-setup-preview" type="button">Preview setup</button> <button class="artifact-button" id="molecular-setup-apply" type="button" disabled>Apply reviewed setup</button>
+
+            <details><summary>Files and access changes</summary><pre id="molecular-setup-plan"></pre></details>
+          </div>
+        </details>
+        <p class="subtle">Reorganize Library files groups files. Consolidate knowledge / Wiki Gardener improves approved Wiki through Review. Knowledge Adviser finds permitted sources or helps examine a claim; you write the interpretation.</p>
+        <details class="settings-onboarding-card" id="organization-setup">
+          <summary>Reorganize Library files or import notes</summary>
+          <button id="consolidation-return" class="artifact-button" type="button" hidden>Review consolidation</button>
+          <div class="settings-onboarding-body">
+            <p>Run ordinary software upgrades first. Cross-vault imports copy notes and assets, verify them, then offer a destination to connect. Source files stay in place. Existing files are never overwritten.</p>
+            <label>Action <select id="organization-operation"><option value="notes_copy">Copy notes and assets</option><option value="notes_move">Move selected notes within this vault</option><option value="library_consolidation">Reorganize legacy Library files after upgrading</option><option value="vault_rename">Rename outer Library / Obsidian vault</option><option value="library_relocation">Rename or relocate inner LLM Wiki</option><option value="library_reconnect">Reconnect a manually moved inner LLM Wiki</option></select></label>
+            <label>Source vault folder <input type="text" id="organization-source-vault" placeholder="Leave empty for this vault"></label>
+            <label>Selected source paths <textarea id="organization-source-roots" rows="3" placeholder="Notes&#10;Assets"></textarea><small>One vault-relative folder or file per line. Required for note imports.</small></label>
+            <label>Destination folder <input type="text" id="organization-destination" value="Human/Notes"></label>
+            <label class="onboarding-confirm"><input type="checkbox" id="organization-remap"> Remap the previewed internal reference tokens</label>
+            <p>Custom-plugin, unresolved and ambiguous imported links require manual repair. Hidden configuration, credentials, databases and all <code>.flow-env</code> history are excluded. Library provenance and Raw text stay byte-identical. Empty source folders are retained.</p>
+            <label class="onboarding-confirm"><input type="checkbox" id="organization-quiesced"> I have closed writers, paused sync on every device and confirmed local hydrated files</label>
+            <p>Git/worktree consolidation, unrecognized mixed content and external integration repairs require a separate manual procedure.</p>
+            <button class="artifact-button" type="button" id="organization-preview">Preview paths and references</button>
+            <button class="artifact-button" type="button" id="organization-apply" disabled>Apply reviewed plan</button>
+            <details><summary>Exact files, references and technical plan</summary><pre id="organization-plan" aria-live="polite"></pre></details>
+            <label>Reference notes to check <textarea id="organization-reference-paths" rows="2" placeholder="Notes/Linked note.md"></textarea></label><button class="artifact-button" type="button" id="organization-cleanup-preview">Preview empty directories from this migration</button> <button class="artifact-button" type="button" id="organization-check">Check current locations and selected connections</button> <button class="artifact-button" type="button" id="organization-repair-preview">Preview supported reference repairs</button>
+            <details><summary>Recovery and exact plan details</summary><label>Plan ID <input type="text" id="organization-plan-id" maxlength="64"></label>
+            <button class="artifact-button" type="button" id="organization-recover">Recover interrupted plan</button>
+            <button class="artifact-button" type="button" id="organization-rollback">Roll back completed plan</button></details>
+            <p id="organization-status" class="subtle" aria-live="polite">Connection checks read only the selected notes and the recorded mapping. Unsupported or protected references stay untouched. Later edits block recovery or rollback.</p>
+          </div>
+        </details>
+      </section>
+      <section class="settings-panel" data-settings-panel="advanced" role="tabpanel" hidden>
+        <div class="settings-panel-heading"><h3>Collections and processing</h3><p>Choose where optional human-owned systems look and whether content may leave the device.</p></div>
+        <div class="settings-fields">
+          <label>Molecular root <input data-setting="molecular_zettelkasten_root" type="text"><span data-effective-for="molecular_zettelkasten_root"></span></label>
+          <label>Workbench creation folder <input data-setting="molecular_creation_root" type="text" placeholder="Molecular Zettelkasten"><span>Optional. Enables only user-initiated Obsidian creation inside this selected folder.</span></label>
+          <label>Garden Home note <input data-setting="garden_home" type="text" placeholder="Garden/Home.md"><span>Your explicit human-owned entrance to the Garden.</span></label>
+          <label>Garden folders <textarea data-setting="garden_roots" rows="3" placeholder="Garden&#10;Projects/Ideas"></textarea><span>One vault-relative folder per line.</span></label>
+          <label>Garden properties tags <textarea data-setting="garden_tags" rows="3" placeholder="garden"></textarea><span>One frontmatter tag per line. Tags are flexible membership, not a no-read boundary.</span></label>
+          <label>Molecular discovery folders <textarea data-setting="molecular_discovery_roots" rows="3" placeholder="Zettelkasten"></textarea><span>Optional additional human-owned Molecular roots.</span></label>
+          <label>Molecular properties tags <textarea data-setting="molecular_tags" rows="3" placeholder="molecular"></textarea><span>Optional frontmatter-tag discovery.</span></label>
+          <label>Agent Molecular proposals <select data-setting="molecular_agent_proposals"></select><span data-effective-for="molecular_agent_proposals"></span></label>
+          <label>External model processing <select data-setting="external_model_processing"></select><span data-effective-for="external_model_processing"></span></label>
+          <label>Memory text egress <select data-setting="memory_text_egress"></select><span data-effective-for="memory_text_egress"></span></label>
+        </div>
+        <details id="molecular-adoption" class="settings-onboarding-card">
+          <summary>Use an existing Molecular Zettelkasten</summary>
+          <div class="settings-onboarding-body">
+            <p>Connect a contained Molecular Zettelkasten v1 folder without moving, rewriting, or opening its notes.</p>
+            <div id="molecular-adoption-list" class="molecular-adoption-list"></div>
+            <p id="molecular-adoption-status" class="subtle" aria-live="polite">Open this setup card to look for compatible folders.</p>
+            <a id="molecular-upgrade-guide" class="artifact-button quiet-action" href="#" hidden>Library upgrade and existing Molecular notes</a>
+            <p class="molecular-upgrade-note">Existing notes stay in place. The Library update does not upgrade the original Molecular kit.</p>
+          </div>
+        </details>
+      </section>
+      <section class="settings-panel" data-settings-panel="boundaries" role="tabpanel" hidden>
+        <div class="settings-panel-heading"><h3>What the Librarian can touch</h3><p>Folders can prevent reading. Tags can keep discovered notes local or prevent AI-authored changes.</p></div>
+        <div id="boundary-summary" class="boundary-summary" aria-live="polite"></div>
+        <div class="settings-fields boundary-fields">
+          <label>Cannot read these folders <textarea data-setting="librarian_no_read_paths" rows="3" placeholder="Private"></textarea><span>Checked before note content or properties are opened.</span></label>
+          <label>Keep these folders local <textarea data-setting="librarian_local_only_paths" rows="3" placeholder="Personal"></textarea><span>May be indexed locally; never sent to an external model.</span></label>
+          <label>Keep these tags local <textarea data-setting="librarian_local_only_tags" rows="3" placeholder="private"></textarea><span>Requires local properties inspection first.</span></label>
+          <label>Human authoring locations <textarea data-setting="librarian_human_authoring_paths" rows="3" placeholder="Thinking&#10;Daily&#10;Records/selected-human-bridge.md"></textarea><span>Actual Garden, MZ, journal, Seed, Idea, debrief and scattered-capture folders/files, one per line. This inventory grants no access. Each must have explicit path-based no-write coverage before connecting or changing locations.</span></label>
+          <label>No AI changes in these folders or files <textarea data-setting="librarian_no_write_paths" rows="3" placeholder="Thinking&#10;Daily&#10;Records/selected-human-bridge.md"></textarea><span>Advice may remain available, but proposal and apply are denied. Cover the actual human authoring locations above; tags alone cannot cover a destination.</span></label>
+          <label>No AI changes for these tags <textarea data-setting="librarian_no_write_tags" rows="3" placeholder="human-only"></textarea><span>Requires local properties inspection first.</span></label>
+        </div>
+        <div class="access-checker">
+          <label for="access-check-path"><strong>Check one note</strong><span>Use a vault-relative path to see the current policy decision.</span></label>
+          <div><input id="access-check-path" type="text" placeholder="Garden/idea.md"><button id="access-check-button" class="artifact-button" type="button">Check access</button></div>
+          <div id="access-check-result" class="access-check-result" aria-live="polite"></div>
+        </div>
+      </section>
+      <section class="settings-panel" data-settings-panel="guide" role="tabpanel" hidden>
+        <div class="settings-panel-heading"><h3>How the system works</h3><p>The larger workflow lives here, separate from each individual decision.</p></div>
+        <div class="settings-guide-grid">
+          <article><span class="guide-symbol bronze">R</span><div><strong>LLM Wiki</strong><p>Raw sources become reviewable proposals before approved knowledge enters the Wiki.</p></div></article>
+          <article><span class="guide-symbol garden">G</span><div><strong>Garden</strong><p>Begin at one Home, follow one path, and leave one human-authored trace.</p></div></article>
+          <article><span class="guide-symbol silver">✓</span><div><strong>Decision Studio</strong><p>Review one exact proposal in Rail, Obsidian, or agent chat; every surface resolves the same case.</p></div></article>
+          <article><span class="guide-symbol molecular">M</span><div><strong>Molecular Zettelkasten</strong><p>Human-authored Atoms, Molecules, and Alloys can receive connection advice without surrendering authorship.</p></div></article>
+          <article><span class="guide-symbol gold">W</span><div><strong>Deterministic boundary</strong><p>Hashes, validation, receipts, and optional Git preserve the exact human decision.</p></div></article>
+        </div>
+        <div class="guide-architecture-grid" aria-label="System architecture diagrams">
+          <figure><figcaption>Trusted Wiki flow</figcaption><div class="guide-flow"><span class="bronze-node">Raw</span><b>→</b><span class="silver-node">Review</span><b>→</b><span class="gold-node">Wiki</span></div></figure>
+          <figure><figcaption>One canonical decision</figcaption><div class="guide-flow"><span class="silver-node">Proposal</span><b>→</b><span class="silver-node">Revision</span><b>→</b><span class="gold-node">Decision</span><b>→</b><span class="gold-node">Receipt</span></div></figure>
+          <figure><figcaption>Optional Molecular learning</figcaption><div class="guide-flow"><span class="gold-node">Your notes</span><b>→</b><span class="molecular-node">Atom</span><b>→</b><span class="molecular-node">Molecule</span><b>→</b><span class="molecular-node">Alloy</span></div></figure>
+        </div>
+        <div class="settings-guide-actions">
+          <button id="settings-resume-journey" class="artifact-button" type="button" hidden>Resume first-run guide</button>
+          <button id="settings-restart-journey" class="artifact-button" type="button">Restart first-run guide</button>
+          <button id="settings-open-start" class="artifact-button" type="button" data-guide-path="Start Here.md">Read Start Here</button>
+          <button id="settings-open-review-guide" class="artifact-button" type="button" data-guide-path="docs/v2/review-companion.md">Read review guide</button>
+          <a id="settings-guide-obsidian" class="artifact-button" href="#" hidden>Open this guide in Obsidian</a>
+          <a id="settings-feedback-link" class="artifact-button quiet-action" href="https://wanderloots.com/feedback" target="_blank" rel="noopener noreferrer">Send product feedback</a>
+        </div>
+        <p id="settings-journey-status" class="action-status" aria-live="polite"></p>
+        <article id="settings-guide-preview" class="settings-guide-preview rendered-markdown" hidden></article>
+      </section>
+      <div class="settings-actions">
+        <button id="settings-cancel" class="ghost" type="button">Cancel</button>
+        <button id="settings-apply" class="primary" type="submit">Apply settings</button>
+      </div>
+      <p id="settings-status" class="action-status" aria-live="polite"></p>
+    </form>
+  </aside>
+  <div id="connection-panel" class="connection-panel" role="status" aria-live="polite" hidden>
+    <div>
+      <strong id="connection-heading">Rail connection paused</strong>
+      <span id="connection-detail">The local server is not responding. Your draft decision is still here.</span>
+    </div>
+    <button id="connection-retry" type="button">Retry connection</button>
+  </div>
+  <script src="/rail.js?v=2.1.1" defer></script>
+</body>
+</html>

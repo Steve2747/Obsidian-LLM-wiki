@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-review-case-1.0.0.json",
+  "title": "Librarian Review Case",
+  "type": "object",
+  "required": [
+    "kit_version",
+    "schema_version",
+    "protocol_version",
+    "case_id",
+    "review_domain",
+    "case_type",
+    "issue_fingerprint",
+    "case_revision",
+    "status",
+    "created_at",
+    "updated_at",
+    "proposal_revisions",
+    "originating_runs",
+    "reason_codes"
+  ],
+  "properties": {
+    "kit_version": {"type": "string"},
+    "schema_version": {"type": "string"},
+    "protocol_version": {"type": "string"},
+    "case_id": {"type": "string", "minLength": 12},
+    "review_domain": {"enum": ["wiki", "molecular_zettelkasten"]},
+    "case_type": {
+      "enum": [
+        "proposal",
+        "contradiction",
+        "upgrade_collision",
+        "policy_hold",
+        "destructive_change",
+        "learning_proposal",
+        "molecular_atom",
+        "molecular_molecule",
+        "molecular_alloy",
+        "molecular_connection",
+        "molecular_orphan"
+      ]
+    },
+    "target": {"type": "string"},
+    "issue_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "case_revision": {"type": "integer", "minimum": 1},
+    "status": {"enum": ["awaiting_review", "deferred", "stale", "failed", "resolved"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "target_base_hashes": {"type": "object"},
+    "proposal_revisions": {"type": "array", "items": {"type": "string"}},
+    "originating_runs": {"type": "array", "items": {"type": "string"}},
+    "reason_codes": {"type": "array", "items": {"type": "string"}},
+    "dependencies": {"type": "array", "items": {"type": "string"}},
+    "evidence": {"type": "array", "items": {"type": "object"}},
+    "initial_evidence_count": {"type": "integer", "minimum": 0},
+    "new_evidence_count": {"type": "integer", "minimum": 0},
+    "priority": {"enum": ["low", "normal", "high", "critical"]},
+    "decision": {"type": ["object", "null"]},
+    "payload": {"type": "object"},
+    "etag": {"type": "string"}
+  },
+  "additionalProperties": true
+}

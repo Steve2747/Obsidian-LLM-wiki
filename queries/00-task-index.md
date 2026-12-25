@@ -15,13 +15,13 @@ summary: Maps common tasks to the wiki pages to read before acting.
 
 ## AI & computer
 
-| Task | Read first |
-|---|---|
-| "set up a local LLM" | [[ollama-setup]], [[local-llm-config]], [[computer-hardware-reference]] |
-| "configure an agent" | [[ai-agent-config]] |
-| "laptop hardware specs" | [[computer-hardware-reference]] |
-| "quantization / context window" | [[local-llm-config]] |
-| "AI agent + Obsidian" | [[ai-agent-config]], [[ollama-setup]] |
+| Task                            | Read first                                                              |
+| ------------------------------- | ----------------------------------------------------------------------- |
+| "set up a local LLM"            | [[ollama-setup]], [[local-llm-config]], [[computer-hardware-reference]] |
+| "configure an agent"            | [[ai-agent-config]]                                                     |
+| "laptop hardware specs"         | [[computer-hardware-reference]]                                         |
+| "quantization / context window" | [[local-llm-config]]                                                    |
+| "AI agent + Obsidian"           | [[ai-agent-config]], [[ollama-setup]]                                   |
 
 ## Finance & hedging
 

@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0.0",
+  "products": [
+    {
+      "product_id": "llm-wiki-v2",
+      "public_name": "LLM Wiki v2 / Agentic Librarian",
+      "public_version": "2.1.1",
+      "source": {
+        "kind": "kit_manifest",
+        "path": "Schema/kit-manifests/v2.json"
+      },
+      "works_standalone": true
+    },
+    {
+      "product_id": "digital-garden-v1",
+      "public_name": "Digital Garden Kit v1",
+      "public_version": "1.4.0",
+      "source": {
+        "kind": "path_list",
+        "paths": [
+          "Garden/Exploration Trails.md",
+          "Garden/Garden Workspace.md",
+          "Garden/Garden.base",
+          "Garden/Growth.md",
+          "Garden/Guide Garden/Connected example.md",
+          "Garden/Guide Garden/Creator path.md",
+          "Garden/Guide Garden/Examples/Example Debrief.md",
+          "Garden/Guide Garden/Examples/Example Exploration Trail.md",
+          "Garden/Guide Garden/Examples/Example Question.md",
+          "Garden/Guide Garden/Examples/Exploration One.md",
+          "Garden/Guide Garden/Examples/Exploration Two.md",
+          "Garden/Guide Garden/Examples/Read Me.md",
+          "Garden/Guide Garden/Flowcast.md",
+          "Garden/Guide Garden/Garden.md",
+          "Garden/Guide Garden/Guides/Connect Flowcast.md",
+          "Garden/Guide Garden/Guides/Connect Library.md",
+          "Garden/Guide Garden/Guides/Publish Your Garden.md",
+          "Garden/Guide Garden/I want to.md",
+          "Garden/Guide Garden/Lessons/Agent start.md",
+          "Garden/Guide Garden/Lessons/Connect.md",
+          "Garden/Guide Garden/Lessons/Evidence result.md",
+          "Garden/Guide Garden/Lessons/Journal.md",
+          "Garden/Guide Garden/Lessons/Return.md",
+          "Garden/Guide Garden/Lessons/Seed.md",
+          "Garden/Guide Garden/Lessons/Session.md",
+          "Garden/Guide Garden/Library.md",
+          "Garden/Guide Garden/Living journal.md",
+          "Garden/Guide Garden/Molecular.md",
+          "Garden/Guide Garden/Playbooks/Explore and Build a Pattern Language.canvas",
+          "Garden/Guide Garden/Playbooks/Explore and Build a Pattern Language.md",
+          "Garden/Guide Garden/Playbooks/How Cultivation Works.canvas",
+          "Garden/Guide Garden/Playbooks/How Cultivation Works.md",
+          "Garden/Guide Garden/Playbooks/Recalibrate and Explain.canvas",
+          "Garden/Guide Garden/Playbooks/Recalibrate and Explain.md",
+          "Garden/Guide Garden/Playbooks/Wander and Connect.canvas",
+          "Garden/Guide Garden/Playbooks/Wander and Connect.md",
+          "Garden/Guide Garden/Public notes.md",
+          "Garden/Guide Garden/README.md",
+          "Garden/Guide Garden/Setup and removal.md",
+          "Garden/Guide Garden/Start Here.md",
+          "Garden/Guide Garden/Two loops.canvas",
+          "Garden/Help.md",
+          "Garden/Home.md",
+          "Garden/Ideas Home.md",
+          "Garden/Questions/.gitkeep",
+          "Garden/README.md",
+          "Garden/Sources/.gitkeep",
+          "Garden/Topics/.gitkeep",
+          "LICENSE",
+          "_templates/Debrief.md",
+          "_templates/Episode.md",
+          "_templates/Exploration Trail.md",
+          "_templates/Feedback Log.md",
+          "_templates/Garden Note.md",
+          "_templates/Public Entrance.md",
+          "_templates/Question Seed.md",
+          "_templates/Topic Map.md"
+        ],
+        "delivery_paths": {
+          "Garden/Home.md": "Garden/Home.md",
+          "Garden/Garden.base": "Garden/Garden.base",
+          "Garden/Start Here.md": "Garden/Help.md",
+          "Templates/Garden/Garden Note.md": "_templates/Garden Note.md",
+          "Garden/Growth.md": "Garden/Growth.md",
+          "Garden/Garden Workspace.md": "Garden/Garden Workspace.md",
+          "README.md": "Garden/README.md",
+          "LICENSE": "LICENSE",
+          "Garden/Ideas Home.md": "Garden/Ideas Home.md",
+          "Garden/Exploration Trails.md": "Garden/Exploration Trails.md",
+          "Templates/Garden/Question Seed.md": "_templates/Question Seed.md",
+          "Templates/Garden/Topic Map.md": "_templates/Topic Map.md",
+          "Templates/Garden/Debrief.md": "_templates/Debrief.md",
+          "Templates/Garden/Public Entrance.md": "_templates/Public Entrance.md",
+          "Templates/Garden/Episode.md": "_templates/Episode.md",
+          "Templates/Garden/Feedback Log.md": "_templates/Feedback Log.md",
+          "Templates/Garden/Exploration Trail.md": "_templates/Exploration Trail.md",
+          "Garden/Topics/.gitkeep": "Garden/Topics/.gitkeep",
+          "Garden/Questions/.gitkeep": "Garden/Questions/.gitkeep",
+          "Garden/Sources/.gitkeep": "Garden/Sources/.gitkeep",
+          "Garden/Guide Garden/Lessons/Seed.md": "Garden/Guide Garden/Lessons/Seed.md",
+          "Garden/Guide Garden/Lessons/Connect.md": "Garden/Guide Garden/Lessons/Connect.md",
+          "Garden/Guide Garden/Lessons/Return.md": "Garden/Guide Garden/Lessons/Return.md",
+          "Garden/Guide Garden/Lessons/Session.md": "Garden/Guide Garden/Lessons/Session.md",
+          "Garden/Guide Garden/Lessons/Journal.md": "Garden/Guide Garden/Lessons/Journal.md",
+          "Garden/Guide Garden/Lessons/Agent start.md": "Garden/Guide Garden/Lessons/Agent start.md",
+          "Garden/Guide Garden/Lessons/Evidence result.md": "Garden/Guide Garden/Lessons/Evidence result.md",
+          "Garden/Guide Garden/Connected example.md": "Garden/Guide Garden/Connected example.md",
+          "Garden/Guide Garden/Creator path.md": "Garden/Guide Garden/Creator path.md",
+          "Garden/Guide Garden/Examples/Example Debrief.md": "Garden/Guide Garden/Examples/Example Debrief.md",
+          "Garden/Guide Garden/Examples/Example Question.md": "Garden/Guide Garden/Examples/Example Question.md",
+          "Garden/Guide Garden/Examples/Example Exploration Trail.md": "Garden/Guide Garden/Examples/Example Exploration Trail.md",
+          "Garden/Guide Garden/Examples/Exploration One.md": "Garden/Guide Garden/Examples/Exploration One.md",
+          "Garden/Guide Garden/Examples/Exploration Two.md": "Garden/Guide Garden/Examples/Exploration Two.md",
+          "Garden/Guide Garden/Examples/Read Me.md": "Garden/Guide Garden/Examples/Read Me.md",
+          "Garden/Guide Garden/Flowcast.md": "Garden/Guide Garden/Flowcast.md",
+          "Garden/Guide Garden/Garden.md": "Garden/Guide Garden/Garden.md",
+          "Garden/Guide Garden/Guides/Connect Flowcast.md": "Garden/Guide Garden/Guides/Connect Flowcast.md",
+          "Garden/Guide Garden/Guides/Connect Library.md": "Garden/Guide Garden/Guides/Connect Library.md",
+          "Garden/Guide Garden/Guides/Publish Your Garden.md": "Garden/Guide Garden/Guides/Publish Your Garden.md",
+          "Garden/Guide Garden/I want to.md": "Garden/Guide Garden/I want to.md",
+          "Garden/Guide Garden/Library.md": "Garden/Guide Garden/Library.md",
+          "Garden/Guide Garden/Living journal.md": "Garden/Guide Garden/Living journal.md",
+          "Garden/Guide Garden/Molecular.md": "Garden/Guide Garden/Molecular.md",
+          "Garden/Guide Garden/Playbooks/Explore and Build a Pattern Language.canvas": "Garden/Guide Garden/Playbooks/Explore and Build a Pattern Language.canvas",
+          "Garden/Guide Garden/Playbooks/Explore and Build a Pattern Language.md": "Garden/Guide Garden/Playbooks/Explore and Build a Pattern Language.md",
+          "Garden/Guide Garden/Playbooks/How Cultivation Works.canvas": "Garden/Guide Garden/Playbooks/How Cultivation Works.canvas",
+          "Garden/Guide Garden/Playbooks/How Cultivation Works.md": "Garden/Guide Garden/Playbooks/How Cultivation Works.md",
+          "Garden/Guide Garden/Playbooks/Recalibrate and Explain.canvas": "Garden/Guide Garden/Playbooks/Recalibrate and Explain.canvas",
+          "Garden/Guide Garden/Playbooks/Recalibrate and Explain.md": "Garden/Guide Garden/Playbooks/Recalibrate and Explain.md",
+          "Garden/Guide Garden/Playbooks/Wander and Connect.canvas": "Garden/Guide Garden/Playbooks/Wander and Connect.canvas",
+          "Garden/Guide Garden/Playbooks/Wander and Connect.md": "Garden/Guide Garden/Playbooks/Wander and Connect.md",
+          "Garden/Guide Garden/Public notes.md": "Garden/Guide Garden/Public notes.md",
+          "Garden/Guide Garden/README.md": "Garden/Guide Garden/README.md",
+          "Garden/Guide Garden/Setup and removal.md": "Garden/Guide Garden/Setup and removal.md",
+          "Garden/Guide Garden/Start Here.md": "Garden/Guide Garden/Start Here.md",
+          "Garden/Guide Garden/Two loops.canvas": "Garden/Guide Garden/Two loops.canvas"
+        },
+        "generated_manifest": "kit-manifest.json"
+      },
+      "works_standalone": true
+    },
+    {
+      "product_id": "molecular-zettelkasten-v2",
+      "public_name": "Molecular Zettelkasten v2",
+      "public_version": "2.0.0",
+      "source": {
+        "kind": "preserved_tree",
+        "path": "products/molecular-zettelkasten-v2",
+        "file_count": 104,
+        "tree_sha256": "846fabb20c0977f8305166a0c135fc853492709160d6a52dddd0fcbd7685cfba",
+        "standalone_only_prefixes": [
+          ".obsidian/"
+        ],
+        "excluded_original_paths": [
+          ".DS_Store",
+          ".obsidian/.DS_Store",
+          ".obsidian/graph.json",
+          ".obsidian/plugins/obsidian-book-search-plugin/data.json",
+          ".obsidian/workspace.json",
+          "Sources/.DS_Store"
+        ],
+        "additive_prefixes": [
+          "Enhanced v2 Additions/"
+        ],
+        "additions_version": "0.1.0"
+      },
+      "works_standalone": true,
+      "preservation_policy": "original_source_bytes_immutable_generated_additions_in_declared_folder_only",
+      "upgrade_from": [
+        {
+          "profile_id": "molecular-legacy-v1",
+          "pristine_asset_sha256": {
+            "_templates/Atom (Literature Note) Template.md": [
+              "d884b41dddfd39522a251f1b6e562bb30aaaedd790670a8a34eb36d65f7e7db7"
+            ],
+            "_templates/Molecule (Permanent Note) Template.md": [
+              "31117c90602c2e832ddfd183c0c3a154ea0e11671fdbb48eeaa605c955cd2419"
+            ],
+            "_templates/Alloy (Publishable Note) Template.md": [
+              "c0ea1b56609e5283475353457537b4243631069c1a0dc511146be2abfd8214c6"
+            ],
+            "_templates/Source Template.md": [
+              "b8b9048489da1097c7b30ef2201e40a1d3a4183f79f5f8a385435dffe311c80b"
+            ],
+            "_canvases/Molecular Zettelkasten.canvas": [
+              "4367bae04bc33816e72e833a71918312f5f3d2c54b5f3ca08890fca254f2c01c"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "bundles": [
+    {
+      "bundle_id": "full-knowledge-system",
+      "public_name": "Full Knowledge System",
+      "components": [
+        "llm-wiki-v2",
+        "digital-garden-v1",
+        "molecular-zettelkasten-v2"
+      ],
+      "composition": "same_component_assets"
+    },
+    {
+      "bundle_id": "library-v21-with-garden",
+      "public_name": "Library v2.1 with free Garden",
+      "components": [
+        "llm-wiki-v2",
+        "digital-garden-v1"
+      ],
+      "composition": "same_component_assets_optional_connection"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-preflight-1.0.0.json",
+  "title": "Librarian Preflight Verdict",
+  "type": "object",
+  "required": [
+    "kit_version",
+    "schema_version",
+    "protocol_version",
+    "preflight_id",
+    "checked_at",
+    "verdict",
+    "reason_codes",
+    "input_fingerprint",
+    "changes",
+    "work_contract",
+    "model_calls",
+    "memory_calls"
+  ],
+  "properties": {
+    "kit_version": {"type": "string"},
+    "schema_version": {"type": "string"},
+    "protocol_version": {"type": "string"},
+    "preflight_id": {"type": "string", "minLength": 12},
+    "checked_at": {"type": "string", "format": "date-time"},
+    "automation_id": {"type": ["string", "null"]},
+    "trigger": {"enum": ["interactive", "scheduled", "manual", "script"]},
+    "backend": {"enum": ["filesystem", "obsidian-cli"]},
+    "verdict": {"enum": ["no_work", "work_required", "blocked"]},
+    "reason_codes": {"type": "array", "items": {"type": "string"}},
+    "input_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "changes": {
+      "type": "object",
+      "required": ["raw", "review", "working", "wiki", "settings"],
+      "properties": {
+        "raw": {"type": "array", "items": {"type": "string"}},
+        "review": {"type": "array", "items": {"type": "string"}},
+        "working": {"type": "array", "items": {"type": "string"}},
+        "wiki": {"type": "array", "items": {"type": "string"}},
+        "settings": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "collection_changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "collection_id",
+          "knowledge_system",
+          "path",
+          "state",
+          "before_sha256",
+          "after_sha256",
+          "observation"
+        ],
+        "properties": {
+          "collection_id": {"type": "string"},
+          "knowledge_system": {"enum": ["garden", "molecular"]},
+          "path": {"type": "string"},
+          "state": {"enum": ["baseline", "added", "modified", "removed"]},
+          "before_sha256": {"type": ["string", "null"]},
+          "after_sha256": {"type": ["string", "null"]},
+          "observation": {"type": ["object", "null"]}
+        },
+        "additionalProperties": false
+      }
+    },
+    "interrupted_runs": {"type": "array", "items": {"type": "string"}},
+    "work_contract": {"type": ["object", "null"]},
+    "model_calls": {"const": 0},
+    "memory_calls": {"const": 0}
+  },
+  "additionalProperties": false
+}

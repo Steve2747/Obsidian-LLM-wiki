@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "component_id": "wanderloots.hermes.librarian",
+  "version": "1.0.0",
+  "kind": "hermes_profile",
+  "artifact": {
+    "filename": "wanderloots.hermes.librarian-1.0.0.tar.gz",
+    "sha256": "09155776c8fdd174b8cf37d0c84d6f5948a3e8d81030a182157bd3b7125ff9cf",
+    "format": "tar.gz",
+    "payload_path": "wanderloots.hermes.librarian-1.0.0"
+  },
+  "compatibility": {
+    "hermes": {
+      "minimum": "0.21.0",
+      "tested": [
+        "0.21.0 (2026.8.31, upstream 593aa74c)",
+        "0.21.0 (2026.8.31, upstream 63279301)"
+      ]
+    },
+    "contracts": {
+      "research_package": "1.0.0",
+      "adapter_result": "1.0.0",
+      "installed_index": "1.0.0"
+    }
+  },
+  "target": {
+    "adapter": "hermes_profile_v1",
+    "name": "librarian"
+  },
+  "catalog": {
+    "display_name": "Librarian",
+    "icon_ref": "semantic:librarian",
+    "role": "Library knowledge stewardship, source capture, synthesis, and independent Review preparation",
+    "capabilities": [
+      "library_preflight",
+      "raw_source_capture",
+      "knowledge_compilation",
+      "evidence_verification",
+      "review_proposal"
+    ],
+    "key_uses": [
+      "Capture source material faithfully through the Library-owned Raw workflow",
+      "Compile useful connected knowledge for human Review",
+      "Verify Research Packages independently",
+      "Return traceable holds or rejections"
+    ],
+    "authority_summary": "May operate Library-owned capture and proposal workflows; cannot directly edit managed Library state, author a package it verifies, or approve Review.",
+    "required_permissions": [
+      "read_library_workspace",
+      "execute_library_validators"
+    ],
+    "allowed_actions": [
+      "inspect",
+      "preview_install",
+      "preview_adopt",
+      "preview_update",
+      "preview_rollback"
+    ]
+  }
+}

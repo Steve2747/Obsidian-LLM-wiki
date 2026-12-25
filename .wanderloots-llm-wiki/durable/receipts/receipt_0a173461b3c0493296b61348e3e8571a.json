@@ -1,0 +1,66 @@
+{
+  "affected_paths": [],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": "case_05212ad711056951a5e6",
+  "content_sha256": "671de7d8befc8845216e12059b0ea54da22a9469671d8d415393af3fd3e6efdc",
+  "finished_at": "2026-12-18T00:24:10Z",
+  "git": null,
+  "human_edit": null,
+  "invoker": {
+    "agent": "human-review",
+    "integration": "obsidian-rail-revision",
+    "model": "none"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "unknown",
+    "provider_status": "unknown",
+    "reason": "routine_operation",
+    "scope_hint": {
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": null,
+  "policy_version": "1.0.0",
+  "proposal_id": null,
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "OBSIDIAN_REVISION_HELD"
+  ],
+  "reason_details": [
+    {
+      "code": "OBSIDIAN_REVISION_HELD",
+      "message": "OBSIDIAN_REVISION_HELD",
+      "severity": "info"
+    }
+  ],
+  "receipt_id": "receipt_0a173461b3c0493296b61348e3e8571a",
+  "run_id": "run_abe43c0966d74b6e9402356c46ac3bd3",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-18T00:24:09Z",
+  "transaction": {
+    "allowlisted_paths": [],
+    "base_hashes": {},
+    "completed_side_effects": [],
+    "phase": "finalized",
+    "transaction_id": "txn_1ff59f85fc7b46018d6f4b99689b7335"
+  },
+  "trigger": "rail",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "held"
+}

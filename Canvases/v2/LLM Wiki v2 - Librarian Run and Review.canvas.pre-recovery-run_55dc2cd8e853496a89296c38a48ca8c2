@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"b200000000000001","type":"group","x":-100,"y":-100,"width":1880,"height":1140,"color":"5","label":"Agentic Librarian — Run and Review"},
+		{"id":"b200000000000002","type":"text","x":430,"y":-60,"width":760,"height":110,"color":"5","text":"# One loop, however it starts\n\nA person, any agent, or a schedule enters the same deterministic path."},
+		{"id":"b200000000000003","type":"text","x":-40,"y":130,"width":280,"height":190,"color":"3","text":"# Trigger\n\n- manual request\n- agent session\n- scheduled gate\n\nNo host gains extra authority."},
+		{"id":"b200000000000004","type":"text","x":340,"y":110,"width":330,"height":230,"color":"6","text":"# Deterministic preflight\n\n- recover interrupted work\n- sync ready Markdown Review\n- hash changed sources\n- bound files and limits\n\nNo model or memory call yet."},
+		{"id":"b200000000000005","type":"text","x":340,"y":430,"width":330,"height":130,"color":"4","text":"# No work\n\nStop successfully.\n\nZero agent, model, or memory cost."},
+		{"id":"b200000000000006","type":"text","x":780,"y":90,"width":350,"height":250,"color":"5","text":"# Semantic work\n\n1. Optional bounded memory recall\n2. Read only relevant bounded paths\n3. Group independent managed changes for separate Review\n\nRecalled memory is advice, never evidence."},
+		{"id":"b200000000000007","type":"text","x":1240,"y":110,"width":350,"height":230,"color":"1","text":"# Validate\n\nCheck source lineage, paths, current hashes, policy, limits, provenance, contradictions, and duplicate work."},
+		{"id":"b200000000000008","type":"text","x":1420,"y":440,"width":300,"height":180,"color":"#D4AF37","text":"# Safe apply\n\nRecoverable transaction → Wiki/Gold → indexes → receipt."},
+		{"id":"b200000000000009","type":"text","x":910,"y":460,"width":350,"height":210,"color":"#C0C0C0","text":"# Review inbox\n\nJudgment, contradiction, stale target, upgrade collision, or explicit Managed Wiki Gardener work creates durable independent cases."},
+		{"id":"b20000000000000a","type":"text","x":420,"y":720,"width":420,"height":230,"color":"3","text":"# Human decision in Obsidian\n\nApprove · Modify · Reject · Defer\n\nEditing Markdown locks that case in the rail until Review sync safely imports or rejects the change."},
+		{"id":"b20000000000000b","type":"text","x":960,"y":760,"width":370,"height":170,"color":"6","text":"# Next preflight\n\nReview sync validates the revision, ETag, working-file diff, and target hashes before acting."},
+		{"id":"b20000000000000c","type":"text","x":1420,"y":760,"width":300,"height":170,"color":"4","text":"# Terminal receipt\n\nApplied, rejected, deferred, stale, or failed—all outcomes remain inspectable."}
+	],
+	"edges":[
+		{"id":"b2e0000000000001","fromNode":"b200000000000003","fromSide":"right","toNode":"b200000000000004","toSide":"left","label":"starts"},
+		{"id":"b2e0000000000002","fromNode":"b200000000000004","fromSide":"bottom","toNode":"b200000000000005","toSide":"top","label":"no_work"},
+		{"id":"b2e0000000000003","fromNode":"b200000000000004","fromSide":"right","toNode":"b200000000000006","toSide":"left","label":"work_required"},
+		{"id":"b2e0000000000004","fromNode":"b200000000000006","fromSide":"right","toNode":"b200000000000007","toSide":"left","label":"proposal"},
+		{"id":"b2e0000000000005","fromNode":"b200000000000007","fromSide":"bottom","toNode":"b200000000000008","toSide":"top","label":"safe"},
+		{"id":"b2e0000000000006","fromNode":"b200000000000007","fromSide":"bottom","toNode":"b200000000000009","toSide":"top","label":"needs judgment"},
+		{"id":"b2e0000000000007","fromNode":"b200000000000009","fromSide":"left","toNode":"b20000000000000a","toSide":"right","label":"shown in Base or rail"},
+		{"id":"b2e0000000000008","fromNode":"b20000000000000a","fromSide":"right","toNode":"b20000000000000b","toSide":"left","label":"saved feedback"},
+		{"id":"b2e0000000000009","fromNode":"b20000000000000b","fromSide":"right","toNode":"b20000000000000c","toSide":"left","label":"resolves"},
+		{"id":"b2e000000000000a","fromNode":"b200000000000008","fromSide":"bottom","toNode":"b20000000000000c","toSide":"top","label":"records"}
+	]
+}

@@ -1,0 +1,306 @@
+{
+  "registry_version": "1.0.0",
+  "overlap_resolution": "most_specific_root_then_fail_closed",
+  "collection_profiles": [
+    {
+      "profile_id": "internal-settings",
+      "profile_version": "1.0.0",
+      "public_label": "Built-in settings",
+      "status": "verified",
+      "knowledge_system": "shared",
+      "availability": "public",
+      "discovery_evidence": {"properties": ["Settings"]},
+      "semantic_aliases": {
+        "note_type": ["type"],
+        "source": ["sources"],
+        "topic": ["topics"],
+        "ingredient": ["components"],
+        "derivation": ["derived_from"],
+        "garden_membership": ["tags"],
+        "cultivation": ["cultivation", "Cultivation", "Growth Level"]
+      },
+      "note_type_mapping": {
+        "precedence": ["property", "tag", "folder"],
+        "types": [{"canonical_type": "note", "folders": ["Wiki"], "exact_tags": ["note"], "property_values": ["Note"]}]
+      },
+      "capabilities": {"read": true, "creation_shapes": ["garden", "atom", "molecule", "alloy"]},
+      "creation_destinations": {"garden": ".", "atom": "Atoms", "molecule": "Molecules", "alloy": "Alloys"},
+      "assets": [],
+      "upgrade_targets": []
+    },
+    {
+      "profile_id": "llm-wiki-v1-managed",
+      "profile_version": "1.0.0",
+      "public_label": "LLM Wiki v1",
+      "status": "verified",
+      "knowledge_system": "wiki",
+      "availability": "public",
+      "discovery_evidence": {"folders": ["Raw", "Wiki", "Schema"]},
+      "semantic_aliases": {
+        "note_type": ["type"],
+        "source": ["sources"],
+        "topic": ["topics"],
+        "ingredient": ["components"],
+        "derivation": ["derived_from"],
+        "garden_membership": ["tags"],
+        "cultivation": ["cultivation", "Cultivation", "Growth Level"]
+      },
+      "note_type_mapping": {
+        "precedence": ["property", "tag", "folder"],
+        "types": [{"canonical_type": "wiki", "folders": ["Wiki"], "exact_tags": ["wiki"], "property_values": ["Wiki"]}]
+      },
+      "capabilities": {"read": true, "creation_shapes": []},
+      "creation_destinations": {},
+      "assets": [],
+      "upgrade_targets": []
+    },
+    {
+      "profile_id": "molecular-legacy-v1",
+      "profile_version": "1.0.0",
+      "public_label": "Molecular Zettelkasten v1",
+      "status": "verified",
+      "knowledge_system": "molecular",
+      "availability": "public",
+      "discovery_evidence": {"folders": ["Atoms", "Molecules", "Alloys"]},
+      "semantic_aliases": {
+        "note_type": ["type"],
+        "source": ["sources", "Reference", "Reference Link"],
+        "topic": ["topics", "Topics"],
+        "ingredient": ["components", "Ingredients"],
+        "derivation": ["derived_from"],
+        "garden_membership": ["tags"],
+        "cultivation": ["cultivation", "Cultivation", "Growth Level"]
+      },
+      "note_type_mapping": {
+        "precedence": ["property", "tag", "folder"],
+        "types": [
+          {"canonical_type": "alloy", "folders": ["Alloys"], "exact_tags": ["alloy"], "property_values": ["Alloy"]},
+          {"canonical_type": "atom", "folders": ["Atoms"], "exact_tags": ["atom"], "property_values": ["Atom"]},
+          {"canonical_type": "molecule", "folders": ["Molecules"], "exact_tags": ["molecule"], "property_values": ["Molecule"]},
+          {"canonical_type": "source", "folders": ["Sources"], "exact_tags": ["source"], "property_values": ["Source"]}
+        ]
+      },
+      "capabilities": {"read": true, "creation_shapes": ["atom", "molecule", "alloy"]},
+      "creation_destinations": {"atom": "Atoms", "molecule": "Molecules", "alloy": "Alloys"},
+      "assets": [],
+      "upgrade_targets": ["additive_metadata", "asset_overlay"]
+    },
+    {
+      "profile_id": "wanderloots-molecular-v2-draft",
+      "profile_version": "2.0.0",
+      "public_label": "Molecular Zettelkasten v2 draft",
+      "status": "verified",
+      "knowledge_system": "molecular",
+      "availability": "internal",
+      "discovery_evidence": {"folders": ["Atoms", "Molecules", "Alloys", "Sources"], "properties": ["Zettelkasten"]},
+      "semantic_aliases": {
+        "note_type": ["type", "Zettelkasten"],
+        "source": ["sources", "Reference", "Reference Link"],
+        "topic": ["topics", "Topics"],
+        "ingredient": ["components", "Ingredients"],
+        "derivation": ["derived_from"],
+        "garden_membership": ["tags"],
+        "cultivation": ["cultivation", "Cultivation", "Growth Level"]
+      },
+      "note_type_mapping": {
+        "precedence": ["property", "tag", "folder"],
+        "types": [
+          {"canonical_type": "alloy", "folders": ["Alloys"], "exact_tags": ["alloy"], "property_values": ["Alloy"]},
+          {"canonical_type": "atom", "folders": ["Atoms"], "exact_tags": ["atom"], "property_values": ["Atom"]},
+          {"canonical_type": "molecule", "folders": ["Molecules"], "exact_tags": ["molecule"], "property_values": ["Molecule"]},
+          {"canonical_type": "source", "folders": ["Sources"], "exact_tags": ["source"], "property_values": ["Source"]}
+        ]
+      },
+      "capabilities": {"read": true, "creation_shapes": ["atom", "molecule", "alloy"]},
+      "creation_destinations": {"atom": "Atoms", "molecule": "Molecules", "alloy": "Alloys"},
+      "assets": [
+        {"kind": "template", "path": "_templates/Atom (Literature Note) Template.md"},
+        {"kind": "template", "path": "_templates/Molecule (Permanent Note) Template.md"},
+        {"kind": "template", "path": "_templates/Alloy (Publishable Note) Template.md"},
+        {"kind": "template", "path": "_templates/Source Template.md"},
+        {"kind": "base", "path": "_bases/Molecular Zettelkasten.base"},
+        {"kind": "canvas", "path": "_canvases/Bases Dashboard.canvas"},
+        {"kind": "canvas", "path": "_canvases/Molecular Zettelkasten.canvas"}
+      ],
+      "upgrade_targets": ["additive_metadata", "asset_overlay"]
+    },
+    {
+      "profile_id": "wanderloots-molecular-v2",
+      "profile_version": "2.1.0",
+      "public_label": "Molecular Zettelkasten v2",
+      "status": "verified",
+      "knowledge_system": "molecular",
+      "availability": "public",
+      "discovery_evidence": {"properties": ["Zettelkasten", "Sources", "Topics", "Ingredients"]},
+      "semantic_aliases": {
+        "note_type": ["type", "Zettelkasten"],
+        "source": ["sources", "Sources", "Reference", "Reference Link"],
+        "topic": ["topics", "Topics"],
+        "ingredient": ["components", "Ingredients"],
+        "derivation": ["derived_from"],
+        "garden_membership": ["tags", "Garden"],
+        "cultivation": ["cultivation", "Cultivation", "Growth Level"]
+      },
+      "note_type_mapping": {
+        "precedence": ["property", "tag", "folder"],
+        "types": [
+          {"canonical_type": "alloy", "folders": ["Alloys"], "exact_tags": ["alloy"], "property_values": ["Alloy"]},
+          {"canonical_type": "atom", "folders": ["Atoms"], "exact_tags": ["atom"], "property_values": ["Atom"]},
+          {"canonical_type": "molecule", "folders": ["Molecules"], "exact_tags": ["molecule"], "property_values": ["Molecule"]},
+          {"canonical_type": "source", "folders": ["Sources"], "exact_tags": ["source"], "property_values": ["Source"]}
+        ]
+      },
+      "capabilities": {"read": true, "creation_shapes": ["atom", "molecule", "alloy"]},
+      "creation_destinations": {"atom": "Atoms", "molecule": "Molecules", "alloy": "Alloys"},
+      "assets": [
+        {"kind": "template", "path": "_templates/Atom (Literature Note) Template.md"},
+        {"kind": "template", "path": "_templates/Molecule (Permanent Note) Template.md"},
+        {"kind": "template", "path": "_templates/Alloy (Publishable Note) Template.md"},
+        {"kind": "template", "path": "_templates/Source Template.md"},
+        {"kind": "base", "path": "_bases/Molecular Zettelkasten.base"},
+        {"kind": "canvas", "path": "_canvases/Bases Dashboard.canvas"},
+        {"kind": "canvas", "path": "_canvases/Molecular Zettelkasten.canvas"}
+      ],
+      "upgrade_targets": ["additive_metadata", "asset_overlay"]
+    },
+    {
+      "profile_id": "wanderloots-digital-garden-v1",
+      "profile_version": "1.0.0",
+      "public_label": "Digital Garden Kit v1",
+      "status": "verified",
+      "knowledge_system": "garden",
+      "availability": "public",
+      "discovery_evidence": {"folders": ["Garden"], "properties": ["Cultivation", "dg-publish"]},
+      "semantic_aliases": {
+        "note_type": ["type"],
+        "source": ["sources", "Sources", "Reference", "Reference Link"],
+        "topic": ["topics", "Topics"],
+        "ingredient": ["components", "Ingredients"],
+        "derivation": ["derived_from"],
+        "garden_membership": ["tags", "Garden"],
+        "cultivation": ["Cultivation", "cultivation", "Growth Level"]
+      },
+      "note_type_mapping": {
+        "precedence": ["property", "tag", "folder"],
+        "types": [
+          {"canonical_type": "garden", "folders": ["Garden"], "exact_tags": ["garden"], "property_values": ["Garden"]}
+        ]
+      },
+      "capabilities": {"read": true, "creation_shapes": ["garden"]},
+      "creation_destinations": {"garden": "Garden"},
+      "assets": [
+        {"kind": "template", "path": "_templates/Garden Note.md"},
+        {"kind": "base", "path": "Garden/Garden.base"}
+      ],
+      "upgrade_targets": ["additive_metadata", "asset_overlay"]
+    },
+    {
+      "profile_id": "custom-confirmed",
+      "profile_version": "1.0.0",
+      "public_label": "Custom confirmed collection",
+      "status": "custom",
+      "knowledge_system": "shared",
+      "availability": "public",
+      "discovery_evidence": {},
+      "semantic_aliases": {},
+      "note_type_mapping": {"precedence": ["property", "tag", "folder"], "types": []},
+      "capabilities": {"read": true, "creation_shapes": []},
+      "creation_destinations": {},
+      "assets": [],
+      "upgrade_targets": []
+    }
+  ],
+  "knowledge_systems": {
+    "wiki": {
+      "label": "LLM Wiki",
+      "description": "Approved, source-traceable organizational knowledge.",
+      "authority_modes": ["managed"],
+      "default_enabled": true,
+      "human_authored": false
+    },
+    "garden": {
+      "label": "Garden",
+      "description": "Human-owned notes with optional connection advice.",
+      "authority_modes": ["human", "read_only"],
+      "default_enabled": false,
+      "human_authored": true
+    },
+    "molecular": {
+      "label": "Molecular Zettelkasten",
+      "description": "Human-authored atoms, molecules, and alloys with advisory support.",
+      "authority_modes": ["human", "read_only"],
+      "default_enabled": false,
+      "human_authored": true
+    }
+  },
+  "authority_modes": {
+    "managed": {
+      "label": "Managed",
+      "description": "AI may prepare exact reviewed changes through the existing decision lifecycle."
+    },
+    "human": {
+      "label": "Human-owned",
+      "description": "AI advises and may prepare an exact proposal, but the person remains the author."
+    },
+    "read_only": {
+      "label": "Read-only",
+      "description": "The Librarian may provide allowed local guidance but cannot prepare a mutation."
+    }
+  },
+  "protection_effects": {
+    "no_read": {
+      "label": "Librarian cannot read",
+      "description": "The path is rejected before note content or metadata is opened."
+    },
+    "no_model": {
+      "label": "Keep local",
+      "description": "The note may be indexed locally but cannot enter external model context."
+    },
+    "no_write": {
+      "label": "No AI changes",
+      "description": "The note may inform allowed guidance but cannot become an AI mutation target."
+    }
+  },
+  "selector_sources": {
+    "folder": {
+      "label": "Folder",
+      "description": "Checked before note content is opened."
+    },
+    "frontmatter": {
+      "label": "Properties tag",
+      "description": "Requires local frontmatter inspection before membership is known."
+    }
+  },
+  "contribution_kinds": {
+    "registry_terms": {
+      "label": "Registry terms",
+      "description": "Namespaced declarative vocabulary that cannot replace core terms.",
+      "target_root": "Schema/expansions",
+      "allowed_suffixes": [".json"]
+    },
+    "collection_presets": {
+      "label": "Collection presets",
+      "description": "Optional bounded collection choices that require explicit user adoption.",
+      "target_root": "Schema/expansions",
+      "allowed_suffixes": [".json"]
+    },
+    "templates": {
+      "label": "Templates",
+      "description": "Namespaced Markdown templates installed only through canonical review.",
+      "target_root": "_templates/expansions",
+      "allowed_suffixes": [".md"]
+    },
+    "schemas": {
+      "label": "Schemas",
+      "description": "Namespaced declarative JSON Schemas that grant no runtime authority.",
+      "target_root": "Schema/expansions",
+      "allowed_suffixes": [".json"]
+    },
+    "documentation": {
+      "label": "Documentation",
+      "description": "Namespaced human-readable guidance for an expansion.",
+      "target_root": "docs/expansions",
+      "allowed_suffixes": [".md"]
+    }
+  }
+}

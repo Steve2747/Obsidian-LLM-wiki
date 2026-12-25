@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-decision-1.0.0.json",
+  "title": "Librarian Decision",
+  "type": "object",
+  "required": [
+    "kit_version",
+    "schema_version",
+    "protocol_version",
+    "policy_version",
+    "decision_id",
+    "case_id",
+    "case_revision",
+    "action",
+    "actor",
+    "decided_at"
+  ],
+  "properties": {
+    "kit_version": {"type": "string"},
+    "schema_version": {"type": "string"},
+    "protocol_version": {"type": "string"},
+    "policy_version": {"type": "string"},
+    "decision_id": {"type": "string", "minLength": 12},
+    "case_id": {"type": "string", "minLength": 12},
+    "case_revision": {"type": "integer", "minimum": 1},
+    "action": {
+      "enum": [
+        "approve",
+        "modify",
+        "reject",
+        "defer",
+        "keep_mine",
+        "prepare_merge",
+        "use_v2"
+      ]
+    },
+    "actor": {"type": "string"},
+    "decided_at": {"type": "string", "format": "date-time"},
+    "feedback": {"type": ["string", "null"]},
+    "rationale": {"type": ["string", "null"]},
+    "contradiction_resolution": {"type": ["string", "null"]},
+    "human_edit": {
+      "anyOf": [
+        {"$ref": "librarian-human-edit.schema.json"},
+        {"type": "null"}
+      ]
+    },
+    "memory_preference": {"enum": ["default", "skip"]},
+    "scope": {"enum": ["current", "topic", "source_type", "vault", "global"]},
+    "applies_to": {"type": "object"},
+    "expires_at": {"type": ["string", "null"], "format": "date-time"},
+    "source_receipts": {"type": "array", "items": {"type": "string"}},
+    "replay_fixture": {"type": ["string", "null"]},
+    "replacement_proposal_id": {"type": ["string", "null"]},
+    "applied_proposal_id": {"type": ["string", "null"]},
+    "client_idempotency_key": {"type": ["string", "null"]},
+    "idempotency_key": {"type": "string"}
+  },
+  "additionalProperties": true
+}

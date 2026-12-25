@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-learning-change-1.0.0.json",
+  "title": "Librarian Slow-Learning Change",
+  "type": "object",
+  "required": [
+    "kit_version",
+    "schema_version",
+    "protocol_version",
+    "policy_version",
+    "target",
+    "base_sha256",
+    "content",
+    "candidate_version",
+    "rationale",
+    "evidence_decisions",
+    "replay_fixtures",
+    "change_id",
+    "content_sha256"
+  ],
+  "properties": {
+    "kit_version": {"type": "string"},
+    "schema_version": {"type": "string"},
+    "protocol_version": {"type": "string"},
+    "policy_version": {"type": "string"},
+    "target": {
+      "enum": [
+        "Schema/librarian-policy.json",
+        ".agents/skills/llm-wiki-librarian/SKILL.md"
+      ]
+    },
+    "base_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "content": {"type": "string"},
+    "candidate_version": {"type": "string", "minLength": 1},
+    "rationale": {"type": "string", "minLength": 1},
+    "evidence_decisions": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {"type": "string"}
+    },
+    "replay_fixtures": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {"type": "string"}
+    },
+    "change_id": {"type": "string", "minLength": 12},
+    "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "additionalProperties": false
+}

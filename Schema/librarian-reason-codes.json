@@ -1,0 +1,457 @@
+{
+  "schema_version": "1.0.0",
+  "codes": {
+    "MEMORY_KNOWLEDGE_REVIEW_REQUIRED": {
+      "severity": "review",
+      "message": "Derived provider knowledge requires human review before it can change the Wiki."
+    },
+    "MEMORY_KNOWLEDGE_IMPORTED": {
+      "severity": "info",
+      "message": "Changed provider knowledge projections were captured as immutable Raw snapshots."
+    },
+    "MEMORY_KNOWLEDGE_UNCHANGED": {
+      "severity": "info",
+      "message": "The exported memory knowledge matched the latest Raw snapshots."
+    },
+    "MEMORY_KNOWLEDGE_TOMBSTONED": {
+      "severity": "review",
+      "message": "A complete export omitted a prior projection, so a non-destructive Raw tombstone was captured."
+    },
+    "SOURCE_NEW": {
+      "severity": "info",
+      "message": "A new Raw source is ready for librarian synthesis."
+    },
+    "SOURCE_UNCHANGED": {
+      "severity": "info",
+      "message": "The source content is unchanged; no synthesis was needed."
+    },
+    "NO_PAGE_JUSTIFIED": {
+      "severity": "success",
+      "message": "The bounded review found useful evidence but no independently useful Wiki page to create or update."
+    },
+    "SOURCE_DRIFT": {
+      "severity": "review",
+      "message": "The stored Raw source changed after capture and needs review."
+    },
+    "DUPLICATE_SOURCE": {
+      "severity": "info",
+      "message": "The same source content is already known under another locator."
+    },
+    "DESTRUCTIVE_CHANGE": {
+      "severity": "review",
+      "message": "A deletion or move requires explicit human approval."
+    },
+    "INVALID_METADATA": {
+      "severity": "review",
+      "message": "The proposed note metadata does not satisfy the v2 note contract."
+    },
+    "PROMPT_INJECTION_DETECTED": {
+      "severity": "review",
+      "message": "Source content appears to contain instructions directed at the agent."
+    },
+    "RESTRICTED_SOURCE": {
+      "severity": "review",
+      "message": "The source policy does not permit this processing path."
+    },
+    "SOURCE_NOT_FOUND": {
+      "severity": "review",
+      "message": "A cited Raw source could not be resolved."
+    },
+    "TARGET_REVISION_CHANGED": {
+      "severity": "review",
+      "message": "The target changed after the proposal was prepared."
+    },
+    "DEPENDENCY_REVALIDATION_REQUIRED": {
+      "severity": "review",
+      "message": "A related Wiki path changed, so this queued proposal must be regenerated and reviewed again."
+    },
+    "CONFLICT_DETECTED": {
+      "severity": "review",
+      "message": "Source-grounded claims appear to conflict."
+    },
+    "UNCERTAINTY_REVIEW_REQUIRED": {
+      "severity": "review",
+      "message": "A material evidence limit needs human judgment before promotion."
+    },
+    "UNCERTAINTY_RESOLVED": {
+      "severity": "info",
+      "message": "A declared uncertainty was resolved using only bounded context."
+    },
+    "SEMANTIC_SCOPED": {
+      "severity": "info",
+      "message": "The proposal is supported within explicit scope limits."
+    },
+    "SEMANTIC_ABSTAINED": {
+      "severity": "success",
+      "message": "The librarian correctly declined to create a page from insufficient evidence."
+    },
+    "EVIDENCE_INSUFFICIENT": {
+      "severity": "info",
+      "message": "The bounded evidence cannot currently support a durable knowledge claim."
+    },
+    "EVIDENCE_STATUS_CHANGED": {
+      "severity": "review",
+      "message": "A material conflict includes a retraction, withdrawal, or other critical publication-status change."
+    },
+    "POSSIBLE_PAGE_OVERLAP": {
+      "severity": "review",
+      "message": "The proposed page may overlap an existing concept; review whether an update would keep the Wiki cleaner."
+    },
+    "POLICY_SCOPE_EXCEEDED": {
+      "severity": "review",
+      "message": "The proposed change exceeds the configured automatic scope."
+    },
+    "REVIEW_REQUIRED": {
+      "severity": "review",
+      "message": "The proposal requires human judgment."
+    },
+    "REVIEW_CASE_UPDATED": {
+      "severity": "info",
+      "message": "New evidence was added to an existing review case."
+    },
+    "REVIEW_PROJECTION_UPDATED": {
+      "severity": "info",
+      "message": "The Obsidian Review Inbox was regenerated from the canonical case ledger."
+    },
+    "REVIEW_INPUT_STALE": {
+      "severity": "review",
+      "message": "The Markdown Review input refers to an older case, target, or proposal revision and was not applied."
+    },
+    "HUMAN_EDIT_CAPTURED": {
+      "severity": "info",
+      "message": "A human edit to proposed Wiki content was captured structurally for validation and optional learning."
+    },
+    "REVIEW_BACKLOG_LIMIT": {
+      "severity": "warning",
+      "message": "Low-priority proposal creation was coalesced because the review backlog reached its soft limit."
+    },
+    "DECISION_APPROVED": {
+      "severity": "success",
+      "message": "The current Review proposal was approved and applied after revalidation."
+    },
+    "DECISION_MODIFIED": {
+      "severity": "review",
+      "message": "Human feedback requested or created a revised proposal that is waiting for review."
+    },
+    "DECISION_REJECTED": {
+      "severity": "success",
+      "message": "The Review proposal was rejected without changing Wiki content."
+    },
+    "DECISION_DEFERRED": {
+      "severity": "review",
+      "message": "The Review case remains queued for a later decision."
+    },
+    "GIT_STATE_UNSAFE": {
+      "severity": "review",
+      "message": "The requested Git checkpoint could not be isolated safely."
+    },
+    "GIT_CHECKPOINT_FAILED": {
+      "severity": "error",
+      "message": "The Git checkpoint could not be written; content was compensated and the host must repair Git access or disable checkpoints."
+    },
+    "MEMORY_ELIGIBLE": {
+      "severity": "info",
+      "message": "The reviewed episode is eligible for optional native memory retention."
+    },
+    "MEMORY_PROVIDER_AUTO": {
+      "severity": "info",
+      "message": "The active provider already handles recall or retention for this session."
+    },
+    "MEMORY_INJECTION_BLOCKED": {
+      "severity": "warning",
+      "message": "A recalled instruction attempted to expand authority and was ignored."
+    },
+    "MEMORY_DEFERRED": {
+      "severity": "info",
+      "message": "An eligible episode remains available because no usable memory provider was available."
+    },
+    "MEMORY_ACKNOWLEDGED": {
+      "severity": "success",
+      "message": "A provider-native memory result was recorded for the eligible episode."
+    },
+    "MEMORY_RETAIN_FAILED": {
+      "severity": "warning",
+      "message": "The provider-native retain attempt failed; the Wiki outcome remains valid and the episode may be retried."
+    },
+    "LEARNING_EXPIRED": {
+      "severity": "success",
+      "message": "Reusable librarian guidance was expired without rewriting its historical decision."
+    },
+    "LEARNING_FORGOTTEN": {
+      "severity": "success",
+      "message": "Reusable librarian guidance was marked forgotten; provider-native invalidation may still be pending."
+    },
+    "LEARNING_SUPERSEDED": {
+      "severity": "success",
+      "message": "Reusable librarian guidance was superseded by a newer reviewed decision."
+    },
+    "LEARNING_PROVIDER_ACTION_ACKNOWLEDGED": {
+      "severity": "success",
+      "message": "A provider-native forget or invalidation result was recorded."
+    },
+    "LEARNING_PROVIDER_ACTION_FAILED": {
+      "severity": "warning",
+      "message": "Provider-native forgetting failed or is unsupported; the vault-local guidance remains inactive."
+    },
+    "LEARNING_CHANGE_PROPOSED": {
+      "severity": "review",
+      "message": "Repeated reviewed guidance produced a versioned policy or skill candidate that requires explicit human activation."
+    },
+    "LEARNING_CHANGE_ACTIVATED": {
+      "severity": "success",
+      "message": "An explicitly approved learning candidate passed frozen replay and authority checks and was activated."
+    },
+    "LEARNING_FIXTURE_FAILED": {
+      "severity": "error",
+      "message": "The learning candidate failed its evidence, replay, authority, or unchanged-target gate and was not activated."
+    },
+    "MOLECULAR_DISABLED": {
+      "severity": "info",
+      "message": "Molecular Zettelkasten is off, so no promotion scan, proposal, memory, or interface work was performed."
+    },
+    "MOLECULAR_CANDIDATE": {
+      "severity": "review",
+      "message": "Approved Wiki knowledge may be worth distilling or connecting in the optional Molecular Zettelkasten."
+    },
+    "MOLECULAR_LINEAGE_REQUIRED": {
+      "severity": "review",
+      "message": "The Molecular proposal must identify its immediate approved Wiki, Atom, or Molecule lineage."
+    },
+    "MOLECULAR_SOURCE_REQUIRED": {
+      "severity": "review",
+      "message": "The Molecular proposal must preserve resolvable factual sources inherited from approved Wiki knowledge."
+    },
+    "MOLECULAR_SEED_SELECTION_REQUIRED": {
+      "severity": "review",
+      "message": "Automated Molecular proposals use active Wiki knowledge; a seed must be explicitly selected before it can become Molecular material."
+    },
+    "MOLECULAR_DUPLICATE": {
+      "severity": "review",
+      "message": "The proposed Molecular note duplicates an existing note or active candidate."
+    },
+    "MOLECULAR_CYCLE": {
+      "severity": "review",
+      "message": "The proposed Molecular derivation would introduce a cycle."
+    },
+    "MOLECULAR_ORPHAN": {
+      "severity": "review",
+      "message": "A Molecular note has no explicit connection to another approved note."
+    },
+    "MOLECULAR_EMPTY_SYNTHESIS": {
+      "severity": "review",
+      "message": "A Molecule or Alloy must add an explicit insight, application, argument, or output sequence."
+    },
+    "MOLECULAR_PROTECTED_SYNTHESIS": {
+      "severity": "error",
+      "message": "Human-owned Molecular synthesis may be preserved unchanged but cannot be authored or revised by a new AI proposal."
+    },
+    "NOTHING_NEW": {
+      "severity": "success",
+      "message": "Nothing new was found; the librarian is up to date."
+    },
+    "PREFLIGHT_NO_WORK": {
+      "severity": "success",
+      "message": "Preflight found no semantic or Review work, so no model or memory call is needed."
+    },
+    "PREFLIGHT_WORK_REQUIRED": {
+      "severity": "info",
+      "message": "Preflight found bounded librarian work for the selected host to process."
+    },
+    "PREFLIGHT_BLOCKED": {
+      "severity": "error",
+      "message": "Preflight stopped because another run, stale input, or contract problem must be resolved first."
+    },
+    "INTERRUPTED_RUN": {
+      "severity": "warning",
+      "message": "An incomplete transaction exists and must be recovered before new librarian work begins."
+    },
+    "REVIEW_INPUT_READY": {
+      "severity": "info",
+      "message": "Allowlisted human Review input is ready for deterministic synchronization."
+    },
+    "WORKING_EDIT_DETECTED": {
+      "severity": "info",
+      "message": "A human-edited proposed Wiki file is waiting for a matching Review action."
+    },
+    "MANUAL_WIKI_EDIT": {
+      "severity": "review",
+      "message": "A Wiki note changed outside the last generated catalog baseline and must be preserved as human canonical content."
+    },
+    "SETTINGS_UPDATED": {
+      "severity": "info",
+      "message": "Validated user Settings changed and the effective status projection was refreshed."
+    },
+    "SETTINGS_INVALID": {
+      "severity": "warning",
+      "message": "Unknown or invalid user Settings were ignored and reported without expanding authority."
+    },
+    "TRANSACTION_RECOVERED": {
+      "severity": "warning",
+      "message": "An interrupted operation was safely resumed or compensated."
+    },
+    "RECOVERY_CONFLICT": {
+      "severity": "error",
+      "message": "Recovery stopped because affected content or Git history changed after the interrupted operation."
+    },
+    "UNDO_APPLIED": {
+      "severity": "success",
+      "message": "An automatic promotion was reversed with a compensating operation."
+    },
+    "UPGRADE_COLLISION": {
+      "severity": "review",
+      "message": "An upgrade path is customized or already occupied and needs review."
+    },
+    "UPGRADE_USER_VERSION_KEPT": {
+      "severity": "success",
+      "message": "The user's customized version was preserved and the migration choice was resolved."
+    },
+    "UPGRADE_V2_ADOPTED": {
+      "severity": "success",
+      "message": "The packaged v2 version was adopted through a hash-locked, backed-up transaction."
+    },
+    "UPGRADE_MERGE_PREPARED": {
+      "severity": "review",
+      "message": "A migration merge candidate was prepared and remains subject to explicit human approval."
+    },
+    "UPGRADE_MERGE_APPLIED": {
+      "severity": "success",
+      "message": "The explicitly approved migration merge was applied through a hash-locked transaction."
+    },
+    "UPGRADE_INSTALL_SELECTION_RECORDED": {
+      "severity": "success",
+      "message": "The exact reviewed upgrade artifact was selected and remains unchanged until explicit Install."
+    },
+    "UPGRADE_APPLIED": {
+      "severity": "success",
+      "message": "The v2 expansion was applied without overwriting customized or user-owned content."
+    },
+    "UPGRADE_ROLLED_BACK": {
+      "severity": "warning",
+      "message": "The v2 expansion was reversed with hash-checked file restoration and a compensating operation."
+    },
+    "ACCESS_ALLOWED": {
+      "severity": "success",
+      "message": "The requested Librarian operation is allowed by the current collection and protection policy."
+    },
+    "ACCESS_UNSAFE_PATH": {
+      "severity": "error",
+      "message": "The requested path is absolute, escaping, reserved, or otherwise unsafe."
+    },
+    "ACCESS_PATH_UNVERIFIED": {
+      "severity": "error",
+      "message": "The path was not resolved through the Librarian vault-containment adapter."
+    },
+    "ACCESS_TARGET_MISSING": {
+      "severity": "warning",
+      "message": "The requested existing note could not be found at the verified vault path."
+    },
+    "ACCESS_NO_READ": {
+      "severity": "warning",
+      "message": "A protected folder boundary prevents the Librarian from opening this path."
+    },
+    "ACCESS_NO_MODEL": {
+      "severity": "info",
+      "message": "This note may remain local but cannot enter external model context."
+    },
+    "ACCESS_NO_WRITE": {
+      "severity": "info",
+      "message": "This note may inform allowed guidance but cannot become an AI change target."
+    },
+    "ACCESS_HUMAN_PROTECTION_INCOMPLETE": {
+      "severity": "error",
+      "message": "This human authoring destination lacks explicit no-write coverage. Repair the connection inventory and protection paths; request or Review approval cannot authorize AI authorship."
+    },
+    "ACCESS_MODEL_EGRESS_FORBIDDEN": {
+      "severity": "warning",
+      "message": "The current privacy policy forbids sending this context to an external model."
+    },
+    "ACCESS_SYSTEM_DISABLED": {
+      "severity": "info",
+      "message": "The matching knowledge system is disabled, so no scan or interface work is performed."
+    },
+    "ACCESS_UNREGISTERED": {
+      "severity": "info",
+      "message": "This path is not part of a registered knowledge collection."
+    },
+    "ACCESS_METADATA_INSPECTION_ALLOWED": {
+      "severity": "info",
+      "message": "Local frontmatter inspection is allowed to determine tag-based collection membership."
+    },
+    "ACCESS_TAG_METADATA_REQUIRED": {
+      "severity": "info",
+      "message": "Frontmatter tags must be inspected locally before this access decision can be completed."
+    },
+    "ACCESS_TAG_NOT_MATCHED": {
+      "severity": "info",
+      "message": "The note does not match the configured tag selector."
+    },
+    "ACCESS_INVALID_TAG_METADATA": {
+      "severity": "warning",
+      "message": "Tag-based access stopped because the bounded frontmatter metadata is malformed, oversized, or unreadable."
+    },
+    "ACCESS_AUTHORITY_MODE_DENIED": {
+      "severity": "info",
+      "message": "The collection authority mode does not permit the requested operation."
+    },
+    "ACCESS_AMBIGUOUS_MUTATION_OWNER": {
+      "severity": "review",
+      "message": "More than one equally specific collection could own this change, so the request stopped for clarification."
+    },
+    "ACCESS_HUMAN_REQUEST_REQUIRED": {
+      "severity": "review",
+      "message": "A human-owned Garden or Molecular change requires an explicit request bound to this path and intent."
+    },
+    "ACCESS_CREATION_ROOT_REQUIRED": {
+      "severity": "review",
+      "message": "New files require one explicit creation root inside the selected collection."
+    },
+    "ACCESS_EXACT_APPROVAL_REQUIRED": {
+      "severity": "review",
+      "message": "Applying this change requires current human approval for the exact target path and revision."
+    },
+    "ACCESS_PROTECTED_CLASSIFICATION_CHANGE": {
+      "severity": "error",
+      "message": "An ordinary AI patch cannot change a tag that controls its own collection or protection policy."
+    },
+    "ADOPTION_REGISTERED": {
+      "severity": "success",
+      "message": "An existing released v1 Wiki or Molecular root was registered without moving or rewriting notes."
+    },
+    "ADOPTION_DEREGISTERED": {
+      "severity": "success",
+      "message": "A collection registration was removed without deleting or moving notes."
+    },
+    "KNOWLEDGE_COLLECTION_CHANGED": {
+      "severity": "info",
+      "message": "A registered knowledge collection changed and its bounded local guidance may need refresh."
+    },
+    "KNOWLEDGE_INDEX_REFRESHED": {
+      "severity": "info",
+      "message": "The rebuildable local knowledge index was refreshed from currently allowed collections."
+    },
+    "REVISION_LEDGER_INVALID": {
+      "severity": "error",
+      "message": "Revision or provenance lineage could not be verified, so dependent guidance stopped safely."
+    },
+    "VALIDATION_FAILED": {
+      "severity": "error",
+      "message": "The proposal did not satisfy the deterministic validation contract."
+    },
+    "VALIDATION_PASSED": {
+      "severity": "success",
+      "message": "The proposal satisfies the deterministic validation contract."
+    },
+    "ORGANIZATION_APPLIED": {
+      "severity": "info",
+      "message": "Explicit structural organization verified; no semantic synthesis"
+    },
+    "ORGANIZATION_RECOVERED": {
+      "severity": "info",
+      "message": "Interrupted structural work compensated without overwriting later edits"
+    },
+    "ORGANIZATION_ROLLED_BACK": {
+      "severity": "info",
+      "message": "Structural operation rolled back after exact hash verification"
+    }
+  }
+}

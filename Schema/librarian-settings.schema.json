@@ -1,0 +1,320 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-settings-1.0.0.json",
+  "title": "LLM Wiki User Settings",
+  "type": "object",
+  "required": [
+    "settings_version"
+  ],
+  "properties": {
+    "settings_version": {
+      "const": "1.0.0"
+    },
+    "promotion_mode": {
+      "enum": [
+        "inherit",
+        "automatic",
+        "review-first"
+      ]
+    },
+    "review_surface": {
+      "enum": [
+        "obsidian",
+        "browser",
+        "both"
+      ]
+    },
+    "automation_preference": {
+      "enum": [
+        "manual",
+        "host-managed"
+      ]
+    },
+    "git_checkpoints": {
+      "enum": [
+        "inherit",
+        "enabled",
+        "disabled"
+      ]
+    },
+    "memory_mode": {
+      "enum": [
+        "inherit",
+        "off",
+        "provider-auto",
+        "native-retain",
+        "deferred-harvest"
+      ]
+    },
+    "memory_knowledge_projections": {
+      "enum": [
+        "inherit",
+        "off",
+        "on"
+      ]
+    },
+    "external_model_processing": {
+      "enum": [
+        "inherit",
+        "allow",
+        "forbid"
+      ]
+    },
+    "memory_text_egress": {
+      "enum": [
+        "inherit",
+        "allow",
+        "forbid"
+      ]
+    },
+    "wiki_system": {
+      "enum": [
+        "off",
+        "on"
+      ]
+    },
+    "garden_system": {
+      "enum": [
+        "off",
+        "on"
+      ]
+    },
+    "garden_roots": {
+      "$ref": "#/$defs/stringList"
+    },
+    "garden_tags": {
+      "$ref": "#/$defs/stringList"
+    },
+    "garden_tag_match": {
+      "enum": [
+        "any",
+        "all"
+      ]
+    },
+    "garden_tag_hierarchy": {
+      "enum": [
+        "exact",
+        "descendants"
+      ]
+    },
+    "garden_creation_root": {
+      "type": "string",
+      "minLength": 1
+    },
+    "garden_home": {
+      "type": "string",
+      "minLength": 1
+    },
+    "molecular_zettelkasten": {
+      "enum": [
+        "off",
+        "on"
+      ]
+    },
+    "molecular_zettelkasten_root": {
+      "type": "string",
+      "minLength": 1
+    },
+    "molecular_creation_root": {
+      "type": "string",
+      "minLength": 1
+    },
+    "molecular_discovery_roots": {
+      "$ref": "#/$defs/stringList"
+    },
+    "molecular_tags": {
+      "$ref": "#/$defs/stringList"
+    },
+    "molecular_tag_match": {
+      "enum": [
+        "any",
+        "all"
+      ]
+    },
+    "molecular_tag_hierarchy": {
+      "enum": [
+        "exact",
+        "descendants"
+      ]
+    },
+    "molecular_agent_proposals": {
+      "enum": [
+        "off",
+        "review"
+      ]
+    },
+    "librarian_no_read_paths": {
+      "$ref": "#/$defs/stringList"
+    },
+    "librarian_local_only_paths": {
+      "$ref": "#/$defs/stringList"
+    },
+    "librarian_local_only_tags": {
+      "$ref": "#/$defs/stringList"
+    },
+    "librarian_no_write_paths": {
+      "$ref": "#/$defs/stringList"
+    },
+    "librarian_human_authoring_paths": {
+      "$ref": "#/$defs/stringList"
+    },
+    "librarian_no_write_tags": {
+      "$ref": "#/$defs/stringList"
+    },
+    "rail_app_name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "rail_default_view": {
+      "enum": [
+        "studio",
+        "companion",
+        "dashboard"
+      ]
+    },
+    "rail_theme": {
+      "enum": [
+        "system",
+        "dark",
+        "light"
+      ]
+    },
+    "rail_font": {
+      "enum": [
+        "system",
+        "humanist",
+        "serif"
+      ]
+    },
+    "rail_width": {
+      "enum": [
+        "focused",
+        "wide",
+        "full"
+      ]
+    },
+    "rail_text_size": {
+      "enum": [
+        "standard",
+        "large",
+        "extra-large"
+      ]
+    },
+    "rail_density": {
+      "enum": [
+        "comfortable",
+        "compact"
+      ]
+    },
+    "rail_contrast": {
+      "enum": [
+        "standard",
+        "high"
+      ]
+    },
+    "rail_motion": {
+      "enum": [
+        "system",
+        "reduced"
+      ]
+    },
+    "rail_transparency": {
+      "enum": [
+        "standard",
+        "reduced"
+      ]
+    },
+    "rail_diff_view": {
+      "enum": [
+        "side-by-side",
+        "track-changes"
+      ]
+    },
+    "rail_provenance_style": {
+      "enum": [
+        "tint-and-label",
+        "label-only"
+      ]
+    },
+    "rail_action_palette": {
+      "enum": [
+        "balanced",
+        "colorblind",
+        "custom"
+      ]
+    },
+    "rail_ai_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "rail_human_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "rail_mixed_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "rail_approve_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "rail_revise_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "rail_defer_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "rail_reject_color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "obsidian_open_mode": {
+      "enum": [
+        "split",
+        "tab",
+        "window"
+      ]
+    },
+    "agent_access_mode": {
+      "enum": [
+        "standard",
+        "library_only"
+      ],
+      "default": "standard",
+      "title": "Agent access",
+      "description": "Library only requests a verified restricted runtime; it never proves protection by itself."
+    },
+    "garden_setup_choice": {
+      "enum": [
+        "unset",
+        "create",
+        "connect",
+        "skip"
+      ]
+    },
+    "molecular_setup_choice": {
+      "enum": [
+        "unset",
+        "create",
+        "connect",
+        "skip"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "stringList": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "maxItems": 64
+    }
+  }
+}

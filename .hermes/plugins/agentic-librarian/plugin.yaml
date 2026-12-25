@@ -1,0 +1,7 @@
+name: agentic-librarian
+version: 1.0.0
+description: Optional Hermes bridge to the vault-local LLM Wiki librarian
+author: Wanderloots
+provides_tools:
+  - llm_wiki_librarian
+

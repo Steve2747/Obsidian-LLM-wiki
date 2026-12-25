@@ -1,0 +1,29 @@
+---
+type: "LLM Wiki Home"
+status: "active"
+---
+
+# LLM Wiki Home
+
+[[Raw/index|Start with one captured source]]
+
+<!-- llm-wiki:status:start -->
+> [!summary] Librarian status
+> 🟤 Raw: **49** · ⚪ Review: **0** · 🟡 Wiki: **0**
+> Mode: `review-first` · Review: `obsidian` · Automation: `manual`
+> Git checkpoints: `on` · Memory: `off` (`inherit`)
+> Settings: `valid`
+> Human verification: `0 current` · `0 stale` · `0 legacy`
+<!-- llm-wiki:settings-sha256:41bafe6b697f83677ec2a3d1b3e3aecced3c00162ef1920792bba34572031029 -->
+> Last run: `failed` at 2026-12-17T23:04:05Z — receipt `receipt_cd51184435764f449ab878fd81ec8827`
+<!-- llm-wiki:status:end -->
+
+## Needs you
+
+![[LLM Wiki Library.base#Needs you]]
+
+## Recently updated Wiki
+
+![[LLM Wiki Library.base#Recently updated]]
+
+[[Wiki/index|Back to Wiki]] · [[LLM Wiki Help|Help]]

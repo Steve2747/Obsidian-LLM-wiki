@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "component_id": "wanderloots.hermes.librarian",
+  "bundled_version": "1.0.0",
+  "bundled_release": "bundled-components/librarian/1.0.0/release.json",
+  "supported_contracts": {
+    "research_package": ["1.0.0"],
+    "adapter_result": ["1.0.0"],
+    "installed_index": ["1.0.0"]
+  },
+  "verified_package_policy": {
+    "product_id": "wanderloots-agent-expansions",
+    "channel_id": "stable"
+  },
+  "update_channel": null
+}

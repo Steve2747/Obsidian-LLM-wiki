@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contracts.wanderloots.com/agent-expansions/component-release/1.0.0/schema.json",
+  "title": "Wanderloots Component Release",
+  "type": "object",
+  "required": ["schema_version", "component_id", "version", "kind", "artifact", "compatibility", "target", "catalog"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "component_id": {"type": "string", "pattern": "^wanderloots\\.[a-z0-9.-]+$"},
+    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "kind": {"enum": ["hermes_profile", "agent_plugin", "library_component"]},
+    "artifact": {
+      "type": "object",
+      "required": ["filename", "sha256", "format", "payload_path"],
+      "properties": {
+        "filename": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "format": {"enum": ["tar.gz", "zip", "directory"]},
+        "payload_path": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    },
+    "compatibility": {
+      "type": "object",
+      "required": ["contracts"],
+      "properties": {
+        "hermes": {
+          "type": "object",
+          "required": ["minimum", "tested"],
+          "properties": {
+            "minimum": {"type": "string"},
+            "tested": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+          },
+          "additionalProperties": false
+        },
+        "contracts": {"type": "object", "additionalProperties": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "target": {
+      "type": "object",
+      "required": ["adapter", "name"],
+      "properties": {
+        "adapter": {"enum": ["hermes_profile_v1", "library_component_v1"]},
+        "name": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    },
+    "catalog": {
+      "type": "object",
+      "required": ["display_name", "icon_ref", "role", "capabilities", "key_uses", "authority_summary", "required_permissions", "allowed_actions"],
+      "properties": {
+        "display_name": {"type": "string", "minLength": 1},
+        "icon_ref": {"type": "string", "pattern": "^(asset|semantic):"},
+        "role": {"type": "string", "minLength": 1},
+        "capabilities": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1, "uniqueItems": true},
+        "key_uses": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 2, "maxItems": 3, "uniqueItems": true},
+        "authority_summary": {"type": "string", "minLength": 1},
+        "required_permissions": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+        "allowed_actions": {"type": "array", "items": {"enum": ["inspect", "preview_install", "preview_update", "preview_rollback"]}, "uniqueItems": true}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

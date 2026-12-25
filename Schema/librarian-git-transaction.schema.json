@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-git-transaction-1.0.0.json",
+  "title": "Librarian Git Transaction",
+  "type": "object",
+  "required": [
+    "transaction_id",
+    "phase",
+    "allowlisted_paths",
+    "base_hashes",
+    "completed_side_effects"
+  ],
+  "properties": {
+    "transaction_id": {"type": "string", "minLength": 12},
+    "phase": {
+      "enum": [
+        "prepared",
+        "files_applied",
+        "committed",
+        "backup_recorded",
+        "finalized",
+        "recovered"
+      ]
+    },
+    "expected_parent": {"type": ["string", "null"]},
+    "allowlisted_paths": {"type": "array", "items": {"type": "string"}},
+    "base_hashes": {"type": "object"},
+    "result_hashes": {"type": "object"},
+    "completed_side_effects": {"type": "array", "items": {"type": "string"}},
+    "resulting_commit": {"type": ["string", "null"]},
+    "recovery_commit": {"type": ["string", "null"]},
+    "backup_ref": {"type": ["string", "null"]},
+    "recovery_action": {"type": ["string", "null"]}
+  },
+  "additionalProperties": true
+}

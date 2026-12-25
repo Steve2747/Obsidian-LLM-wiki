@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-source-1.0.0.json",
+  "title": "Librarian Source",
+  "type": "object",
+  "required": [
+    "kit_version",
+    "schema_version",
+    "protocol_version",
+    "source_id",
+    "source_family_id",
+    "path",
+    "captured_at",
+    "hash_method",
+    "body_sha256"
+  ],
+  "properties": {
+    "kit_version": {"type": "string"},
+    "schema_version": {"type": "string"},
+    "protocol_version": {"type": "string"},
+    "source_id": {"type": "string", "minLength": 12},
+    "source_family_id": {"type": "string", "minLength": 12},
+    "path": {"type": "string", "pattern": "^Raw/"},
+    "locator": {"type": ["string", "null"]},
+    "captured_at": {"type": "string", "format": "date-time"},
+    "hash_method": {"const": "sha256-normalized-body-v1"},
+    "body_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "duplicate_of": {"type": ["string", "null"]},
+    "supersedes": {"type": ["string", "null"]},
+    "superseded_by": {"type": ["string", "null"]},
+    "version_index": {"type": "integer", "minimum": 1},
+    "stored_file_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "additionalProperties": true
+}

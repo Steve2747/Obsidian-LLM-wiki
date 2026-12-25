@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-evidence-1.0.0.json",
+  "title": "Verified Bronze Evidence Record",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "source_ref",
+    "source_body_sha256",
+    "exact_excerpt",
+    "excerpt_sha256",
+    "relation",
+    "verification_status",
+    "origin_report_id",
+    "origin_report_ref",
+    "origin_claim_ids"
+  ],
+  "properties": {
+    "evidence_id": {"type": "string", "pattern": "^evidence_[a-f0-9]{24}$"},
+    "package_evidence_id": {"type": "string"},
+    "source_id": {"type": ["string", "null"]},
+    "source_ref": {"type": "string", "pattern": "^Raw/"},
+    "source_title": {"type": "string"},
+    "source_locator": {"type": ["string", "null"]},
+    "source_body_sha256": {"type": ["string", "null"]},
+    "source_file_sha256": {"type": ["string", "null"]},
+    "exact_excerpt": {"type": "string", "minLength": 1},
+    "excerpt_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "anchor": {"type": ["string", "null"]},
+    "relation": {"enum": ["supports", "qualifies", "contradicts"]},
+    "verification_status": {
+      "enum": [
+        "verified_exact",
+        "verified_normalized_whitespace",
+        "quote_mismatch",
+        "source_unavailable",
+        "metadata_only"
+      ]
+    },
+    "origin_report_id": {"type": "string"},
+    "origin_report_ref": {"type": "string", "pattern": "^Raw/reports/"},
+    "origin_claim_ids": {"type": "array", "items": {"type": "string"}},
+    "package_manifest_sha256": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}

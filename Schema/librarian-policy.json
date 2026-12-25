@@ -1,0 +1,66 @@
+{
+  "kit_version": "2.1.1",
+  "schema_version": "1.0.0",
+  "protocol_version": "1.0.0",
+  "policy_version": "1.0.0",
+  "mode": "review-first",
+  "backend": "auto",
+  "memory": {
+    "enabled": false,
+    "recall_limit": 5,
+    "recall_token_budget": 1200,
+    "default_handling": "off",
+    "allow_raw_bodies": false,
+    "allow_unrestricted_transcripts": false
+  },
+  "memory_knowledge_projections": {
+    "enabled": false
+  },
+  "molecular_zettelkasten": {
+    "enabled": false,
+    "root": "Wiki/Molecular-Zettelkasten",
+    "agent_proposals": "review"
+  },
+  "privacy": {
+    "restricted_paths": [],
+    "restricted_source_ids": [],
+    "allowed_model_providers": [],
+    "external_model_processing": "allow",
+    "memory_text_egress": "forbid"
+  },
+  "limits": {
+    "max_auto_promotions_per_run": 5,
+    "max_existing_notes_touched_without_review": 10,
+    "max_pending_review_cases": 25,
+    "max_active_review_cases_per_dedup_key": 1,
+    "review_backlog_warning_age_days": 7,
+    "max_files_per_run": 40,
+    "max_changed_lines_per_file": 300,
+    "max_changed_lines_per_run": 800,
+    "max_runtime_seconds": 900,
+    "max_model_calls_per_run": 8,
+    "max_model_tokens_per_run": 50000,
+    "page_creation_min_sources": 2,
+    "allow_central_single_source_page": true,
+    "log_rotation_entry_limit": 500
+  },
+  "git": {
+    "enabled": true,
+    "require_clean_index": false,
+    "path_restricted_commits": true
+  },
+  "rail": {
+    "host": "127.0.0.1",
+    "port": 8977,
+    "auto_open_foreground": true,
+    "auto_open_background": false,
+    "allowed_origins": []
+  },
+  "retention": {
+    "raw": "keep",
+    "receipts": "keep",
+    "resolved_cases": "keep_metadata",
+    "proposal_payload_days": 90,
+    "backups_days": 30
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Wiki Librarian"
+  short_description: "Run the deterministic Raw-to-Wiki librarian loop"
+  default_prompt: "Use $llm-wiki-librarian to process new Raw sources safely and report the resulting Review or Wiki changes."

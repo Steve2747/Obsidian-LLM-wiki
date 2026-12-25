@@ -1,0 +1,70 @@
+{
+  "affected_paths": [],
+  "automation_id": null,
+  "backend": "filesystem",
+  "case_id": null,
+  "content_sha256": "bd409318092500f4e096f4d0275bb3b93c3f96f47be5daba89fdc2879bc8327b",
+  "finished_at": "2026-12-17T23:04:05Z",
+  "git": null,
+  "human_edit": null,
+  "invoker": {
+    "agent": "unknown",
+    "integration": "generic",
+    "model": "unknown",
+    "provider": "unknown"
+  },
+  "kit_version": "2.1.1",
+  "memory_context": null,
+  "memory_eligibility": {
+    "episode_ref": null,
+    "handling": "off",
+    "novelty": "unknown",
+    "provider_status": "unknown",
+    "reason": "routine_operation",
+    "scope_hint": {
+      "system": "librarian"
+    },
+    "session_refs": [],
+    "source_receipts": [],
+    "state": "ineligible"
+  },
+  "model_egress": null,
+  "operation": {
+    "of_run": "run_55dc2cd8e853496a89296c38a48ca8c2",
+    "type": "recover"
+  },
+  "policy_version": "1.0.0",
+  "proposal_id": null,
+  "protocol_version": "1.0.0",
+  "reason_codes": [
+    "RECOVERY_CONFLICT"
+  ],
+  "reason_details": [
+    {
+      "code": "RECOVERY_CONFLICT",
+      "message": "Recovery stopped because affected content or Git history changed after the interrupted operation.",
+      "severity": "error"
+    }
+  ],
+  "receipt_id": "receipt_cd51184435764f449ab878fd81ec8827",
+  "run_id": "run_8cef02e357e3480b832e79f71407ec30",
+  "schema_version": "1.0.0",
+  "started_at": "2026-12-17T23:04:05Z",
+  "transaction": {
+    "allowlisted_paths": [],
+    "base_hashes": {},
+    "completed_side_effects": [],
+    "phase": "finalized",
+    "transaction_id": "txn_ed3c268a4b4943a4aad074bff300a47d"
+  },
+  "trigger": "manual",
+  "usage": null,
+  "usage_context": {
+    "assignment_budget": null,
+    "measurement": {
+      "assignment_estimate_is_total_provider_usage": false,
+      "source": "not_reported"
+    }
+  },
+  "verdict": "failed"
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contracts.wanderloots.com/agent-expansions/installed-index/1.0.0/schema.json",
+  "title": "Installed Component Index",
+  "type": "object",
+  "required": ["schema_version", "components", "holds"],
+  "$defs": {
+    "component_record": {
+      "type": "object",
+      "required": ["component_id", "version", "sha256", "target", "release_bridge_evidence", "target_receipt_ref", "installed_at"],
+      "properties": {
+        "component_id": {"type": "string"},
+        "version": {"type": "string"},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "target": {
+          "type": "object",
+          "required": ["adapter", "name", "reference"],
+          "properties": {
+            "adapter": {"type": "string"},
+            "name": {"type": "string"},
+            "reference": {"type": "string"}
+          },
+          "additionalProperties": false
+        },
+        "release_bridge_evidence": {"type": "string"},
+        "target_receipt_ref": {"type": "string"},
+        "plan_id": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "apply_action": {"enum": ["install", "upgrade", "repair"]},
+        "recovery_ref": {"type": ["string", "null"]},
+        "previous_record": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/component_record"}]},
+        "catalog": {"type": "object"},
+        "health_status": {"enum": ["healthy", "unknown", "degraded"]},
+        "installed_at": {"type": "string", "format": "date-time"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "components": {
+      "type": "object",
+      "additionalProperties": {"$ref": "#/$defs/component_record"}
+    },
+    "holds": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status", "plan_id", "version", "release_bridge_evidence", "errors", "recorded_at"],
+        "properties": {
+          "status": {"enum": ["failed_compensated", "partial_repair_required"]},
+          "plan_id": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "version": {"type": "string"},
+          "release_bridge_evidence": {"type": "string"},
+          "errors": {"type": "array", "items": {"type": "string"}},
+          "recorded_at": {"type": "string", "format": "date-time"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "pending_operations": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["schema_version", "operation", "phase", "component_id", "target_reference", "updated_at"],
+        "properties": {
+          "schema_version": {"const": "1.0.0"},
+          "operation": {"enum": ["install", "upgrade", "repair", "rollback"]},
+          "phase": {"type": "string"},
+          "component_id": {"type": "string"},
+          "target_reference": {"type": "string"},
+          "previous": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/component_record"}]},
+          "updated_at": {"type": "string", "format": "date-time"}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}

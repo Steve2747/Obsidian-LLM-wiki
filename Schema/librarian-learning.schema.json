@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-learning-1.0.0.json",
+  "title": "Librarian Learning Eligibility",
+  "type": "object",
+  "required": ["state", "reason", "handling", "provider_status"],
+  "properties": {
+    "state": {"enum": ["eligible", "ineligible", "needs_review"]},
+    "reason": {"type": "string"},
+    "episode_ref": {"type": ["string", "null"]},
+    "session_refs": {"type": "array", "items": {"type": "string"}},
+    "novelty": {"enum": ["session_retained", "rail_only", "background_only", "unknown"]},
+    "source_receipts": {"type": "array", "items": {"type": "string"}},
+    "scope_hint": {"type": "object"},
+    "handling": {"enum": ["provider_auto", "native_retain", "deferred", "off"]},
+    "provider_status": {"enum": ["requested", "confirmed", "failed", "skipped_duplicate", "unknown", "observed_not_confirmed"]},
+    "provider_ref": {"type": ["string", "null"]},
+    "calibration_lesson": {"type": ["object", "null"]},
+    "recall_assessment": {"type": "array", "items": {"type": "object"}},
+    "content_sha256": {"type": ["string", "null"]}
+  },
+  "additionalProperties": true
+}

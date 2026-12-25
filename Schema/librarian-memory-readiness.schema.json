@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-memory-readiness-1.0.0.json",
+  "title": "Provider-neutral Memory Readiness",
+  "type": "object",
+  "required": [
+    "provider",
+    "status",
+    "checked_at",
+    "check_scope",
+    "capability",
+    "message"
+  ],
+  "properties": {
+    "provider": {"type": ["string", "null"]},
+    "status": {
+      "enum": [
+        "off",
+        "configured",
+        "connected",
+        "degraded",
+        "unavailable",
+        "not_live_testable"
+      ]
+    },
+    "checked_at": {"type": "string", "format": "date-time"},
+    "check_scope": {"type": "string"},
+    "capability": {
+      "enum": ["none", "http_get", "native_status", "local_open"]
+    },
+    "latency_ms": {"type": ["integer", "null"], "minimum": 0},
+    "declared_capabilities": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "message": {"type": "string"},
+    "cached": {"type": "boolean"}
+  },
+  "additionalProperties": false
+}

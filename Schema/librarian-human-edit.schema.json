@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-human-edit-1.0.0.json",
+  "title": "Librarian Human Edit",
+  "type": "object",
+  "required": [
+    "actor_type",
+    "changed_paths",
+    "changed_frontmatter_fields",
+    "before_hashes",
+    "after_hashes",
+    "structural_summary",
+    "diff_excerpts",
+    "text_egress_permitted",
+    "feedback",
+    "rationale",
+    "scope",
+    "outcome",
+    "reason_codes"
+  ],
+  "properties": {
+    "actor_type": {
+      "enum": ["human", "ai", "unknown"],
+      "description": "Explicitly declared editor identity. Unknown is required when the system cannot prove whether a person or agent made the change."
+    },
+    "changed_paths": {
+      "type": "array",
+      "items": {"type": "string"},
+      "uniqueItems": true
+    },
+    "changed_frontmatter_fields": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {"type": "string"},
+        "uniqueItems": true
+      }
+    },
+    "before_hashes": {
+      "type": "object",
+      "additionalProperties": {"type": ["string", "null"]}
+    },
+    "after_hashes": {
+      "type": "object",
+      "additionalProperties": {"type": ["string", "null"]}
+    },
+    "structural_summary": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "diff_excerpts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "excerpt"],
+        "properties": {
+          "path": {"type": "string"},
+          "excerpt": {"type": "string"},
+          "truncated": {"type": "boolean"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "text_egress_permitted": {"type": "boolean"},
+    "feedback": {"type": ["string", "null"]},
+    "rationale": {"type": ["string", "null"]},
+    "scope": {"enum": ["current", "topic", "source_type", "vault", "global"]},
+    "outcome": {"type": "string"},
+    "reason_codes": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

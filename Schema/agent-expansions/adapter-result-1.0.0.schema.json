@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contracts.wanderloots.com/agent-expansions/adapter-result/1.0.0/schema.json",
+  "title": "Target Adapter Result",
+  "type": "object",
+  "required": ["schema_version", "operation", "status", "component", "target", "plan_id", "checks", "errors"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "operation": {"enum": ["plan", "apply", "health", "repair", "rollback"]},
+    "status": {"enum": ["planned", "no_change", "succeeded", "failed", "partial_repair_required"]},
+    "component": {
+      "type": "object",
+      "required": ["component_id", "version", "sha256"],
+      "properties": {
+        "component_id": {"type": "string"},
+        "version": {"type": "string"},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      },
+      "additionalProperties": false
+    },
+    "target": {
+      "type": "object",
+      "required": ["adapter", "reference"],
+      "properties": {"adapter": {"type": "string"}, "reference": {"type": "string"}},
+      "additionalProperties": false
+    },
+    "plan_id": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "changes": {"type": "array", "items": {"type": "object"}},
+    "checks": {"type": "array", "items": {"type": "object"}},
+    "receipt_ref": {"type": ["string", "null"]},
+    "recovery_ref": {"type": ["string", "null"]},
+    "errors": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}
+

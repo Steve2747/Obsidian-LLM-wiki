@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://llm-wiki.local/schema/librarian-memory-context-1.0.0.json",
+  "title": "Librarian Memory Context",
+  "type": "object",
+  "required": ["available", "recall_handling", "auto_recall", "auto_retain", "provenance_support"],
+  "properties": {
+    "available": {"type": "boolean"},
+    "provider": {"type": ["string", "null"]},
+    "recall_handling": {"enum": ["provider_auto", "native_recall", "off"]},
+    "auto_recall": {"type": "boolean"},
+    "auto_retain": {"type": "boolean"},
+    "provenance_support": {"enum": ["full", "ids", "opaque", "none"]},
+    "recall_purpose": {"type": ["string", "null"]},
+    "recall_limit": {"type": "integer", "minimum": 0},
+    "session_refs": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "recalled": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["reference", "influence"],
+        "properties": {
+          "reference": {"type": "string"},
+          "digest": {"type": ["string", "null"]},
+          "lesson_sha256": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"},
+          "influence": {"enum": ["used", "ignored", "blocked"]}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

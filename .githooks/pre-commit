@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+python3 scripts/wiki_tool.py lint-staged
+

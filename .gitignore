@@ -1,0 +1,25 @@
+.DS_Store
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/plugins/
+.obsidian/themes/
+.trash/
+.smart-env/
+Drafts/
+.wanderloots-llm-wiki/runtime/
+Raw/Files/*
+!Raw/Files/.gitkeep
+__pycache__/
+*.pyc
+.test-vaults/
+dist/
+release/
+releases/
+*.zip
+SHA256SUMS.txt
+release-manifest.json
+release-notes-v*.md
+
+# Flowcast owns this private runtime; ignoring it is not access control or backup.
+.flow-env/
